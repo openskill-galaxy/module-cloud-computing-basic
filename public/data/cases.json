@@ -5,11 +5,7 @@
     "description": "通过部署静态网站掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-000897",
-      "cc-q-000280",
-      "cc-q-001188"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署静态网站"
     ],
@@ -29,11 +25,7 @@
     "description": "通过部署后端API掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-002376",
-      "cc-q-002732",
-      "cc-q-000895"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署后端API"
     ],
@@ -53,11 +45,7 @@
     "description": "通过绑定域名掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-003606",
-      "cc-q-002192",
-      "cc-q-002441"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "绑定域名"
     ],
@@ -77,11 +65,7 @@
     "description": "通过配置HTTPS掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-000876",
-      "cc-q-000368",
-      "cc-q-002311"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置HTTPS"
     ],
@@ -101,11 +85,7 @@
     "description": "通过对象存储上传掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-001279",
-      "cc-q-001792",
-      "cc-q-001069"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "对象存储上传"
     ],
@@ -125,11 +105,7 @@
     "description": "通过CDN加速掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-002118",
-      "cc-q-002782",
-      "cc-q-000286"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CDN加速"
     ],
@@ -149,11 +125,7 @@
     "description": "通过云数据库连接掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-001901",
-      "cc-q-002060",
-      "cc-q-001222"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "云数据库连接"
     ],
@@ -173,11 +145,7 @@
     "description": "通过安全组配置掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-001284",
-      "cc-q-002131",
-      "cc-q-002180"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "安全组配置"
     ],
@@ -197,11 +165,7 @@
     "description": "通过VPC子网划分掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-002961",
-      "cc-q-000943",
-      "cc-q-001052"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "VPC子网划分"
     ],
@@ -221,11 +185,7 @@
     "description": "通过负载均衡配置掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-000196",
-      "cc-q-002094",
-      "cc-q-001844"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "负载均衡配置"
     ],
@@ -245,11 +205,7 @@
     "description": "通过日志告警掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-003328",
-      "cc-q-003374",
-      "cc-q-003301"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志告警"
     ],
@@ -269,11 +225,7 @@
     "description": "通过Serverless API掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-003283",
-      "cc-q-001586",
-      "cc-q-003389"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Serverless API"
     ],
@@ -293,11 +245,7 @@
     "description": "通过备份恢复掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-001067",
-      "cc-q-000851",
-      "cc-q-000754"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "备份恢复"
     ],
@@ -317,11 +265,7 @@
     "description": "通过成本优化掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-002597",
-      "cc-q-002523",
-      "cc-q-000988"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成本优化"
     ],
@@ -341,11 +285,7 @@
     "description": "通过权限配置掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-001889",
-      "cc-q-000386",
-      "cc-q-003163"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "权限配置"
     ],
@@ -365,11 +305,7 @@
     "description": "通过云架构设计掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-001003",
-      "cc-q-002413",
-      "cc-q-003696"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "云架构设计"
     ],
@@ -389,11 +325,7 @@
     "description": "通过部署静态网站掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-002414",
-      "cc-q-000168",
-      "cc-q-002867"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署静态网站"
     ],
@@ -413,11 +345,7 @@
     "description": "通过部署后端API掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-000568",
-      "cc-q-001971",
-      "cc-q-000046"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署后端API"
     ],
@@ -437,11 +365,7 @@
     "description": "通过绑定域名掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-003389",
-      "cc-q-003004",
-      "cc-q-002866"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "绑定域名"
     ],
@@ -461,11 +385,7 @@
     "description": "通过配置HTTPS掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-001820",
-      "cc-q-000306",
-      "cc-q-001640"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置HTTPS"
     ],
@@ -485,11 +405,7 @@
     "description": "通过对象存储上传掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-001565",
-      "cc-q-001639",
-      "cc-q-002801"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "对象存储上传"
     ],
@@ -509,11 +425,7 @@
     "description": "通过CDN加速掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-000222",
-      "cc-q-002490",
-      "cc-q-001783"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CDN加速"
     ],
@@ -533,11 +445,7 @@
     "description": "通过云数据库连接掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-003261",
-      "cc-q-002460",
-      "cc-q-002639"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "云数据库连接"
     ],
@@ -557,11 +465,7 @@
     "description": "通过安全组配置掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-002502",
-      "cc-q-001635",
-      "cc-q-000560"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "安全组配置"
     ],
@@ -581,11 +485,7 @@
     "description": "通过VPC子网划分掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-002617",
-      "cc-q-003402",
-      "cc-q-000379"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "VPC子网划分"
     ],
@@ -605,11 +505,7 @@
     "description": "通过负载均衡配置掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-000673",
-      "cc-q-000556",
-      "cc-q-000277"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "负载均衡配置"
     ],
@@ -629,11 +525,7 @@
     "description": "通过日志告警掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-002979",
-      "cc-q-000499",
-      "cc-q-002800"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志告警"
     ],
@@ -653,11 +545,7 @@
     "description": "通过Serverless API掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-001432",
-      "cc-q-001954",
-      "cc-q-003603"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Serverless API"
     ],
@@ -677,11 +565,7 @@
     "description": "通过备份恢复掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-000279",
-      "cc-q-000075",
-      "cc-q-000317"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "备份恢复"
     ],
@@ -701,11 +585,7 @@
     "description": "通过成本优化掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-003449",
-      "cc-q-001450",
-      "cc-q-000266"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成本优化"
     ],
@@ -725,11 +605,7 @@
     "description": "通过权限配置掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-001411",
-      "cc-q-003310",
-      "cc-q-000108"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "权限配置"
     ],
@@ -749,11 +625,7 @@
     "description": "通过云架构设计掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-003027",
-      "cc-q-003611",
-      "cc-q-001112"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "云架构设计"
     ],
@@ -773,11 +645,7 @@
     "description": "通过部署静态网站掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-001740",
-      "cc-q-000133",
-      "cc-q-001314"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署静态网站"
     ],
@@ -797,11 +665,7 @@
     "description": "通过部署后端API掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-002578",
-      "cc-q-003450",
-      "cc-q-001538"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署后端API"
     ],
@@ -821,11 +685,7 @@
     "description": "通过绑定域名掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-002059",
-      "cc-q-001760",
-      "cc-q-003247"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "绑定域名"
     ],
@@ -845,11 +705,7 @@
     "description": "通过配置HTTPS掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-003133",
-      "cc-q-001768",
-      "cc-q-003017"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置HTTPS"
     ],
@@ -869,11 +725,7 @@
     "description": "通过对象存储上传掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-003032",
-      "cc-q-000239",
-      "cc-q-001792"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "对象存储上传"
     ],
@@ -893,11 +745,7 @@
     "description": "通过CDN加速掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-000913",
-      "cc-q-002676",
-      "cc-q-000458"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CDN加速"
     ],
@@ -917,11 +765,7 @@
     "description": "通过云数据库连接掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-001957",
-      "cc-q-000317",
-      "cc-q-003085"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "云数据库连接"
     ],
@@ -941,11 +785,7 @@
     "description": "通过安全组配置掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-003662",
-      "cc-q-001439",
-      "cc-q-003613"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "安全组配置"
     ],
@@ -965,11 +805,7 @@
     "description": "通过VPC子网划分掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-002820",
-      "cc-q-000358",
-      "cc-q-003696"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "VPC子网划分"
     ],
@@ -989,11 +825,7 @@
     "description": "通过负载均衡配置掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-000147",
-      "cc-q-002586",
-      "cc-q-003336"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "负载均衡配置"
     ],
@@ -1013,11 +845,7 @@
     "description": "通过日志告警掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-002785",
-      "cc-q-000652",
-      "cc-q-000020"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志告警"
     ],
@@ -1037,11 +865,7 @@
     "description": "通过Serverless API掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-003531",
-      "cc-q-003417",
-      "cc-q-003596"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Serverless API"
     ],
@@ -1061,11 +885,7 @@
     "description": "通过备份恢复掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-002424",
-      "cc-q-001788",
-      "cc-q-000966"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "备份恢复"
     ],
@@ -1085,11 +905,7 @@
     "description": "通过成本优化掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-002123",
-      "cc-q-002938",
-      "cc-q-000015"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成本优化"
     ],
@@ -1109,11 +925,7 @@
     "description": "通过权限配置掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-003299",
-      "cc-q-000643",
-      "cc-q-000310"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "权限配置"
     ],
@@ -1133,11 +945,7 @@
     "description": "通过云架构设计掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-002659",
-      "cc-q-000949",
-      "cc-q-000362"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "云架构设计"
     ],
@@ -1157,11 +965,7 @@
     "description": "通过部署静态网站掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-003623",
-      "cc-q-002566",
-      "cc-q-003593"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署静态网站"
     ],
@@ -1181,11 +985,7 @@
     "description": "通过部署后端API掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-003177",
-      "cc-q-001985",
-      "cc-q-000281"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署后端API"
     ],
@@ -1205,11 +1005,7 @@
     "description": "通过绑定域名掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-003438",
-      "cc-q-001437",
-      "cc-q-003380"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "绑定域名"
     ],
@@ -1229,11 +1025,7 @@
     "description": "通过配置HTTPS掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-002870",
-      "cc-q-000930",
-      "cc-q-001774"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置HTTPS"
     ],
@@ -1253,11 +1045,7 @@
     "description": "通过对象存储上传掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-001830",
-      "cc-q-003623",
-      "cc-q-001498"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "对象存储上传"
     ],
@@ -1277,11 +1065,7 @@
     "description": "通过CDN加速掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-000932",
-      "cc-q-001447",
-      "cc-q-003696"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CDN加速"
     ],
@@ -1301,11 +1085,7 @@
     "description": "通过云数据库连接掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-000007",
-      "cc-q-001762",
-      "cc-q-002682"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "云数据库连接"
     ],
@@ -1325,11 +1105,7 @@
     "description": "通过安全组配置掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-002963",
-      "cc-q-002203",
-      "cc-q-001795"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "安全组配置"
     ],
@@ -1349,11 +1125,7 @@
     "description": "通过VPC子网划分掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-003101",
-      "cc-q-003082",
-      "cc-q-000446"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "VPC子网划分"
     ],
@@ -1373,11 +1145,7 @@
     "description": "通过负载均衡配置掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-002486",
-      "cc-q-003041",
-      "cc-q-001444"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "负载均衡配置"
     ],
@@ -1397,11 +1165,7 @@
     "description": "通过日志告警掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-000138",
-      "cc-q-002414",
-      "cc-q-000239"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志告警"
     ],
@@ -1421,11 +1185,7 @@
     "description": "通过Serverless API掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-001466",
-      "cc-q-000298",
-      "cc-q-002864"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Serverless API"
     ],
@@ -1445,11 +1205,7 @@
     "description": "通过备份恢复掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-001479",
-      "cc-q-001640",
-      "cc-q-003636"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "备份恢复"
     ],
@@ -1469,11 +1225,7 @@
     "description": "通过成本优化掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-002790",
-      "cc-q-003146",
-      "cc-q-000973"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成本优化"
     ],
@@ -1493,11 +1245,7 @@
     "description": "通过权限配置掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-002575",
-      "cc-q-000020",
-      "cc-q-002898"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "权限配置"
     ],
@@ -1517,11 +1265,7 @@
     "description": "通过云架构设计掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-001826",
-      "cc-q-002291",
-      "cc-q-000735"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "云架构设计"
     ],
@@ -1541,11 +1285,7 @@
     "description": "通过部署静态网站掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-001013",
-      "cc-q-000557",
-      "cc-q-000633"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署静态网站"
     ],
@@ -1565,11 +1305,7 @@
     "description": "通过部署后端API掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-002734",
-      "cc-q-003203",
-      "cc-q-000752"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署后端API"
     ],
@@ -1589,11 +1325,7 @@
     "description": "通过绑定域名掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-000483",
-      "cc-q-003632",
-      "cc-q-000315"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "绑定域名"
     ],
@@ -1613,11 +1345,7 @@
     "description": "通过配置HTTPS掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-003572",
-      "cc-q-002969",
-      "cc-q-002045"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置HTTPS"
     ],
@@ -1637,11 +1365,7 @@
     "description": "通过对象存储上传掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-002639",
-      "cc-q-000199",
-      "cc-q-002714"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "对象存储上传"
     ],
@@ -1661,11 +1385,7 @@
     "description": "通过CDN加速掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-001764",
-      "cc-q-003364",
-      "cc-q-000573"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CDN加速"
     ],
@@ -1685,11 +1405,7 @@
     "description": "通过云数据库连接掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-000292",
-      "cc-q-002427",
-      "cc-q-002990"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "云数据库连接"
     ],
@@ -1709,11 +1425,7 @@
     "description": "通过安全组配置掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-001396",
-      "cc-q-001084",
-      "cc-q-000111"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "安全组配置"
     ],
@@ -1733,11 +1445,7 @@
     "description": "通过VPC子网划分掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-002392",
-      "cc-q-000648",
-      "cc-q-000133"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "VPC子网划分"
     ],
@@ -1757,11 +1465,7 @@
     "description": "通过负载均衡配置掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-002427",
-      "cc-q-001233",
-      "cc-q-002344"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "负载均衡配置"
     ],
@@ -1781,11 +1485,7 @@
     "description": "通过日志告警掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-000154",
-      "cc-q-003655",
-      "cc-q-003545"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志告警"
     ],
@@ -1805,11 +1505,7 @@
     "description": "通过Serverless API掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-002526",
-      "cc-q-002035",
-      "cc-q-003270"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Serverless API"
     ],
@@ -1829,11 +1525,7 @@
     "description": "通过备份恢复掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-003337",
-      "cc-q-001046",
-      "cc-q-001353"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "备份恢复"
     ],
@@ -1853,11 +1545,7 @@
     "description": "通过成本优化掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-001528",
-      "cc-q-001963",
-      "cc-q-001011"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成本优化"
     ],
@@ -1877,11 +1565,7 @@
     "description": "通过权限配置掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-000348",
-      "cc-q-002487",
-      "cc-q-000125"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "权限配置"
     ],
@@ -1901,11 +1585,7 @@
     "description": "通过云架构设计掌握云",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "cc-q-002580",
-      "cc-q-000700",
-      "cc-q-002638"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "云架构设计"
     ],
@@ -1925,11 +1605,7 @@
     "description": "通过部署静态网站掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-002999",
-      "cc-q-000165",
-      "cc-q-001547"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署静态网站"
     ],
@@ -1949,11 +1625,7 @@
     "description": "通过部署后端API掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-002609",
-      "cc-q-001090",
-      "cc-q-002276"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署后端API"
     ],
@@ -1973,11 +1645,7 @@
     "description": "通过绑定域名掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-002629",
-      "cc-q-002430",
-      "cc-q-001190"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "绑定域名"
     ],
@@ -1997,11 +1665,7 @@
     "description": "通过配置HTTPS掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-001412",
-      "cc-q-003477",
-      "cc-q-001182"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置HTTPS"
     ],
@@ -2021,11 +1685,7 @@
     "description": "通过对象存储上传掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-002301",
-      "cc-q-002587",
-      "cc-q-000823"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "对象存储上传"
     ],
@@ -2045,11 +1705,7 @@
     "description": "通过CDN加速掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-003351",
-      "cc-q-000903",
-      "cc-q-002073"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CDN加速"
     ],
@@ -2069,11 +1725,7 @@
     "description": "通过云数据库连接掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-002153",
-      "cc-q-001676",
-      "cc-q-000137"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "云数据库连接"
     ],
@@ -2093,11 +1745,7 @@
     "description": "通过安全组配置掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-000833",
-      "cc-q-000609",
-      "cc-q-002463"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "安全组配置"
     ],
@@ -2117,11 +1765,7 @@
     "description": "通过VPC子网划分掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-003294",
-      "cc-q-003698",
-      "cc-q-001773"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "VPC子网划分"
     ],
@@ -2141,11 +1785,7 @@
     "description": "通过负载均衡配置掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-000727",
-      "cc-q-000340",
-      "cc-q-000943"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "负载均衡配置"
     ],
@@ -2165,11 +1805,7 @@
     "description": "通过日志告警掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-000285",
-      "cc-q-002026",
-      "cc-q-002176"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志告警"
     ],
@@ -2189,11 +1825,7 @@
     "description": "通过Serverless API掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-002517",
-      "cc-q-002454",
-      "cc-q-001404"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Serverless API"
     ],
@@ -2213,11 +1845,7 @@
     "description": "通过备份恢复掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-002343",
-      "cc-q-000548",
-      "cc-q-000292"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "备份恢复"
     ],
@@ -2237,11 +1865,7 @@
     "description": "通过成本优化掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-003242",
-      "cc-q-002265",
-      "cc-q-002186"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成本优化"
     ],
@@ -2261,11 +1885,7 @@
     "description": "通过权限配置掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-003138",
-      "cc-q-000827",
-      "cc-q-003230"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "权限配置"
     ],
@@ -2285,11 +1905,7 @@
     "description": "通过云架构设计掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-003626",
-      "cc-q-001324",
-      "cc-q-001841"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "云架构设计"
     ],
@@ -2309,11 +1925,7 @@
     "description": "通过部署静态网站掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-001004",
-      "cc-q-002294",
-      "cc-q-001684"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署静态网站"
     ],
@@ -2333,11 +1945,7 @@
     "description": "通过部署后端API掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-001318",
-      "cc-q-000150",
-      "cc-q-000679"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署后端API"
     ],
@@ -2357,11 +1965,7 @@
     "description": "通过绑定域名掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-000116",
-      "cc-q-000707",
-      "cc-q-002950"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "绑定域名"
     ],
@@ -2381,11 +1985,7 @@
     "description": "通过配置HTTPS掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-000830",
-      "cc-q-002985",
-      "cc-q-003024"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置HTTPS"
     ],
@@ -2405,11 +2005,7 @@
     "description": "通过对象存储上传掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-000450",
-      "cc-q-002483",
-      "cc-q-000118"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "对象存储上传"
     ],
@@ -2429,11 +2025,7 @@
     "description": "通过CDN加速掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-001837",
-      "cc-q-003095",
-      "cc-q-000500"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CDN加速"
     ],
@@ -2453,11 +2045,7 @@
     "description": "通过云数据库连接掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-000945",
-      "cc-q-000863",
-      "cc-q-000300"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "云数据库连接"
     ],
@@ -2477,11 +2065,7 @@
     "description": "通过安全组配置掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-003686",
-      "cc-q-000780",
-      "cc-q-000055"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "安全组配置"
     ],
@@ -2501,11 +2085,7 @@
     "description": "通过VPC子网划分掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-000914",
-      "cc-q-003371",
-      "cc-q-001908"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "VPC子网划分"
     ],
@@ -2525,11 +2105,7 @@
     "description": "通过负载均衡配置掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-003640",
-      "cc-q-001355",
-      "cc-q-001959"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "负载均衡配置"
     ],
@@ -2549,11 +2125,7 @@
     "description": "通过日志告警掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-000100",
-      "cc-q-002729",
-      "cc-q-000705"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志告警"
     ],
@@ -2573,11 +2145,7 @@
     "description": "通过Serverless API掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-001380",
-      "cc-q-000478",
-      "cc-q-002376"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Serverless API"
     ],
@@ -2597,11 +2165,7 @@
     "description": "通过备份恢复掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-000170",
-      "cc-q-001394",
-      "cc-q-000084"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "备份恢复"
     ],
@@ -2621,11 +2185,7 @@
     "description": "通过成本优化掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-002852",
-      "cc-q-001981",
-      "cc-q-000478"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成本优化"
     ],
@@ -2645,11 +2205,7 @@
     "description": "通过权限配置掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-002398",
-      "cc-q-003226",
-      "cc-q-002725"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "权限配置"
     ],
@@ -2669,11 +2225,7 @@
     "description": "通过云架构设计掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-000154",
-      "cc-q-002186",
-      "cc-q-003605"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "云架构设计"
     ],
@@ -2693,11 +2245,7 @@
     "description": "通过部署静态网站掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-001531",
-      "cc-q-000878",
-      "cc-q-002302"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署静态网站"
     ],
@@ -2717,11 +2265,7 @@
     "description": "通过部署后端API掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-000179",
-      "cc-q-001638",
-      "cc-q-000148"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署后端API"
     ],
@@ -2741,11 +2285,7 @@
     "description": "通过绑定域名掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-002843",
-      "cc-q-001958",
-      "cc-q-001249"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "绑定域名"
     ],
@@ -2765,11 +2305,7 @@
     "description": "通过配置HTTPS掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-003373",
-      "cc-q-001757",
-      "cc-q-000241"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置HTTPS"
     ],
@@ -2789,11 +2325,7 @@
     "description": "通过对象存储上传掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-002408",
-      "cc-q-001638",
-      "cc-q-003012"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "对象存储上传"
     ],
@@ -2813,11 +2345,7 @@
     "description": "通过CDN加速掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-003020",
-      "cc-q-003356",
-      "cc-q-003461"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CDN加速"
     ],
@@ -2837,11 +2365,7 @@
     "description": "通过云数据库连接掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-001831",
-      "cc-q-001183",
-      "cc-q-001864"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "云数据库连接"
     ],
@@ -2861,11 +2385,7 @@
     "description": "通过安全组配置掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-001480",
-      "cc-q-003587",
-      "cc-q-000052"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "安全组配置"
     ],
@@ -2885,11 +2405,7 @@
     "description": "通过VPC子网划分掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-003187",
-      "cc-q-002160",
-      "cc-q-000703"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "VPC子网划分"
     ],
@@ -2909,11 +2425,7 @@
     "description": "通过负载均衡配置掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-002628",
-      "cc-q-002340",
-      "cc-q-002469"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "负载均衡配置"
     ],
@@ -2933,11 +2445,7 @@
     "description": "通过日志告警掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-001946",
-      "cc-q-000412",
-      "cc-q-003248"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志告警"
     ],
@@ -2957,11 +2465,7 @@
     "description": "通过Serverless API掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-000449",
-      "cc-q-002571",
-      "cc-q-000347"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Serverless API"
     ],
@@ -2981,11 +2485,7 @@
     "description": "通过备份恢复掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-001795",
-      "cc-q-000798",
-      "cc-q-002049"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "备份恢复"
     ],
@@ -3005,11 +2505,7 @@
     "description": "通过成本优化掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-003052",
-      "cc-q-000499",
-      "cc-q-003242"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成本优化"
     ],
@@ -3029,11 +2525,7 @@
     "description": "通过权限配置掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-003410",
-      "cc-q-002234",
-      "cc-q-002114"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "权限配置"
     ],
@@ -3053,11 +2545,7 @@
     "description": "通过云架构设计掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-002247",
-      "cc-q-000016",
-      "cc-q-000788"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "云架构设计"
     ],
@@ -3077,11 +2565,7 @@
     "description": "通过部署静态网站掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-003421",
-      "cc-q-001267",
-      "cc-q-003515"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署静态网站"
     ],
@@ -3101,11 +2585,7 @@
     "description": "通过部署后端API掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-000662",
-      "cc-q-002901",
-      "cc-q-003353"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署后端API"
     ],
@@ -3125,11 +2605,7 @@
     "description": "通过绑定域名掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-003226",
-      "cc-q-002161",
-      "cc-q-003637"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "绑定域名"
     ],
@@ -3149,11 +2625,7 @@
     "description": "通过配置HTTPS掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-001189",
-      "cc-q-002561",
-      "cc-q-000665"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置HTTPS"
     ],
@@ -3173,11 +2645,7 @@
     "description": "通过对象存储上传掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-003033",
-      "cc-q-000952",
-      "cc-q-002205"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "对象存储上传"
     ],
@@ -3197,11 +2665,7 @@
     "description": "通过CDN加速掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-000953",
-      "cc-q-003396",
-      "cc-q-001216"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CDN加速"
     ],
@@ -3221,11 +2685,7 @@
     "description": "通过云数据库连接掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-000079",
-      "cc-q-000140",
-      "cc-q-001013"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "云数据库连接"
     ],
@@ -3245,11 +2705,7 @@
     "description": "通过安全组配置掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-001246",
-      "cc-q-002740",
-      "cc-q-000428"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "安全组配置"
     ],
@@ -3269,11 +2725,7 @@
     "description": "通过VPC子网划分掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-002429",
-      "cc-q-003309",
-      "cc-q-002306"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "VPC子网划分"
     ],
@@ -3293,11 +2745,7 @@
     "description": "通过负载均衡配置掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-000237",
-      "cc-q-002121",
-      "cc-q-000176"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "负载均衡配置"
     ],
@@ -3317,11 +2765,7 @@
     "description": "通过日志告警掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-002905",
-      "cc-q-000779",
-      "cc-q-002553"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志告警"
     ],
@@ -3341,11 +2785,7 @@
     "description": "通过Serverless API掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-001974",
-      "cc-q-000033",
-      "cc-q-001705"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Serverless API"
     ],
@@ -3365,11 +2805,7 @@
     "description": "通过备份恢复掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-000185",
-      "cc-q-002891",
-      "cc-q-002255"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "备份恢复"
     ],
@@ -3389,11 +2825,7 @@
     "description": "通过成本优化掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-001927",
-      "cc-q-000894",
-      "cc-q-000086"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成本优化"
     ],
@@ -3413,11 +2845,7 @@
     "description": "通过权限配置掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-001580",
-      "cc-q-000932",
-      "cc-q-000003"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "权限配置"
     ],
@@ -3437,11 +2865,7 @@
     "description": "通过云架构设计掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-003147",
-      "cc-q-003562",
-      "cc-q-001272"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "云架构设计"
     ],
@@ -3461,11 +2885,7 @@
     "description": "通过部署静态网站掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-001944",
-      "cc-q-001717",
-      "cc-q-001211"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署静态网站"
     ],
@@ -3485,11 +2905,7 @@
     "description": "通过部署后端API掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-002904",
-      "cc-q-003052",
-      "cc-q-000832"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署后端API"
     ],
@@ -3509,11 +2925,7 @@
     "description": "通过绑定域名掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-001002",
-      "cc-q-003210",
-      "cc-q-000565"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "绑定域名"
     ],
@@ -3533,11 +2945,7 @@
     "description": "通过配置HTTPS掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-003154",
-      "cc-q-003283",
-      "cc-q-001778"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置HTTPS"
     ],
@@ -3557,11 +2965,7 @@
     "description": "通过对象存储上传掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-000346",
-      "cc-q-001047",
-      "cc-q-003654"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "对象存储上传"
     ],
@@ -3581,11 +2985,7 @@
     "description": "通过CDN加速掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-003193",
-      "cc-q-000198",
-      "cc-q-002055"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CDN加速"
     ],
@@ -3605,11 +3005,7 @@
     "description": "通过云数据库连接掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-003024",
-      "cc-q-002422",
-      "cc-q-000063"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "云数据库连接"
     ],
@@ -3629,11 +3025,7 @@
     "description": "通过安全组配置掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-003120",
-      "cc-q-003068",
-      "cc-q-000663"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "安全组配置"
     ],
@@ -3653,11 +3045,7 @@
     "description": "通过VPC子网划分掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-000294",
-      "cc-q-001009",
-      "cc-q-003039"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "VPC子网划分"
     ],
@@ -3677,11 +3065,7 @@
     "description": "通过负载均衡配置掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-001465",
-      "cc-q-003062",
-      "cc-q-000428"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "负载均衡配置"
     ],
@@ -3701,11 +3085,7 @@
     "description": "通过日志告警掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-000011",
-      "cc-q-000642",
-      "cc-q-000656"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志告警"
     ],
@@ -3725,11 +3105,7 @@
     "description": "通过Serverless API掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-003242",
-      "cc-q-003222",
-      "cc-q-000223"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Serverless API"
     ],
@@ -3749,11 +3125,7 @@
     "description": "通过备份恢复掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-001811",
-      "cc-q-001504",
-      "cc-q-002970"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "备份恢复"
     ],
@@ -3773,11 +3145,7 @@
     "description": "通过成本优化掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-000835",
-      "cc-q-000780",
-      "cc-q-001284"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成本优化"
     ],
@@ -3797,11 +3165,7 @@
     "description": "通过权限配置掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-000752",
-      "cc-q-002340",
-      "cc-q-001979"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "权限配置"
     ],
@@ -3821,11 +3185,7 @@
     "description": "通过云架构设计掌握云",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "cc-q-001228",
-      "cc-q-000573",
-      "cc-q-003588"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "云架构设计"
     ],
@@ -3845,11 +3205,7 @@
     "description": "通过部署静态网站掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-002244",
-      "cc-q-002157",
-      "cc-q-003098"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署静态网站"
     ],
@@ -3869,11 +3225,7 @@
     "description": "通过部署后端API掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-001396",
-      "cc-q-002665",
-      "cc-q-000235"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署后端API"
     ],
@@ -3893,11 +3245,7 @@
     "description": "通过绑定域名掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000347",
-      "cc-q-001620",
-      "cc-q-000858"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "绑定域名"
     ],
@@ -3917,11 +3265,7 @@
     "description": "通过配置HTTPS掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-001898",
-      "cc-q-001107",
-      "cc-q-001978"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置HTTPS"
     ],
@@ -3941,11 +3285,7 @@
     "description": "通过对象存储上传掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000912",
-      "cc-q-003268",
-      "cc-q-000672"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "对象存储上传"
     ],
@@ -3965,11 +3305,7 @@
     "description": "通过CDN加速掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-002177",
-      "cc-q-001968",
-      "cc-q-000349"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CDN加速"
     ],
@@ -3989,11 +3325,7 @@
     "description": "通过云数据库连接掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-001628",
-      "cc-q-003348",
-      "cc-q-003613"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "云数据库连接"
     ],
@@ -4013,11 +3345,7 @@
     "description": "通过安全组配置掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000682",
-      "cc-q-002642",
-      "cc-q-002859"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "安全组配置"
     ],
@@ -4037,11 +3365,7 @@
     "description": "通过VPC子网划分掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-003234",
-      "cc-q-003199",
-      "cc-q-002761"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "VPC子网划分"
     ],
@@ -4061,11 +3385,7 @@
     "description": "通过负载均衡配置掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-001471",
-      "cc-q-002445",
-      "cc-q-000714"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "负载均衡配置"
     ],
@@ -4085,11 +3405,7 @@
     "description": "通过日志告警掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-001753",
-      "cc-q-001931",
-      "cc-q-001630"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志告警"
     ],
@@ -4109,11 +3425,7 @@
     "description": "通过Serverless API掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000971",
-      "cc-q-000177",
-      "cc-q-003333"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Serverless API"
     ],
@@ -4133,11 +3445,7 @@
     "description": "通过备份恢复掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000451",
-      "cc-q-002134",
-      "cc-q-002981"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "备份恢复"
     ],
@@ -4157,11 +3465,7 @@
     "description": "通过成本优化掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-002997",
-      "cc-q-002243",
-      "cc-q-003257"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成本优化"
     ],
@@ -4181,11 +3485,7 @@
     "description": "通过权限配置掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-002603",
-      "cc-q-003641",
-      "cc-q-000070"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "权限配置"
     ],
@@ -4205,11 +3505,7 @@
     "description": "通过云架构设计掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-001994",
-      "cc-q-002132",
-      "cc-q-000122"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "云架构设计"
     ],
@@ -4229,11 +3525,7 @@
     "description": "通过部署静态网站掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000336",
-      "cc-q-000860",
-      "cc-q-002393"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署静态网站"
     ],
@@ -4253,11 +3545,7 @@
     "description": "通过部署后端API掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000554",
-      "cc-q-000154",
-      "cc-q-003238"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署后端API"
     ],
@@ -4277,11 +3565,7 @@
     "description": "通过绑定域名掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-003618",
-      "cc-q-001632",
-      "cc-q-000901"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "绑定域名"
     ],
@@ -4301,11 +3585,7 @@
     "description": "通过配置HTTPS掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000980",
-      "cc-q-001765",
-      "cc-q-001390"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置HTTPS"
     ],
@@ -4325,11 +3605,7 @@
     "description": "通过对象存储上传掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-003062",
-      "cc-q-003630",
-      "cc-q-002309"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "对象存储上传"
     ],
@@ -4349,11 +3625,7 @@
     "description": "通过CDN加速掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-001774",
-      "cc-q-002043",
-      "cc-q-002629"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CDN加速"
     ],
@@ -4373,11 +3645,7 @@
     "description": "通过云数据库连接掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000038",
-      "cc-q-000087",
-      "cc-q-002335"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "云数据库连接"
     ],
@@ -4397,11 +3665,7 @@
     "description": "通过安全组配置掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-001560",
-      "cc-q-001258",
-      "cc-q-000549"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "安全组配置"
     ],
@@ -4421,11 +3685,7 @@
     "description": "通过VPC子网划分掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-001279",
-      "cc-q-002603",
-      "cc-q-003209"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "VPC子网划分"
     ],
@@ -4445,11 +3705,7 @@
     "description": "通过负载均衡配置掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000016",
-      "cc-q-003079",
-      "cc-q-001636"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "负载均衡配置"
     ],
@@ -4469,11 +3725,7 @@
     "description": "通过日志告警掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-003269",
-      "cc-q-000770",
-      "cc-q-003578"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志告警"
     ],
@@ -4493,11 +3745,7 @@
     "description": "通过Serverless API掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-002370",
-      "cc-q-000436",
-      "cc-q-001381"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Serverless API"
     ],
@@ -4517,11 +3765,7 @@
     "description": "通过备份恢复掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-002774",
-      "cc-q-002304",
-      "cc-q-003658"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "备份恢复"
     ],
@@ -4541,11 +3785,7 @@
     "description": "通过成本优化掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000742",
-      "cc-q-002426",
-      "cc-q-000428"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成本优化"
     ],
@@ -4565,11 +3805,7 @@
     "description": "通过权限配置掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000947",
-      "cc-q-002690",
-      "cc-q-001812"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "权限配置"
     ],
@@ -4589,11 +3825,7 @@
     "description": "通过云架构设计掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-002790",
-      "cc-q-002676",
-      "cc-q-001458"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "云架构设计"
     ],
@@ -4613,11 +3845,7 @@
     "description": "通过部署静态网站掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-001948",
-      "cc-q-000313",
-      "cc-q-002850"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署静态网站"
     ],
@@ -4637,11 +3865,7 @@
     "description": "通过部署后端API掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-003168",
-      "cc-q-000541",
-      "cc-q-003565"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署后端API"
     ],
@@ -4661,11 +3885,7 @@
     "description": "通过绑定域名掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-001796",
-      "cc-q-001120",
-      "cc-q-001960"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "绑定域名"
     ],
@@ -4685,11 +3905,7 @@
     "description": "通过配置HTTPS掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-001552",
-      "cc-q-002612",
-      "cc-q-000172"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置HTTPS"
     ],
@@ -4709,11 +3925,7 @@
     "description": "通过对象存储上传掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-001483",
-      "cc-q-001716",
-      "cc-q-003688"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "对象存储上传"
     ],
@@ -4733,11 +3945,7 @@
     "description": "通过CDN加速掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000164",
-      "cc-q-000653",
-      "cc-q-001827"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CDN加速"
     ],
@@ -4757,11 +3965,7 @@
     "description": "通过云数据库连接掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-002046",
-      "cc-q-002072",
-      "cc-q-003144"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "云数据库连接"
     ],
@@ -4781,11 +3985,7 @@
     "description": "通过安全组配置掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-001298",
-      "cc-q-002836",
-      "cc-q-002496"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "安全组配置"
     ],
@@ -4805,11 +4005,7 @@
     "description": "通过VPC子网划分掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000844",
-      "cc-q-003477",
-      "cc-q-000973"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "VPC子网划分"
     ],
@@ -4829,11 +4025,7 @@
     "description": "通过负载均衡配置掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-002279",
-      "cc-q-002750",
-      "cc-q-000232"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "负载均衡配置"
     ],
@@ -4853,11 +4045,7 @@
     "description": "通过日志告警掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-001569",
-      "cc-q-002874",
-      "cc-q-001678"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志告警"
     ],
@@ -4877,11 +4065,7 @@
     "description": "通过Serverless API掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000500",
-      "cc-q-002249",
-      "cc-q-001769"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Serverless API"
     ],
@@ -4901,11 +4085,7 @@
     "description": "通过备份恢复掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-003677",
-      "cc-q-001187",
-      "cc-q-003651"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "备份恢复"
     ],
@@ -4925,11 +4105,7 @@
     "description": "通过成本优化掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000038",
-      "cc-q-003506",
-      "cc-q-003654"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成本优化"
     ],
@@ -4949,11 +4125,7 @@
     "description": "通过权限配置掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000914",
-      "cc-q-001466",
-      "cc-q-000895"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "权限配置"
     ],
@@ -4973,11 +4145,7 @@
     "description": "通过云架构设计掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-003689",
-      "cc-q-000388",
-      "cc-q-001611"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "云架构设计"
     ],
@@ -4997,11 +4165,7 @@
     "description": "通过部署静态网站掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000095",
-      "cc-q-003412",
-      "cc-q-003478"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署静态网站"
     ],
@@ -5021,11 +4185,7 @@
     "description": "通过部署后端API掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-002988",
-      "cc-q-002559",
-      "cc-q-000614"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署后端API"
     ],
@@ -5045,11 +4205,7 @@
     "description": "通过绑定域名掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-001790",
-      "cc-q-003002",
-      "cc-q-002232"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "绑定域名"
     ],
@@ -5069,11 +4225,7 @@
     "description": "通过配置HTTPS掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000054",
-      "cc-q-000229",
-      "cc-q-000974"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置HTTPS"
     ],
@@ -5093,11 +4245,7 @@
     "description": "通过对象存储上传掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-002731",
-      "cc-q-002264",
-      "cc-q-000963"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "对象存储上传"
     ],
@@ -5117,11 +4265,7 @@
     "description": "通过CDN加速掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-002892",
-      "cc-q-000949",
-      "cc-q-001230"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CDN加速"
     ],
@@ -5141,11 +4285,7 @@
     "description": "通过云数据库连接掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000445",
-      "cc-q-000541",
-      "cc-q-000729"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "云数据库连接"
     ],
@@ -5165,11 +4305,7 @@
     "description": "通过安全组配置掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000942",
-      "cc-q-002025",
-      "cc-q-000827"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "安全组配置"
     ],
@@ -5189,11 +4325,7 @@
     "description": "通过VPC子网划分掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-003337",
-      "cc-q-001816",
-      "cc-q-002983"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "VPC子网划分"
     ],
@@ -5213,11 +4345,7 @@
     "description": "通过负载均衡配置掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-002351",
-      "cc-q-001951",
-      "cc-q-001763"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "负载均衡配置"
     ],
@@ -5237,11 +4365,7 @@
     "description": "通过日志告警掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-003189",
-      "cc-q-003149",
-      "cc-q-001189"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志告警"
     ],
@@ -5261,11 +4385,7 @@
     "description": "通过Serverless API掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000933",
-      "cc-q-002589",
-      "cc-q-000581"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Serverless API"
     ],
@@ -5285,11 +4405,7 @@
     "description": "通过备份恢复掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-002235",
-      "cc-q-001743",
-      "cc-q-001027"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "备份恢复"
     ],
@@ -5309,11 +4425,7 @@
     "description": "通过成本优化掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000395",
-      "cc-q-001543",
-      "cc-q-002113"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成本优化"
     ],
@@ -5333,11 +4445,7 @@
     "description": "通过权限配置掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-003092",
-      "cc-q-000783",
-      "cc-q-002167"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "权限配置"
     ],
@@ -5357,11 +4465,7 @@
     "description": "通过云架构设计掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000568",
-      "cc-q-003142",
-      "cc-q-002021"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "云架构设计"
     ],
@@ -5381,11 +4485,7 @@
     "description": "通过部署静态网站掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-002895",
-      "cc-q-002843",
-      "cc-q-001213"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署静态网站"
     ],
@@ -5405,11 +4505,7 @@
     "description": "通过部署后端API掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-001035",
-      "cc-q-002851",
-      "cc-q-003182"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署后端API"
     ],
@@ -5429,11 +4525,7 @@
     "description": "通过绑定域名掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000425",
-      "cc-q-000479",
-      "cc-q-001146"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "绑定域名"
     ],
@@ -5453,11 +4545,7 @@
     "description": "通过配置HTTPS掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-001764",
-      "cc-q-001176",
-      "cc-q-001740"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置HTTPS"
     ],
@@ -5477,11 +4565,7 @@
     "description": "通过对象存储上传掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000474",
-      "cc-q-001621",
-      "cc-q-001231"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "对象存储上传"
     ],
@@ -5501,11 +4585,7 @@
     "description": "通过CDN加速掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-001260",
-      "cc-q-002827",
-      "cc-q-001033"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CDN加速"
     ],
@@ -5525,11 +4605,7 @@
     "description": "通过云数据库连接掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-002296",
-      "cc-q-000936",
-      "cc-q-001453"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "云数据库连接"
     ],
@@ -5549,11 +4625,7 @@
     "description": "通过安全组配置掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-002810",
-      "cc-q-002228",
-      "cc-q-000743"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "安全组配置"
     ],
@@ -5573,11 +4645,7 @@
     "description": "通过VPC子网划分掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-001239",
-      "cc-q-003174",
-      "cc-q-001855"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "VPC子网划分"
     ],
@@ -5597,11 +4665,7 @@
     "description": "通过负载均衡配置掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-001247",
-      "cc-q-002370",
-      "cc-q-000536"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "负载均衡配置"
     ],
@@ -5621,11 +4685,7 @@
     "description": "通过日志告警掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-002261",
-      "cc-q-003274",
-      "cc-q-000294"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志告警"
     ],
@@ -5645,11 +4705,7 @@
     "description": "通过Serverless API掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-001799",
-      "cc-q-002322",
-      "cc-q-001809"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Serverless API"
     ],
@@ -5669,11 +4725,7 @@
     "description": "通过备份恢复掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-003051",
-      "cc-q-002279",
-      "cc-q-003568"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "备份恢复"
     ],
@@ -5693,11 +4745,7 @@
     "description": "通过成本优化掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000542",
-      "cc-q-003142",
-      "cc-q-001150"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成本优化"
     ],
@@ -5717,11 +4765,7 @@
     "description": "通过权限配置掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-001555",
-      "cc-q-003553",
-      "cc-q-002517"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "权限配置"
     ],
@@ -5741,11 +4785,7 @@
     "description": "通过云架构设计掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000316",
-      "cc-q-002069",
-      "cc-q-001751"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "云架构设计"
     ],
@@ -5765,11 +4805,7 @@
     "description": "通过部署静态网站掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-001166",
-      "cc-q-003570",
-      "cc-q-000649"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署静态网站"
     ],
@@ -5789,11 +4825,7 @@
     "description": "通过部署后端API掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000055",
-      "cc-q-000114",
-      "cc-q-000160"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署后端API"
     ],
@@ -5813,11 +4845,7 @@
     "description": "通过绑定域名掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-002138",
-      "cc-q-001897",
-      "cc-q-000217"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "绑定域名"
     ],
@@ -5837,11 +4865,7 @@
     "description": "通过配置HTTPS掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000009",
-      "cc-q-000953",
-      "cc-q-000834"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置HTTPS"
     ],
@@ -5861,11 +4885,7 @@
     "description": "通过对象存储上传掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-001903",
-      "cc-q-000995",
-      "cc-q-000519"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "对象存储上传"
     ],
@@ -5885,11 +4905,7 @@
     "description": "通过CDN加速掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-001296",
-      "cc-q-000322",
-      "cc-q-003608"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CDN加速"
     ],
@@ -5909,11 +4925,7 @@
     "description": "通过云数据库连接掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-002574",
-      "cc-q-001748",
-      "cc-q-001629"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "云数据库连接"
     ],
@@ -5933,11 +4945,7 @@
     "description": "通过安全组配置掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000641",
-      "cc-q-000918",
-      "cc-q-001960"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "安全组配置"
     ],
@@ -5957,11 +4965,7 @@
     "description": "通过VPC子网划分掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000436",
-      "cc-q-000796",
-      "cc-q-001678"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "VPC子网划分"
     ],
@@ -5981,11 +4985,7 @@
     "description": "通过负载均衡配置掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-001817",
-      "cc-q-002112",
-      "cc-q-002215"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "负载均衡配置"
     ],
@@ -6005,11 +5005,7 @@
     "description": "通过日志告警掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000291",
-      "cc-q-002459",
-      "cc-q-001783"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志告警"
     ],
@@ -6029,11 +5025,7 @@
     "description": "通过Serverless API掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-001566",
-      "cc-q-001290",
-      "cc-q-000596"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Serverless API"
     ],
@@ -6053,11 +5045,7 @@
     "description": "通过备份恢复掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000333",
-      "cc-q-003377",
-      "cc-q-003429"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "备份恢复"
     ],
@@ -6077,11 +5065,7 @@
     "description": "通过成本优化掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000167",
-      "cc-q-000457",
-      "cc-q-001970"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "成本优化"
     ],
@@ -6101,11 +5085,7 @@
     "description": "通过权限配置掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-001079",
-      "cc-q-002180",
-      "cc-q-003687"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "权限配置"
     ],
@@ -6125,11 +5105,7 @@
     "description": "通过云架构设计掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-000546",
-      "cc-q-001533",
-      "cc-q-001574"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "云架构设计"
     ],
@@ -6149,11 +5125,7 @@
     "description": "通过部署静态网站掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-003081",
-      "cc-q-001540",
-      "cc-q-001346"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署静态网站"
     ],
@@ -6173,11 +5145,7 @@
     "description": "通过部署后端API掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-001060",
-      "cc-q-003375",
-      "cc-q-003009"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署后端API"
     ],
@@ -6197,11 +5165,7 @@
     "description": "通过绑定域名掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-001198",
-      "cc-q-001064",
-      "cc-q-003674"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "绑定域名"
     ],
@@ -6221,11 +5185,7 @@
     "description": "通过配置HTTPS掌握云",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "cc-q-002022",
-      "cc-q-000915",
-      "cc-q-002879"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置HTTPS"
     ],

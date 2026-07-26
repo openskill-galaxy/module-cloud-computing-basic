@@ -1,218 +1,428 @@
 [
   {
     "id": "mod-cloud-computing-basic-q-1",
-    "slug": "question-course-1-2",
+    "slug": "question-1",
     "type": "single",
-    "stem": "在学习 [云计算与云服务基础] 的过程里，关于“云计算与云服务基础 环境依赖搭建与运行机制”的核心考点，以下表述最为准确的是？",
+    "stem": "IaaS、PaaS、SaaS 三种云服务模式中，用户责任最少、只需直接使用软件功能的是？",
     "options": [
-      {
-        "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
-      },
-      {
-        "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
-      },
-      {
-        "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
-      },
-      {
-        "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
-      }
+      {"key": "A", "text": "IaaS"},
+      {"key": "B", "text": "PaaS"},
+      {"key": "C", "text": "SaaS"},
+      {"key": "D", "text": "FaaS"}
     ],
-    "answer": [
-      "0"
-    ],
-    "explanation": "关于“云计算与云服务基础 环境依赖搭建与运行机制”的正确答案为 A。解析：在 云计算与云服务基础 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
-    "tags": [
-      "云计算与云服务基础",
-      "基础考点"
-    ],
-    "difficulty": "medium",
-    "chapter": "course-1",
+    "answer": ["C"],
+    "explanation": "SaaS（软件即服务，如在线邮箱、在线文档）由服务商托管整个应用栈，用户只管使用软件本身。IaaS（如云服务器 ECS）用户还要自己管操作系统、中间件和应用；PaaS（如托管数据库、应用托管平台）用户管应用和数据；FaaS 属于 Serverless 计算形态，用户仍需编写和维护函数代码。",
+    "tags": ["云服务模式"],
+    "difficulty": "easy",
+    "chapter": "mod-cloud-computing-basic-c-1",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 2
   },
   {
     "id": "mod-cloud-computing-basic-q-2",
-    "slug": "question-course-1-3",
+    "slug": "question-2",
     "type": "single",
-    "stem": "在学习 [云计算与云服务基础] 的过程里，关于“云计算与云服务基础 配置文件覆盖与属性解析”的核心考点，以下表述最为准确的是？",
+    "stem": "在云上购买一台云服务器（如阿里云 ECS、AWS EC2）属于哪种云服务模式？",
     "options": [
-      {
-        "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
-      },
-      {
-        "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
-      },
-      {
-        "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
-      },
-      {
-        "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
-      }
+      {"key": "A", "text": "IaaS（基础设施即服务）"},
+      {"key": "B", "text": "PaaS（平台即服务）"},
+      {"key": "C", "text": "SaaS（软件即服务）"},
+      {"key": "D", "text": "DaaS（数据即服务）"}
     ],
-    "answer": [
-      "0"
-    ],
-    "explanation": "关于“云计算与云服务基础 配置文件覆盖与属性解析”的正确答案为 A。解析：在 云计算与云服务基础 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
-    "tags": [
-      "云计算与云服务基础",
-      "基础考点"
-    ],
-    "difficulty": "medium",
-    "chapter": "course-1",
+    "answer": ["A"],
+    "explanation": "云服务器提供的是虚拟化的计算、存储、网络等基础设施资源，操作系统之上的一切（运行环境、中间件、应用、数据）都由用户自行安装和维护，是典型的 IaaS。若使用托管的应用运行平台则是 PaaS，直接用现成软件则是 SaaS。",
+    "tags": ["云服务器", "云服务模式"],
+    "difficulty": "easy",
+    "chapter": "mod-cloud-computing-basic-c-2",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 2
   },
   {
     "id": "mod-cloud-computing-basic-q-3",
-    "slug": "question-course-2-4",
+    "slug": "question-3",
     "type": "single",
-    "stem": "在学习 [云计算与云服务基础] 的过程里，关于“云计算与云服务基础 API 接口规范与数据通信”的核心考点，以下表述最为准确的是？",
+    "stem": "关于 VPC（专有网络/虚拟私有云）的描述，正确的是？",
     "options": [
-      {
-        "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
-      },
-      {
-        "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
-      },
-      {
-        "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
-      },
-      {
-        "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
-      }
+      {"key": "A", "text": "VPC 是用户在云上的逻辑隔离网络空间，可自定义网段、子网和路由表"},
+      {"key": "B", "text": "同一地域内所有租户的云服务器默认在同一个二层网络内互通"},
+      {"key": "C", "text": "VPC 内的实例必须绑定公网 IP 才能互相通信"},
+      {"key": "D", "text": "VPC 只能使用云厂商固定分配的网段，不可自选"}
     ],
-    "answer": [
-      "0"
-    ],
-    "explanation": "关于“云计算与云服务基础 API 接口规范与数据通信”的正确答案为 A。解析：在 云计算与云服务基础 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
-    "tags": [
-      "云计算与云服务基础",
-      "基础考点"
-    ],
+    "answer": ["A"],
+    "explanation": "VPC 为每个租户提供逻辑隔离的私有网络，用户可自选私网网段（如 10.0.0.0/16）、划分交换机/子网、配置路由表和网关。不同租户的 VPC 彼此隔离（B 错）；VPC 内实例通过私网地址即可互通，公网 IP 只用于访问互联网（C 错）；网段由用户自定义（D 错）。",
+    "tags": ["VPC", "云网络"],
     "difficulty": "medium",
-    "chapter": "course-2",
+    "chapter": "mod-cloud-computing-basic-c-3",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 3
   },
   {
     "id": "mod-cloud-computing-basic-q-4",
-    "slug": "question-course-2-5",
+    "slug": "question-4",
     "type": "single",
-    "stem": "在学习 [云计算与云服务基础] 的过程里，关于“云计算与云服务基础 核心控制器与数据校验机制”的核心考点，以下表述最为准确的是？",
+    "stem": "对象存储（如 OSS、S3)最适合下列哪种场景？",
     "options": [
-      {
-        "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
-      },
-      {
-        "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
-      },
-      {
-        "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
-      },
-      {
-        "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
-      }
+      {"key": "A", "text": "存放图片、视频、备份等海量非结构化文件，并通过 URL 访问"},
+      {"key": "B", "text": "作为关系型数据库的数据文件磁盘"},
+      {"key": "C", "text": "需要 POSIX 文件系统语义的多机共享挂载"},
+      {"key": "D", "text": "作为操作系统的启动盘"}
     ],
-    "answer": [
-      "0"
-    ],
-    "explanation": "关于“云计算与云服务基础 核心控制器与数据校验机制”的正确答案为 A。解析：在 云计算与云服务基础 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
-    "tags": [
-      "云计算与云服务基础",
-      "基础考点"
-    ],
-    "difficulty": "medium",
-    "chapter": "course-2",
+    "answer": ["A"],
+    "explanation": "对象存储以 Bucket/Object 模型管理数据，容量近乎无限、按量付费、天然支持 HTTP 访问和 CDN 加速，是图片、音视频、日志归档、静态网站的首选。它不提供块设备语义，不能当数据库磁盘或系统盘（B、D 应使用块存储/云盘）；需要 POSIX 共享挂载应选文件存储 NAS（C 错）。",
+    "tags": ["对象存储"],
+    "difficulty": "easy",
+    "chapter": "mod-cloud-computing-basic-c-1",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 2
   },
   {
     "id": "mod-cloud-computing-basic-q-5",
-    "slug": "question-course-3-6",
+    "slug": "question-5",
     "type": "single",
-    "stem": "在学习 [云计算与云服务基础] 的过程里，关于“云计算与云服务基础 缓存优化与垃圾回收调优”的核心考点，以下表述最为准确的是？",
+    "stem": "云安全组（Security Group）的本质是？",
     "options": [
-      {
-        "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
-      },
-      {
-        "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
-      },
-      {
-        "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
-      },
-      {
-        "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
-      }
+      {"key": "A", "text": "作用于云服务器实例网卡的虚拟防火墙，按规则控制出入流量"},
+      {"key": "B", "text": "一组拥有相同登录密码的服务器集合"},
+      {"key": "C", "text": "对存储数据进行加密的密钥管理服务"},
+      {"key": "D", "text": "云平台的用户权限分组功能"}
     ],
-    "answer": [
-      "0"
-    ],
-    "explanation": "关于“云计算与云服务基础 缓存优化与垃圾回收调优”的正确答案为 A。解析：在 云计算与云服务基础 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
-    "tags": [
-      "云计算与云服务基础",
-      "基础考点"
-    ],
-    "difficulty": "medium",
-    "chapter": "course-3",
+    "answer": ["A"],
+    "explanation": "安全组是实例级虚拟防火墙，通过入方向/出方向规则（协议、端口、源/目的地址）控制流量，通常是有状态的——放行的入站连接其回包自动放行。它与登录凭证无关（B 错），与数据加密 KMS 无关（C 错），与 IAM 用户分组也是不同维度的概念（D 错）。",
+    "tags": ["安全组", "云网络"],
+    "difficulty": "easy",
+    "chapter": "mod-cloud-computing-basic-c-2",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 2
   },
   {
     "id": "mod-cloud-computing-basic-q-6",
-    "slug": "question-course-3-7",
+    "slug": "question-6",
     "type": "single",
-    "stem": "在学习 [云计算与云服务基础] 的过程里，关于“云计算与云服务基础 可观测性日志与分布式链路监控”的核心考点，以下表述最为准确的是？",
+    "stem": "网站部署后发现 80 端口无法从外网访问，服务器内 curl localhost:80 正常。在云环境下最应优先排查的是？",
     "options": [
-      {
-        "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
-      },
-      {
-        "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
-      },
-      {
-        "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
-      },
-      {
-        "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
-      }
+      {"key": "A", "text": "安全组是否放行了 80 端口的入方向规则（以及系统防火墙）"},
+      {"key": "B", "text": "网站代码是否存在语法错误"},
+      {"key": "C", "text": "数据库连接池配置是否过小"},
+      {"key": "D", "text": "域名备案是否过期导致端口被关闭"}
     ],
-    "answer": [
-      "0"
-    ],
-    "explanation": "关于“云计算与云服务基础 可观测性日志与分布式链路监控”的正确答案为 A。解析：在 云计算与云服务基础 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
-    "tags": [
-      "云计算与云服务基础",
-      "基础考点"
-    ],
+    "answer": ["A"],
+    "explanation": "本机 curl 正常说明服务进程和代码没问题，问题出在网络路径上。云环境最常见的原因就是安全组没有放行 80 端口入方向，其次是系统内防火墙（firewalld/ufw/iptables）。代码错误会导致本地访问也异常（B 错）；数据库问题表现为响应错误而非端口不通（C 错）；备案问题通常表现为域名访问被拦截，与 IP 直连端口不通是不同现象（D 错）。",
+    "tags": ["云服务器", "故障排查"],
     "difficulty": "medium",
-    "chapter": "course-3",
+    "chapter": "mod-cloud-computing-basic-c-3",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-cloud-computing-basic-q-7",
+    "slug": "question-7",
+    "type": "single",
+    "stem": "CDN 加速静态资源的基本原理是？",
+    "options": [
+      {"key": "A", "text": "将内容缓存到离用户最近的边缘节点，用户请求就近命中缓存"},
+      {"key": "B", "text": "把源站服务器的 CPU 主频动态提高"},
+      {"key": "C", "text": "把所有请求集中转发到一台高性能中心服务器"},
+      {"key": "D", "text": "对资源文件进行加密压缩后传输"}
+    ],
+    "answer": ["A"],
+    "explanation": "CDN 通过 DNS 调度把用户请求导向地理上/网络上最近的边缘缓存节点，命中缓存则直接返回，未命中才回源拉取，从而降低时延、减轻源站压力。它不改变源站硬件性能（B 错）；集中转发与 CDN 的分布式思想相反（C 错）；压缩传输是 HTTP 层优化，不是 CDN 的核心机制（D 错）。",
+    "tags": ["CDN"],
+    "difficulty": "easy",
+    "chapter": "mod-cloud-computing-basic-c-1",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-cloud-computing-basic-q-8",
+    "slug": "question-8",
+    "type": "single",
+    "stem": "CDN 更新了源站文件后用户仍访问到旧内容，最直接有效的处理方式是？",
+    "options": [
+      {"key": "A", "text": "对该 URL 执行 CDN 缓存刷新（Purge），或采用文件名带版本号/哈希的策略"},
+      {"key": "B", "text": "重启源站服务器"},
+      {"key": "C", "text": "把域名解析从 CDN 切回源站并永久停用 CDN"},
+      {"key": "D", "text": "等待用户自行清空浏览器缓存"}
+    ],
+    "answer": ["A"],
+    "explanation": "旧内容来自 CDN 边缘节点缓存，主动提交刷新/预热任务可使缓存立即失效；工程上更推荐静态资源文件名带内容哈希（如 app.3f2a1c.js），发布新版本即换 URL，天然避免缓存问题。重启源站不影响边缘缓存（B 错）；停用 CDN 因噎废食（C 错）；被动等待不可控且浏览器缓存只是其中一层（D 错）。",
+    "tags": ["CDN", "缓存"],
+    "difficulty": "medium",
+    "chapter": "mod-cloud-computing-basic-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-cloud-computing-basic-q-9",
+    "slug": "question-9",
+    "type": "single",
+    "stem": "关于云数据库（如 RDS）相比自建数据库的优势，说法最准确的是？",
+    "options": [
+      {"key": "A", "text": "提供自动备份、监控告警、高可用主备切换等托管能力，降低运维负担"},
+      {"key": "B", "text": "云数据库的 SQL 语法与自建数据库完全不同，性能天然高十倍"},
+      {"key": "C", "text": "使用云数据库后应用代码无需再考虑慢查询优化"},
+      {"key": "D", "text": "云数据库不需要设置账号密码，默认对公网开放"}
+    ],
+    "answer": ["A"],
+    "explanation": "RDS 类托管数据库的核心价值在于把备份恢复、补丁升级、监控、主备高可用等运维工作交给云厂商，引擎本身仍是 MySQL/PostgreSQL 等标准数据库，语法兼容（B 错）；索引设计和慢查询优化依然是开发者的责任（C 错）；云数据库同样需要账号密码和白名单/安全组控制，默认开放公网是严重安全错误（D 错）。",
+    "tags": ["云数据库"],
+    "difficulty": "easy",
+    "chapter": "mod-cloud-computing-basic-c-3",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-cloud-computing-basic-q-10",
+    "slug": "question-10",
+    "type": "single",
+    "stem": "Serverless / FaaS（函数计算）最典型的计费与运行特征是？",
+    "options": [
+      {"key": "A", "text": "按请求次数和实际执行时长计费，空闲时不产生计算费用，平台自动弹性伸缩"},
+      {"key": "B", "text": "按包年包月固定付费，需要预留固定数量的服务器"},
+      {"key": "C", "text": "函数必须 7×24 小时常驻内存运行"},
+      {"key": "D", "text": "开发者需要自行管理函数运行所在的操作系统补丁"}
+    ],
+    "answer": ["A"],
+    "explanation": "FaaS 的核心特征：事件驱动、按调用量和执行时长（GB-秒）计费、自动从 0 扩缩容，空闲时无实例运行也就没有计算费用；代价是存在冷启动延迟。包年包月预留是传统 IaaS 模式（B 错）；函数按需拉起而非常驻（C 错）；OS 层完全由平台托管（D 错）。",
+    "tags": ["Serverless"],
+    "difficulty": "medium",
+    "chapter": "mod-cloud-computing-basic-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-cloud-computing-basic-q-11",
+    "slug": "question-11",
+    "type": "single",
+    "stem": "云厂商的“地域（Region）”与“可用区（Availability Zone）”的关系是？",
+    "options": [
+      {"key": "A", "text": "一个地域包含多个可用区，可用区之间电力网络独立、故障隔离，彼此低延迟互联"},
+      {"key": "B", "text": "可用区是比地域更大的概念，一个可用区包含多个地域"},
+      {"key": "C", "text": "同一地域的所有可用区共用同一个机房和同一路电力"},
+      {"key": "D", "text": "跨可用区部署与单可用区部署的容灾能力完全相同"}
+    ],
+    "answer": ["A"],
+    "explanation": "Region 是地理区域（如华东1、us-east-1），其下有多个 AZ；每个 AZ 是电力、制冷、网络独立的一个或一组机房，单 AZ 故障不影响其它 AZ，AZ 间以低延迟专线互联。因此把应用和数据库跨 AZ 部署是云上高可用的基本手段。B 层级颠倒；C 与 AZ 的隔离设计相悖；D 忽略了跨 AZ 才能抵御机房级故障。",
+    "tags": ["云架构", "高可用"],
+    "difficulty": "medium",
+    "chapter": "mod-cloud-computing-basic-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-cloud-computing-basic-q-12",
+    "slug": "question-12",
+    "type": "single",
+    "stem": "云上弹性伸缩（Auto Scaling）根据 CPU 使用率自动增减实例，为使新实例自动承接流量，通常需要与哪种服务配合？",
+    "options": [
+      {"key": "A", "text": "负载均衡（SLB/ELB），新实例注册到后端服务器组自动接收流量"},
+      {"key": "B", "text": "对象存储，把请求写入 Bucket 由实例轮询"},
+      {"key": "C", "text": "DNS 手工修改解析记录指向新实例"},
+      {"key": "D", "text": "云监控，仅发送告警短信由运维手动扩容"}
+    ],
+    "answer": ["A"],
+    "explanation": "弹性伸缩组与负载均衡联动是标准架构：扩容出的新实例自动注册进负载均衡后端并通过健康检查后接流，缩容时先摘除再释放，整个过程无需人工。对象存储不是流量入口（B 错）；手工改 DNS 有生效延迟且违背“自动”初衷（C 错）；仅告警人工处理不是弹性伸缩（D 错）。",
+    "tags": ["弹性伸缩", "负载均衡"],
+    "difficulty": "medium",
+    "chapter": "mod-cloud-computing-basic-c-3",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-cloud-computing-basic-q-13",
+    "slug": "question-13",
+    "type": "single",
+    "stem": "把 AccessKey ID/Secret 硬编码进代码并推送到公开 Git 仓库的主要风险与正确做法是？",
+    "options": [
+      {"key": "A", "text": "密钥会被扫描窃取导致云资源被盗用，应改用环境变量/密钥管理服务并遵循最小权限，实例上推荐用 RAM 角色临时凭证"},
+      {"key": "B", "text": "没有风险，AccessKey 泄露后别人没有控制台密码也无法使用"},
+      {"key": "C", "text": "只需把仓库改为私有即可彻底消除已泄露密钥的风险"},
+      {"key": "D", "text": "把密钥用 Base64 编码后再写入代码即可安全"}
+    ],
+    "answer": ["A"],
+    "explanation": "AccessKey 即 API 身份凭证，泄露后攻击者可直接调用 API 开机器挖矿、拖数据，公开仓库会被自动化扫描器分钟级发现。正确做法：凭证放环境变量或 KMS/Secrets Manager，云服务器上用实例 RAM 角色获取自动轮转的临时 STS 凭证，并对密钥做最小权限授权；已泄露必须立即禁用轮换（改私有仓库无法撤销已泄露内容，C 错）。Base64 只是编码不是加密（D 错）。",
+    "tags": ["云安全", "AccessKey"],
+    "difficulty": "hard",
+    "chapter": "mod-cloud-computing-basic-c-1",
+    "knowledge_points": [],
+    "estimated_time": 4
+  },
+  {
+    "id": "mod-cloud-computing-basic-q-14",
+    "slug": "question-14",
+    "type": "single",
+    "stem": "对象存储 Bucket 设置为“公共读”最可能带来的风险是？",
+    "options": [
+      {"key": "A", "text": "存放的私密文件（合同、身份证照片、数据库备份）可被任何人通过 URL 直接下载"},
+      {"key": "B", "text": "Bucket 会自动删除超过 30 天的文件"},
+      {"key": "C", "text": "上传速度会显著下降"},
+      {"key": "D", "text": "仅允许 GET 请求会导致网站无法正常显示图片"}
+    ],
+    "answer": ["A"],
+    "explanation": "公共读意味着无需任何签名即可访问 Bucket 内所有对象，历史上大量数据泄露事件源于误配的公开 Bucket。正确做法：默认私有，对外访问用带过期时间的签名 URL 或走 CDN + 鉴权；敏感数据加密存储并开启访问日志审计。B、C 与 ACL 无关；D 说反了，公共读恰恰是许多静态图床的工作方式，问题在于不该公开的文件被公开。",
+    "tags": ["对象存储", "云安全"],
+    "difficulty": "medium",
+    "chapter": "mod-cloud-computing-basic-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-cloud-computing-basic-q-15",
+    "slug": "question-15",
+    "type": "multiple",
+    "stem": "关于云计算按付费与部署形态的分类，下列说法正确的有哪些？",
+    "options": [
+      {"key": "A", "text": "公有云由云厂商建设运营，多租户共享基础设施"},
+      {"key": "B", "text": "私有云为单一组织专用，可部署在自有机房"},
+      {"key": "C", "text": "混合云指同时使用公有云与私有云并将其打通协同"},
+      {"key": "D", "text": "按量付费模式必须一次性支付全年费用"}
+    ],
+    "answer": ["A", "B", "C"],
+    "explanation": "公有云多租户共享、弹性按需（A 对）；私有云专属单一组织、可控性强（B 对）；混合云兼顾两者，常见形态如敏感数据放私有云、弹性业务放公有云（C 对）。按量付费（Pay-as-you-go）正是用多少付多少、无需预付，预付全年的是包年包月/预留实例模式（D 错）。",
+    "tags": ["云计算概念"],
+    "difficulty": "easy",
+    "chapter": "mod-cloud-computing-basic-c-3",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-cloud-computing-basic-q-16",
+    "slug": "question-16",
+    "type": "multiple",
+    "stem": "以下哪些属于云上部署 Web 应用的高可用最佳实践？",
+    "options": [
+      {"key": "A", "text": "应用实例跨可用区部署，前置负载均衡分发流量"},
+      {"key": "B", "text": "数据库启用主备/多副本并定期演练故障切换"},
+      {"key": "C", "text": "对关键数据配置自动备份和异地容灾"},
+      {"key": "D", "text": "把应用、数据库、缓存全部部署在同一台高配云服务器上以减少网络开销"}
+    ],
+    "answer": ["A", "B", "C"],
+    "explanation": "跨 AZ 多实例 + 负载均衡消除机房级和单机级单点（A 对）；数据库高可用与定期切换演练保证故障时真正能切（B 对）；备份与异地容灾抵御误删和区域级灾难（C 对）。全部署在一台机器是典型单点架构，任何故障即全站不可用，与高可用背道而驰（D 错）。",
+    "tags": ["高可用", "云架构"],
+    "difficulty": "medium",
+    "chapter": "mod-cloud-computing-basic-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-cloud-computing-basic-q-17",
+    "slug": "question-17",
+    "type": "multiple",
+    "stem": "关于云存储类型的选型，下列匹配正确的有哪些？",
+    "options": [
+      {"key": "A", "text": "块存储（云盘）：挂载给云服务器做系统盘/数据盘，提供低延迟随机读写"},
+      {"key": "B", "text": "文件存储（NAS）：多台服务器共享挂载，提供 NFS/SMB 文件系统语义"},
+      {"key": "C", "text": "对象存储（OSS/S3）：HTTP 接口访问海量非结构化数据，适合图片视频与备份归档"},
+      {"key": "D", "text": "对象存储：适合直接作为 MySQL 的数据目录以获得最高性能"}
+    ],
+    "answer": ["A", "B", "C"],
+    "explanation": "三类存储各有定位：块存储是裸设备级低延迟存储，服务于单机挂载场景（A 对）；NAS 提供共享 POSIX 文件访问，适合多机共享目录（B 对）；对象存储面向海量对象的 HTTP 访问（C 对）。MySQL 需要块设备的低延迟随机 IO 和文件系统语义，对象存储的最终一致、高延迟 HTTP 访问模型完全不适合做数据库存储（D 错）。",
+    "tags": ["云存储", "选型"],
+    "difficulty": "medium",
+    "chapter": "mod-cloud-computing-basic-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-cloud-computing-basic-q-18",
+    "slug": "question-18",
+    "type": "multiple",
+    "stem": "关于云账号与访问控制（IAM/RAM）的安全实践，正确的有哪些？",
+    "options": [
+      {"key": "A", "text": "日常操作使用子账号，主账号（根账号）开启 MFA 并尽量不用"},
+      {"key": "B", "text": "按最小权限原则给子账号授权，而不是统一授予管理员权限"},
+      {"key": "C", "text": "定期轮换 AccessKey，删除长期未使用的凭证"},
+      {"key": "D", "text": "团队所有成员共用同一个子账号便于统一管理"}
+    ],
+    "answer": ["A", "B", "C"],
+    "explanation": "根账号权限不可限制，应锁进保险箱式管理并开 MFA，日常用子账号（A 对）；最小权限缩小凭证泄露的爆炸半径（B 对）；定期轮换和清理闲置密钥减少长期凭证风险（C 对）。共用账号导致操作无法审计追责、密码扩散、离职回收困难，正确做法是一人一账号 + 用户组授权（D 错）。",
+    "tags": ["云安全", "IAM"],
+    "difficulty": "medium",
+    "chapter": "mod-cloud-computing-basic-c-3",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-cloud-computing-basic-q-19",
+    "slug": "question-19",
+    "type": "judge",
+    "stem": "弹性是云计算的核心特征之一：资源可以按需扩容和缩容，按实际使用量付费。",
+    "options": [],
+    "answer": ["T"],
+    "explanation": "正确。NIST 对云计算的定义包括按需自助服务、广泛网络访问、资源池化、快速弹性、可计量服务五大特征。弹性 + 按量计费使企业无需为峰值流量预先购置硬件，大促时扩容、平峰时缩容，成本随负载变化。",
+    "tags": ["云计算概念"],
+    "difficulty": "easy",
+    "chapter": "mod-cloud-computing-basic-c-1",
+    "knowledge_points": [],
+    "estimated_time": 1
+  },
+  {
+    "id": "mod-cloud-computing-basic-q-20",
+    "slug": "question-20",
+    "type": "judge",
+    "stem": "云服务器释放（退还）后，其本地系统盘数据默认仍会永久保留，可随时找回。",
+    "options": [],
+    "answer": ["F"],
+    "explanation": "错误。实例释放后，随实例释放的云盘数据会被销毁且通常不可恢复（部分厂商有短暂回收站期）。重要数据必须依靠快照、镜像或备份到对象存储来保留。这也是“数据备份责任在用户”的责任共担模型的体现：云厂商保证基础设施可靠，数据保护策略由用户负责。",
+    "tags": ["云服务器", "数据安全"],
+    "difficulty": "easy",
+    "chapter": "mod-cloud-computing-basic-c-2",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-cloud-computing-basic-q-21",
+    "slug": "question-21",
+    "type": "judge",
+    "stem": "在责任共担模型下，云厂商负责云平台基础设施的安全，而操作系统补丁、应用漏洞、数据加密和访问授权等“云内安全”仍由用户负责（以 IaaS 为例）。",
+    "options": [],
+    "answer": ["T"],
+    "explanation": "正确。责任共担模型（Shared Responsibility Model）中，厂商负责“云本身的安全”——机房、硬件、虚拟化层；用户负责“云内的安全”——IaaS 场景下包括操作系统加固与补丁、应用安全、数据加密、安全组配置、IAM 授权等。服务模式越往 SaaS 走，用户责任越少，但数据与访问授权始终是用户的责任。",
+    "tags": ["云安全", "责任共担"],
+    "difficulty": "medium",
+    "chapter": "mod-cloud-computing-basic-c-3",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-cloud-computing-basic-q-22",
+    "slug": "question-22",
+    "type": "judge",
+    "stem": "Serverless 函数计算存在“冷启动”现象：函数长时间未被调用后，下一次请求需要先初始化运行环境，因此响应会变慢。",
+    "options": [],
+    "answer": ["T"],
+    "explanation": "正确。平台在无请求时会回收函数实例，再次调用需经历拉起容器、加载运行时和代码、执行初始化逻辑的过程，即冷启动，延迟从几十毫秒到数秒不等。缓解手段包括预留实例/预置并发、定时预热、精简依赖包体积、选择启动更快的运行时。",
+    "tags": ["Serverless", "冷启动"],
+    "difficulty": "medium",
+    "chapter": "mod-cloud-computing-basic-c-1",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-cloud-computing-basic-q-23",
+    "slug": "question-23",
+    "type": "short",
+    "stem": "云上把用户请求分发到多台后端服务器、并通过健康检查自动剔除故障节点的网络服务叫什么？（写出中文名称）",
+    "options": [],
+    "answer": ["负载均衡|负载均衡器|SLB|ELB|CLB|ALB|Load Balancer"],
+    "explanation": "答案是负载均衡（Load Balancer，各云厂商产品名如 SLB/ELB/CLB/ALB）。它是流量入口层，按轮询、加权、最小连接等算法把请求分发到后端服务器组，健康检查失败的节点自动摘除，是实现横向扩展和高可用的关键组件，分四层（TCP/UDP）和七层（HTTP/HTTPS）两类。",
+    "tags": ["负载均衡"],
+    "difficulty": "easy",
+    "chapter": "mod-cloud-computing-basic-c-2",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-cloud-computing-basic-q-24",
+    "slug": "question-24",
+    "type": "short",
+    "stem": "对云盘在某一时刻的数据状态做一次只读拷贝，用于备份和快速回滚，这种云存储功能称为什么？（写出中文术语）",
+    "options": [],
+    "answer": ["快照|磁盘快照|云盘快照|snapshot|Snapshot"],
+    "explanation": "答案是快照（Snapshot）。快照记录云盘某一时刻的完整数据状态，通常采用增量方式存储以节省空间，可用于误操作后回滚磁盘、跨地域复制容灾、以及制作自定义镜像批量开机。生产环境建议配置自动快照策略，重要变更前手动打快照。",
+    "tags": ["云存储", "备份"],
+    "difficulty": "medium",
+    "chapter": "mod-cloud-computing-basic-c-3",
+    "knowledge_points": [],
+    "estimated_time": 2
   }
 ]

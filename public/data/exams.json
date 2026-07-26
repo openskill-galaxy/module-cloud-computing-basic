@@ -1,31 +1,61 @@
 [
   {
     "id": "mod-cloud-computing-basic-exam-1",
-    "slug": "final-exam",
-    "title": "云计算与云服务基础 核心期末综合自测",
-    "summary": "全面检验您对 云计算与云服务基础 所有阶段知识体系的掌握程度。",
+    "slug": "basic-exam",
+    "title": "云计算基础入门测评",
+    "summary": "覆盖云服务模式、对象存储、CDN 与安全组等云计算入门概念的基础测试。",
     "difficulty": "easy",
     "questionIds": [
       "mod-cloud-computing-basic-q-1",
       "mod-cloud-computing-basic-q-2",
-      "mod-cloud-computing-basic-q-3",
       "mod-cloud-computing-basic-q-4",
       "mod-cloud-computing-basic-q-5",
-      "mod-cloud-computing-basic-q-6"
+      "mod-cloud-computing-basic-q-7",
+      "mod-cloud-computing-basic-q-9",
+      "mod-cloud-computing-basic-q-15",
+      "mod-cloud-computing-basic-q-19",
+      "mod-cloud-computing-basic-q-20"
     ],
-    "timeLimitMinutes": 60,
+    "timeLimitMinutes": 15,
     "passingScore": 60
   },
   {
     "id": "mod-cloud-computing-basic-exam-2",
-    "slug": "basic-exam",
-    "title": "云计算与云服务基础 基础概念快速评估",
-    "summary": "针对核心基础概念的摸底评估，题目精炼。",
-    "difficulty": "easy",
+    "slug": "advanced-exam",
+    "title": "云计算进阶强化测评",
+    "summary": "聚焦 VPC、地域可用区、弹性伸缩、Serverless 与存储选型等进阶考点。",
+    "difficulty": "medium",
     "questionIds": [
-      "mod-cloud-computing-basic-q-1",
-      "mod-cloud-computing-basic-q-2",
-      "mod-cloud-computing-basic-q-3"
+      "mod-cloud-computing-basic-q-3",
+      "mod-cloud-computing-basic-q-6",
+      "mod-cloud-computing-basic-q-8",
+      "mod-cloud-computing-basic-q-10",
+      "mod-cloud-computing-basic-q-11",
+      "mod-cloud-computing-basic-q-12",
+      "mod-cloud-computing-basic-q-17",
+      "mod-cloud-computing-basic-q-22",
+      "mod-cloud-computing-basic-q-23"
+    ],
+    "timeLimitMinutes": 25,
+    "passingScore": 60
+  },
+  {
+    "id": "mod-cloud-computing-basic-exam-3",
+    "slug": "comprehensive-exam",
+    "title": "云计算综合模拟考试",
+    "summary": "综合云安全、IAM 授权、高可用架构与责任共担模型等难点的全真模拟测试。",
+    "difficulty": "hard",
+    "questionIds": [
+      "mod-cloud-computing-basic-q-6",
+      "mod-cloud-computing-basic-q-11",
+      "mod-cloud-computing-basic-q-12",
+      "mod-cloud-computing-basic-q-13",
+      "mod-cloud-computing-basic-q-14",
+      "mod-cloud-computing-basic-q-16",
+      "mod-cloud-computing-basic-q-18",
+      "mod-cloud-computing-basic-q-21",
+      "mod-cloud-computing-basic-q-22",
+      "mod-cloud-computing-basic-q-24"
     ],
     "timeLimitMinutes": 30,
     "passingScore": 60
