@@ -1,6 +1,7 @@
 {
-  "short_name": "OpenSkill Module",
-  "name": "OpenSkill Galaxy — 学习自测模块",
+  "short_name": "云计算与云服务基础",
+  "name": "OpenSkill Galaxy — 云计算与云服务基础",
+  "description": "面向开发运维和云计算入门者的云服务器VPC安全组对象存储云数据库CDN负载均衡IAM监控Serverless与云上部署训练模块。",
   "icons": [
     {
       "src": "favicon.svg",
@@ -8,9 +9,10 @@
       "sizes": "any"
     }
   ],
-  "start_url": ".",
-  "background_color": "#fbfbfd",
-  "theme_color": "#4f46e5",
+  "start_url": "/module-cloud-computing-basic/",
+  "scope": "/module-cloud-computing-basic/",
+  "background_color": "#f4f5fa",
+  "theme_color": "#3039c9",
   "display": "standalone",
   "orientation": "portrait"
 }

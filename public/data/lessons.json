@@ -3,66 +3,104 @@
     "id": "mod-cloud-computing-basic-l-1",
     "courseId": "mod-cloud-computing-basic-c-1",
     "order": 1,
-    "title": "云计算与云服务基础 环境依赖搭建与运行机制",
+    "title": "比较云服务的责任范围",
     "slug": "lesson-1-1",
-    "summary": "了解平台运行依赖、环境参数配置以及本地运行引导流程。",
-    "contentMarkdown": "# 云计算与云服务基础 环境依赖搭建与运行机制\n          \n## 1. 概述与背景\n在进行 `云计算与云服务基础` 的开发实践中，`云计算与云服务基础 环境依赖搭建与运行机制` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 云计算与云服务基础 生产实践示例\nconsole.log(\"Initializing 云计算与云服务基础 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括云服务模式、云服务器。",
+    "contentMarkdown": "## 例题1 · 云服务模式\n\nIaaS、PaaS、SaaS 三种云服务模式中，用户责任最少、只需直接使用软件功能的是？\n\n- A. IaaS\n- B. PaaS\n- C. SaaS\n- D. FaaS\n\n**参考答案**　C\n\nSaaS（软件即服务，如在线邮箱、在线文档）由服务商托管整个应用栈，用户只管使用软件本身。IaaS（如云服务器 ECS）用户还要自己管操作系统、中间件和应用；PaaS（如托管数据库、应用托管平台）用户管应用和数据；FaaS 属于 Serverless 计算形态，用户仍需编写和维护函数代码。\n\n## 例题2 · 云服务模式\n\n在云上购买一台云服务器（如阿里云 ECS、AWS EC2）属于哪种云服务模式？\n\n- A. IaaS（基础设施即服务）\n- B. PaaS（平台即服务）\n- C. SaaS（软件即服务）\n- D. DaaS（数据即服务）\n\n**参考答案**　A\n\n云服务器提供的是虚拟化的计算、存储、网络等基础设施资源，操作系统之上的一切（运行环境、中间件、应用、数据）都由用户自行安装和维护，是典型的 IaaS。若使用托管的应用运行平台则是 PaaS，直接用现成软件则是 SaaS。",
+    "knowledgePoints": [
+      "cc-kp-0005"
+    ],
+    "estimatedMinutes": 8,
+    "practiceQuestionIds": [
+      "mod-cloud-computing-basic-q-1",
+      "mod-cloud-computing-basic-q-2"
+    ]
   },
   {
     "id": "mod-cloud-computing-basic-l-2",
     "courseId": "mod-cloud-computing-basic-c-1",
     "order": 2,
-    "title": "云计算与云服务基础 配置文件覆盖与属性解析",
+    "title": "设计网络隔离与访问规则",
     "slug": "lesson-1-2",
-    "summary": "学习多环境配置管理，利用环境变量覆盖规则进行定制开发。",
-    "contentMarkdown": "# 云计算与云服务基础 配置文件覆盖与属性解析\n          \n## 1. 概述与背景\n在进行 `云计算与云服务基础` 的开发实践中，`云计算与云服务基础 配置文件覆盖与属性解析` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 云计算与云服务基础 生产实践示例\nconsole.log(\"Initializing 云计算与云服务基础 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括VPC、云网络、安全组。",
+    "contentMarkdown": "## 例题1 · 云网络\n\n关于 VPC（专有网络/虚拟私有云）的描述，正确的是？\n\n- A. VPC 是用户在云上的逻辑隔离网络空间，可自定义网段、子网和路由表\n- B. 同一地域内所有租户的云服务器默认在同一个二层网络内互通\n- C. VPC 内的实例必须绑定公网 IP 才能互相通信\n- D. VPC 只能使用云厂商固定分配的网段，不可自选\n\n**参考答案**　A\n\nVPC 为每个租户提供逻辑隔离的私有网络，用户可自选私网网段（如 10.0.0.0/16）、划分交换机/子网、配置路由表和网关。不同租户的 VPC 彼此隔离（B 错）；VPC 内实例通过私网地址即可互通，公网 IP 只用于访问互联网（C 错）；网段由用户自定义（D 错）。\n\n## 例题2 · 云网络\n\n云安全组（Security Group）的本质是？\n\n- A. 作用于云服务器实例网卡的虚拟防火墙，按规则控制出入流量\n- B. 一组拥有相同登录密码的服务器集合\n- C. 对存储数据进行加密的密钥管理服务\n- D. 云平台的用户权限分组功能\n\n**参考答案**　A\n\n安全组是实例级虚拟防火墙，通过入方向/出方向规则（协议、端口、源/目的地址）控制流量，通常是有状态的——放行的入站连接其回包自动放行。它与登录凭证无关（B 错），与数据加密 KMS 无关（C 错），与 IAM 用户分组也是不同维度的概念（D 错）。",
+    "knowledgePoints": [
+      "cc-kp-0006",
+      "cc-kp-0007"
+    ],
+    "estimatedMinutes": 10,
+    "practiceQuestionIds": [
+      "mod-cloud-computing-basic-q-3",
+      "mod-cloud-computing-basic-q-5"
+    ]
   },
   {
     "id": "mod-cloud-computing-basic-l-3",
     "courseId": "mod-cloud-computing-basic-c-2",
     "order": 1,
-    "title": "云计算与云服务基础 API 接口规范与数据通信",
+    "title": "存储选型与备份",
     "slug": "lesson-2-1",
-    "summary": "掌握高性能交互接口设计，实现模块间高效、轻量的数据传输。",
-    "contentMarkdown": "# 云计算与云服务基础 API 接口规范与数据通信\n          \n## 1. 概述与背景\n在进行 `云计算与云服务基础` 的开发实践中，`云计算与云服务基础 API 接口规范与数据通信` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 云计算与云服务基础 生产实践示例\nconsole.log(\"Initializing 云计算与云服务基础 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括对象存储、云存储、备份。",
+    "contentMarkdown": "## 例题1 · 对象存储\n\n对象存储（如 OSS、S3)最适合下列哪种场景？\n\n- A. 存放图片、视频、备份等海量非结构化文件，并通过 URL 访问\n- B. 作为关系型数据库的数据文件磁盘\n- C. 需要 POSIX 文件系统语义的多机共享挂载\n- D. 作为操作系统的启动盘\n\n**参考答案**　A\n\n对象存储以 Bucket/Object 模型管理数据，容量近乎无限、按量付费、天然支持 HTTP 访问和 CDN 加速，是图片、音视频、日志归档、静态网站的首选。它不提供块设备语义，不能当数据库磁盘或系统盘（B、D 应使用块存储/云盘）；需要 POSIX 共享挂载应选文件存储 NAS（C 错）。\n\n## 例题2 · 备份\n\n对云盘在某一时刻的数据状态做一次只读拷贝，用于备份和快速回滚，这种云存储功能称为什么？（写出中文术语）\n\n**参考答案**　快照|磁盘快照|云盘快照|snapshot|Snapshot\n\n答案是快照（Snapshot）。快照记录云盘某一时刻的完整数据状态，通常采用增量方式存储以节省空间，可用于误操作后回滚磁盘、跨地域复制容灾、以及制作自定义镜像批量开机。生产环境建议配置自动快照策略，重要变更前手动打快照。",
+    "knowledgePoints": [
+      "cc-kp-0008"
+    ],
+    "estimatedMinutes": 8,
+    "practiceQuestionIds": [
+      "mod-cloud-computing-basic-q-4",
+      "mod-cloud-computing-basic-q-24"
+    ]
   },
   {
     "id": "mod-cloud-computing-basic-l-4",
     "courseId": "mod-cloud-computing-basic-c-2",
     "order": 2,
-    "title": "云计算与云服务基础 核心控制器与数据校验机制",
+    "title": "解释 CDN 缓存的行为",
     "slug": "lesson-2-2",
-    "summary": "掌握核心控制器的异常处理、拦截器配置与入参格式合法性检查。",
-    "contentMarkdown": "# 云计算与云服务基础 核心控制器与数据校验机制\n          \n## 1. 概述与背景\n在进行 `云计算与云服务基础` 的开发实践中，`云计算与云服务基础 核心控制器与数据校验机制` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 云计算与云服务基础 生产实践示例\nconsole.log(\"Initializing 云计算与云服务基础 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括CDN、缓存。",
+    "contentMarkdown": "## 例题1 · CDN\n\nCDN 加速静态资源的基本原理是？\n\n- A. 将内容缓存到离用户最近的边缘节点，用户请求就近命中缓存\n- B. 把源站服务器的 CPU 主频动态提高\n- C. 把所有请求集中转发到一台高性能中心服务器\n- D. 对资源文件进行加密压缩后传输\n\n**参考答案**　A\n\nCDN 通过 DNS 调度把用户请求导向地理上/网络上最近的边缘缓存节点，命中缓存则直接返回，未命中才回源拉取，从而降低时延、减轻源站压力。它不改变源站硬件性能（B 错）；集中转发与 CDN 的分布式思想相反（C 错）；压缩传输是 HTTP 层优化，不是 CDN 的核心机制（D 错）。\n\n## 例题2 · 缓存\n\nCDN 更新了源站文件后用户仍访问到旧内容，最直接有效的处理方式是？\n\n- A. 对该 URL 执行 CDN 缓存刷新（Purge），或采用文件名带版本号/哈希的策略\n- B. 重启源站服务器\n- C. 把域名解析从 CDN 切回源站并永久停用 CDN\n- D. 等待用户自行清空浏览器缓存\n\n**参考答案**　A\n\n旧内容来自 CDN 边缘节点缓存，主动提交刷新/预热任务可使缓存立即失效；工程上更推荐静态资源文件名带内容哈希（如 app.3f2a1c.js），发布新版本即换 URL，天然避免缓存问题。重启源站不影响边缘缓存（B 错）；停用 CDN 因噎废食（C 错）；被动等待不可控且浏览器缓存只是其中一层（D 错）。",
+    "knowledgePoints": [
+      "cc-kp-0009"
+    ],
+    "estimatedMinutes": 10,
+    "practiceQuestionIds": [
+      "mod-cloud-computing-basic-q-7",
+      "mod-cloud-computing-basic-q-8"
+    ]
   },
   {
     "id": "mod-cloud-computing-basic-l-5",
     "courseId": "mod-cloud-computing-basic-c-3",
     "order": 1,
-    "title": "云计算与云服务基础 缓存优化与垃圾回收调优",
+    "title": "可用区与弹性伸缩",
     "slug": "lesson-3-1",
-    "summary": "定位运行时的内存与缓存瓶颈，学习垃圾回收算法调优实践。",
-    "contentMarkdown": "# 云计算与云服务基础 缓存优化与垃圾回收调优\n          \n## 1. 概述与背景\n在进行 `云计算与云服务基础` 的开发实践中，`云计算与云服务基础 缓存优化与垃圾回收调优` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 云计算与云服务基础 生产实践示例\nconsole.log(\"Initializing 云计算与云服务基础 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括云架构、高可用、弹性伸缩、负载均衡。",
+    "contentMarkdown": "## 例题1 · 高可用\n\n云厂商的“地域（Region）”与“可用区（Availability Zone）”的关系是？\n\n- A. 一个地域包含多个可用区，可用区之间电力网络独立、故障隔离，彼此低延迟互联\n- B. 可用区是比地域更大的概念，一个可用区包含多个地域\n- C. 同一地域的所有可用区共用同一个机房和同一路电力\n- D. 跨可用区部署与单可用区部署的容灾能力完全相同\n\n**参考答案**　A\n\nRegion 是地理区域（如华东1、us-east-1），其下有多个 AZ；每个 AZ 是电力、制冷、网络独立的一个或一组机房，单 AZ 故障不影响其它 AZ，AZ 间以低延迟专线互联。因此把应用和数据库跨 AZ 部署是云上高可用的基本手段。B 层级颠倒；C 与 AZ 的隔离设计相悖；D 忽略了跨 AZ 才能抵御机房级故障。\n\n## 例题2 · 负载均衡\n\n云上弹性伸缩（Auto Scaling）根据 CPU 使用率自动增减实例，为使新实例自动承接流量，通常需要与哪种服务配合？\n\n- A. 负载均衡（SLB/ELB），新实例注册到后端服务器组自动接收流量\n- B. 对象存储，把请求写入 Bucket 由实例轮询\n- C. DNS 手工修改解析记录指向新实例\n- D. 云监控，仅发送告警短信由运维手动扩容\n\n**参考答案**　A\n\n弹性伸缩组与负载均衡联动是标准架构：扩容出的新实例自动注册进负载均衡后端并通过健康检查后接流，缩容时先摘除再释放，整个过程无需人工。对象存储不是流量入口（B 错）；手工改 DNS 有生效延迟且违背“自动”初衷（C 错）；仅告警人工处理不是弹性伸缩（D 错）。",
+    "knowledgePoints": [
+      "cc-kp-0014",
+      "cc-kp-0010"
+    ],
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-cloud-computing-basic-q-11",
+      "mod-cloud-computing-basic-q-12"
+    ]
   },
   {
     "id": "mod-cloud-computing-basic-l-6",
     "courseId": "mod-cloud-computing-basic-c-3",
     "order": 2,
-    "title": "云计算与云服务基础 可观测性日志与分布式链路监控",
+    "title": "保护云凭据与存储访问",
     "slug": "lesson-3-2",
-    "summary": "配置全局日志收集管道，分析高负载服务下的运行指标波动。",
-    "contentMarkdown": "# 云计算与云服务基础 可观测性日志与分布式链路监控\n          \n## 1. 概述与背景\n在进行 `云计算与云服务基础` 的开发实践中，`云计算与云服务基础 可观测性日志与分布式链路监控` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 云计算与云服务基础 生产实践示例\nconsole.log(\"Initializing 云计算与云服务基础 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括云安全、AccessKey、对象存储。",
+    "contentMarkdown": "## 例题1 · AccessKey\n\n把 AccessKey ID/Secret 硬编码进代码并推送到公开 Git 仓库的主要风险与正确做法是？\n\n- A. 密钥会被扫描窃取导致云资源被盗用，应改用环境变量/密钥管理服务并遵循最小权限，实例上推荐用 RAM 角色临时凭证\n- B. 没有风险，AccessKey 泄露后别人没有控制台密码也无法使用\n- C. 只需把仓库改为私有即可彻底消除已泄露密钥的风险\n- D. 把密钥用 Base64 编码后再写入代码即可安全\n\n**参考答案**　A\n\nAccessKey 即 API 身份凭证，泄露后攻击者可直接调用 API 开机器挖矿、拖数据，公开仓库会被自动化扫描器分钟级发现。正确做法：凭证放环境变量或 KMS/Secrets Manager，云服务器上用实例 RAM 角色获取自动轮转的临时 STS 凭证，并对密钥做最小权限授权；已泄露必须立即禁用轮换（改私有仓库无法撤销已泄露内容，C 错）。Base64 只是编码不是加密（D 错）。\n\n## 例题2 · 云安全\n\n对象存储 Bucket 设置为“公共读”最可能带来的风险是？\n\n- A. 存放的私密文件（合同、身份证照片、数据库备份）可被任何人通过 URL 直接下载\n- B. Bucket 会自动删除超过 30 天的文件\n- C. 上传速度会显著下降\n- D. 仅允许 GET 请求会导致网站无法正常显示图片\n\n**参考答案**　A\n\n公共读意味着无需任何签名即可访问 Bucket 内所有对象，历史上大量数据泄露事件源于误配的公开 Bucket。正确做法：默认私有，对外访问用带过期时间的签名 URL 或走 CDN + 鉴权；敏感数据加密存储并开启访问日志审计。B、C 与 ACL 无关；D 说反了，公共读恰恰是许多静态图床的工作方式，问题在于不该公开的文件被公开。",
+    "knowledgePoints": [
+      "cc-kp-0008"
+    ],
+    "estimatedMinutes": 14,
+    "practiceQuestionIds": [
+      "mod-cloud-computing-basic-q-13",
+      "mod-cloud-computing-basic-q-14"
+    ]
   }
 ]

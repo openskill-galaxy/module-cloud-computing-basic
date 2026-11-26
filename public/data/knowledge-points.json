@@ -92,13 +92,21 @@
       "Cloud"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-cloud-computing-basic-q-2",
+      "mod-cloud-computing-basic-q-6",
+      "mod-cloud-computing-basic-q-20"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "云服务器",
     "summary": "云端虚拟机",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-cloud-computing-basic-q-2",
+      "mod-cloud-computing-basic-q-6",
+      "mod-cloud-computing-basic-q-20"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云服务器\n\n云端虚拟机",
@@ -113,13 +121,17 @@
       "Cloud"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-cloud-computing-basic-q-3"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "VPC",
     "summary": "虚拟私有云",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-cloud-computing-basic-q-3"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# VPC\n\n虚拟私有云",
@@ -134,13 +146,17 @@
       "Cloud"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-cloud-computing-basic-q-5"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "安全组",
     "summary": "虚拟防火墙",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-cloud-computing-basic-q-5"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 安全组\n\n虚拟防火墙",
@@ -155,13 +171,19 @@
       "Cloud"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-cloud-computing-basic-q-4",
+      "mod-cloud-computing-basic-q-14"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "对象存储",
     "summary": "海量数据存储",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-cloud-computing-basic-q-4",
+      "mod-cloud-computing-basic-q-14"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 对象存储\n\n海量数据存储",
@@ -176,13 +198,19 @@
       "Cloud"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-cloud-computing-basic-q-7",
+      "mod-cloud-computing-basic-q-8"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "CDN",
     "summary": "内容分发网络",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-cloud-computing-basic-q-7",
+      "mod-cloud-computing-basic-q-8"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# CDN\n\n内容分发网络",
@@ -197,13 +225,19 @@
       "Cloud"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-cloud-computing-basic-q-12",
+      "mod-cloud-computing-basic-q-23"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "负载均衡",
     "summary": "流量分发",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-cloud-computing-basic-q-12",
+      "mod-cloud-computing-basic-q-23"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 负载均衡\n\n流量分发",
@@ -218,13 +252,17 @@
       "Cloud"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-cloud-computing-basic-q-9"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "云数据库",
     "summary": "托管数据库服务",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-cloud-computing-basic-q-9"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云数据库\n\n托管数据库服务",
@@ -239,13 +277,17 @@
       "Cloud"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-cloud-computing-basic-q-18"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "IAM",
     "summary": "身份和访问管理",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-cloud-computing-basic-q-18"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# IAM\n\n身份和访问管理",
@@ -260,13 +302,19 @@
       "Cloud"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-cloud-computing-basic-q-10",
+      "mod-cloud-computing-basic-q-22"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "Serverless",
     "summary": "无服务器计算",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-cloud-computing-basic-q-10",
+      "mod-cloud-computing-basic-q-22"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Serverless\n\n无服务器计算",
@@ -281,13 +329,17 @@
       "Cloud"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-cloud-computing-basic-q-12"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-02T00:00:00.000Z",
     "title": "弹性伸缩",
     "summary": "自动调整资源",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-cloud-computing-basic-q-12"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 弹性伸缩\n\n自动调整资源",
@@ -333,7 +385,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念16\n\n云概念说明",
-    "slug": "云概念16"
+    "slug": "云概念16",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0017",
@@ -354,7 +407,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念17\n\n云概念说明",
-    "slug": "云概念17"
+    "slug": "云概念17",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0018",
@@ -375,7 +429,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念18\n\n云概念说明",
-    "slug": "云概念18"
+    "slug": "云概念18",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0019",
@@ -396,7 +451,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念19\n\n云概念说明",
-    "slug": "云概念19"
+    "slug": "云概念19",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0020",
@@ -417,7 +473,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念20\n\n云概念说明",
-    "slug": "云概念20"
+    "slug": "云概念20",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0021",
@@ -438,7 +495,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念21\n\n云概念说明",
-    "slug": "云概念21"
+    "slug": "云概念21",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0022",
@@ -459,7 +517,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念22\n\n云概念说明",
-    "slug": "云概念22"
+    "slug": "云概念22",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0023",
@@ -480,7 +539,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念23\n\n云概念说明",
-    "slug": "云概念23"
+    "slug": "云概念23",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0024",
@@ -501,7 +561,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念24\n\n云概念说明",
-    "slug": "云概念24"
+    "slug": "云概念24",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0025",
@@ -522,7 +583,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念25\n\n云概念说明",
-    "slug": "云概念25"
+    "slug": "云概念25",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0026",
@@ -543,7 +605,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念26\n\n云概念说明",
-    "slug": "云概念26"
+    "slug": "云概念26",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0027",
@@ -564,7 +627,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念27\n\n云概念说明",
-    "slug": "云概念27"
+    "slug": "云概念27",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0028",
@@ -585,7 +649,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念28\n\n云概念说明",
-    "slug": "云概念28"
+    "slug": "云概念28",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0029",
@@ -606,7 +671,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念29\n\n云概念说明",
-    "slug": "云概念29"
+    "slug": "云概念29",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0030",
@@ -627,7 +693,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念30\n\n云概念说明",
-    "slug": "云概念30"
+    "slug": "云概念30",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0031",
@@ -648,7 +715,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念31\n\n云概念说明",
-    "slug": "云概念31"
+    "slug": "云概念31",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0032",
@@ -669,7 +737,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念32\n\n云概念说明",
-    "slug": "云概念32"
+    "slug": "云概念32",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0033",
@@ -690,7 +759,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念33\n\n云概念说明",
-    "slug": "云概念33"
+    "slug": "云概念33",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0034",
@@ -711,7 +781,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念34\n\n云概念说明",
-    "slug": "云概念34"
+    "slug": "云概念34",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0035",
@@ -732,7 +803,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念35\n\n云概念说明",
-    "slug": "云概念35"
+    "slug": "云概念35",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0036",
@@ -753,7 +825,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念36\n\n云概念说明",
-    "slug": "云概念36"
+    "slug": "云概念36",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0037",
@@ -774,7 +847,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念37\n\n云概念说明",
-    "slug": "云概念37"
+    "slug": "云概念37",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0038",
@@ -795,7 +869,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念38\n\n云概念说明",
-    "slug": "云概念38"
+    "slug": "云概念38",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0039",
@@ -816,7 +891,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念39\n\n云概念说明",
-    "slug": "云概念39"
+    "slug": "云概念39",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0040",
@@ -837,7 +913,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念40\n\n云概念说明",
-    "slug": "云概念40"
+    "slug": "云概念40",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0041",
@@ -858,7 +935,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念41\n\n云概念说明",
-    "slug": "云概念41"
+    "slug": "云概念41",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0042",
@@ -879,7 +957,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念42\n\n云概念说明",
-    "slug": "云概念42"
+    "slug": "云概念42",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0043",
@@ -900,7 +979,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念43\n\n云概念说明",
-    "slug": "云概念43"
+    "slug": "云概念43",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0044",
@@ -921,7 +1001,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念44\n\n云概念说明",
-    "slug": "云概念44"
+    "slug": "云概念44",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0045",
@@ -942,7 +1023,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念45\n\n云概念说明",
-    "slug": "云概念45"
+    "slug": "云概念45",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0046",
@@ -963,7 +1045,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念46\n\n云概念说明",
-    "slug": "云概念46"
+    "slug": "云概念46",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0047",
@@ -984,7 +1067,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念47\n\n云概念说明",
-    "slug": "云概念47"
+    "slug": "云概念47",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0048",
@@ -1005,7 +1089,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念48\n\n云概念说明",
-    "slug": "云概念48"
+    "slug": "云概念48",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0049",
@@ -1026,7 +1111,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念49\n\n云概念说明",
-    "slug": "云概念49"
+    "slug": "云概念49",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0050",
@@ -1047,7 +1133,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念50\n\n云概念说明",
-    "slug": "云概念50"
+    "slug": "云概念50",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0051",
@@ -1068,7 +1155,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念51\n\n云概念说明",
-    "slug": "云概念51"
+    "slug": "云概念51",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0052",
@@ -1089,7 +1177,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念52\n\n云概念说明",
-    "slug": "云概念52"
+    "slug": "云概念52",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0053",
@@ -1110,7 +1199,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念53\n\n云概念说明",
-    "slug": "云概念53"
+    "slug": "云概念53",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0054",
@@ -1131,7 +1221,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念54\n\n云概念说明",
-    "slug": "云概念54"
+    "slug": "云概念54",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0055",
@@ -1152,7 +1243,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念55\n\n云概念说明",
-    "slug": "云概念55"
+    "slug": "云概念55",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0056",
@@ -1173,7 +1265,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念56\n\n云概念说明",
-    "slug": "云概念56"
+    "slug": "云概念56",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0057",
@@ -1194,7 +1287,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念57\n\n云概念说明",
-    "slug": "云概念57"
+    "slug": "云概念57",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0058",
@@ -1215,7 +1309,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念58\n\n云概念说明",
-    "slug": "云概念58"
+    "slug": "云概念58",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0059",
@@ -1236,7 +1331,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念59\n\n云概念说明",
-    "slug": "云概念59"
+    "slug": "云概念59",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0060",
@@ -1257,7 +1353,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念60\n\n云概念说明",
-    "slug": "云概念60"
+    "slug": "云概念60",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0061",
@@ -1278,7 +1375,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念61\n\n云概念说明",
-    "slug": "云概念61"
+    "slug": "云概念61",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0062",
@@ -1299,7 +1397,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念62\n\n云概念说明",
-    "slug": "云概念62"
+    "slug": "云概念62",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0063",
@@ -1320,7 +1419,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念63\n\n云概念说明",
-    "slug": "云概念63"
+    "slug": "云概念63",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0064",
@@ -1341,7 +1441,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念64\n\n云概念说明",
-    "slug": "云概念64"
+    "slug": "云概念64",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0065",
@@ -1362,7 +1463,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念65\n\n云概念说明",
-    "slug": "云概念65"
+    "slug": "云概念65",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0066",
@@ -1383,7 +1485,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念66\n\n云概念说明",
-    "slug": "云概念66"
+    "slug": "云概念66",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0067",
@@ -1404,7 +1507,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念67\n\n云概念说明",
-    "slug": "云概念67"
+    "slug": "云概念67",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0068",
@@ -1425,7 +1529,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念68\n\n云概念说明",
-    "slug": "云概念68"
+    "slug": "云概念68",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0069",
@@ -1446,7 +1551,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念69\n\n云概念说明",
-    "slug": "云概念69"
+    "slug": "云概念69",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0070",
@@ -1467,7 +1573,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念70\n\n云概念说明",
-    "slug": "云概念70"
+    "slug": "云概念70",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0071",
@@ -1488,7 +1595,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念71\n\n云概念说明",
-    "slug": "云概念71"
+    "slug": "云概念71",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0072",
@@ -1509,7 +1617,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念72\n\n云概念说明",
-    "slug": "云概念72"
+    "slug": "云概念72",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0073",
@@ -1530,7 +1639,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念73\n\n云概念说明",
-    "slug": "云概念73"
+    "slug": "云概念73",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0074",
@@ -1551,7 +1661,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念74\n\n云概念说明",
-    "slug": "云概念74"
+    "slug": "云概念74",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0075",
@@ -1572,7 +1683,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念75\n\n云概念说明",
-    "slug": "云概念75"
+    "slug": "云概念75",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0076",
@@ -1593,7 +1705,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念76\n\n云概念说明",
-    "slug": "云概念76"
+    "slug": "云概念76",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0077",
@@ -1614,7 +1727,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念77\n\n云概念说明",
-    "slug": "云概念77"
+    "slug": "云概念77",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0078",
@@ -1635,7 +1749,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念78\n\n云概念说明",
-    "slug": "云概念78"
+    "slug": "云概念78",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0079",
@@ -1656,7 +1771,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念79\n\n云概念说明",
-    "slug": "云概念79"
+    "slug": "云概念79",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0080",
@@ -1677,7 +1793,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念80\n\n云概念说明",
-    "slug": "云概念80"
+    "slug": "云概念80",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0081",
@@ -1698,7 +1815,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念81\n\n云概念说明",
-    "slug": "云概念81"
+    "slug": "云概念81",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0082",
@@ -1719,7 +1837,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念82\n\n云概念说明",
-    "slug": "云概念82"
+    "slug": "云概念82",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0083",
@@ -1740,7 +1859,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念83\n\n云概念说明",
-    "slug": "云概念83"
+    "slug": "云概念83",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0084",
@@ -1761,7 +1881,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念84\n\n云概念说明",
-    "slug": "云概念84"
+    "slug": "云概念84",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0085",
@@ -1782,7 +1903,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念85\n\n云概念说明",
-    "slug": "云概念85"
+    "slug": "云概念85",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0086",
@@ -1803,7 +1925,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念86\n\n云概念说明",
-    "slug": "云概念86"
+    "slug": "云概念86",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0087",
@@ -1824,7 +1947,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念87\n\n云概念说明",
-    "slug": "云概念87"
+    "slug": "云概念87",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0088",
@@ -1845,7 +1969,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念88\n\n云概念说明",
-    "slug": "云概念88"
+    "slug": "云概念88",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0089",
@@ -1866,7 +1991,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念89\n\n云概念说明",
-    "slug": "云概念89"
+    "slug": "云概念89",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0090",
@@ -1887,7 +2013,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念90\n\n云概念说明",
-    "slug": "云概念90"
+    "slug": "云概念90",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0091",
@@ -1908,7 +2035,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念91\n\n云概念说明",
-    "slug": "云概念91"
+    "slug": "云概念91",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0092",
@@ -1929,7 +2057,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念92\n\n云概念说明",
-    "slug": "云概念92"
+    "slug": "云概念92",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0093",
@@ -1950,7 +2079,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念93\n\n云概念说明",
-    "slug": "云概念93"
+    "slug": "云概念93",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0094",
@@ -1971,7 +2101,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念94\n\n云概念说明",
-    "slug": "云概念94"
+    "slug": "云概念94",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0095",
@@ -1992,7 +2123,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念95\n\n云概念说明",
-    "slug": "云概念95"
+    "slug": "云概念95",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0096",
@@ -2013,7 +2145,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念96\n\n云概念说明",
-    "slug": "云概念96"
+    "slug": "云概念96",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0097",
@@ -2034,7 +2167,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念97\n\n云概念说明",
-    "slug": "云概念97"
+    "slug": "云概念97",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0098",
@@ -2055,7 +2189,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念98\n\n云概念说明",
-    "slug": "云概念98"
+    "slug": "云概念98",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0099",
@@ -2076,7 +2211,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念99\n\n云概念说明",
-    "slug": "云概念99"
+    "slug": "云概念99",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0100",
@@ -2097,7 +2233,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念100\n\n云概念说明",
-    "slug": "云概念100"
+    "slug": "云概念100",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0101",
@@ -2118,7 +2255,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念101\n\n云概念说明",
-    "slug": "云概念101"
+    "slug": "云概念101",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0102",
@@ -2139,7 +2277,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念102\n\n云概念说明",
-    "slug": "云概念102"
+    "slug": "云概念102",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0103",
@@ -2160,7 +2299,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念103\n\n云概念说明",
-    "slug": "云概念103"
+    "slug": "云概念103",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0104",
@@ -2181,7 +2321,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念104\n\n云概念说明",
-    "slug": "云概念104"
+    "slug": "云概念104",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0105",
@@ -2202,7 +2343,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念105\n\n云概念说明",
-    "slug": "云概念105"
+    "slug": "云概念105",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0106",
@@ -2223,7 +2365,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念106\n\n云概念说明",
-    "slug": "云概念106"
+    "slug": "云概念106",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0107",
@@ -2244,7 +2387,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念107\n\n云概念说明",
-    "slug": "云概念107"
+    "slug": "云概念107",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0108",
@@ -2265,7 +2409,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念108\n\n云概念说明",
-    "slug": "云概念108"
+    "slug": "云概念108",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0109",
@@ -2286,7 +2431,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念109\n\n云概念说明",
-    "slug": "云概念109"
+    "slug": "云概念109",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0110",
@@ -2307,7 +2453,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念110\n\n云概念说明",
-    "slug": "云概念110"
+    "slug": "云概念110",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0111",
@@ -2328,7 +2475,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念111\n\n云概念说明",
-    "slug": "云概念111"
+    "slug": "云概念111",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0112",
@@ -2349,7 +2497,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念112\n\n云概念说明",
-    "slug": "云概念112"
+    "slug": "云概念112",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0113",
@@ -2370,7 +2519,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念113\n\n云概念说明",
-    "slug": "云概念113"
+    "slug": "云概念113",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0114",
@@ -2391,7 +2541,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念114\n\n云概念说明",
-    "slug": "云概念114"
+    "slug": "云概念114",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0115",
@@ -2412,7 +2563,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念115\n\n云概念说明",
-    "slug": "云概念115"
+    "slug": "云概念115",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0116",
@@ -2433,7 +2585,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念116\n\n云概念说明",
-    "slug": "云概念116"
+    "slug": "云概念116",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0117",
@@ -2454,7 +2607,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念117\n\n云概念说明",
-    "slug": "云概念117"
+    "slug": "云概念117",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0118",
@@ -2475,7 +2629,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念118\n\n云概念说明",
-    "slug": "云概念118"
+    "slug": "云概念118",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0119",
@@ -2496,7 +2651,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念119\n\n云概念说明",
-    "slug": "云概念119"
+    "slug": "云概念119",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0120",
@@ -2517,7 +2673,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念120\n\n云概念说明",
-    "slug": "云概念120"
+    "slug": "云概念120",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0121",
@@ -2538,7 +2695,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念121\n\n云概念说明",
-    "slug": "云概念121"
+    "slug": "云概念121",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0122",
@@ -2559,7 +2717,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念122\n\n云概念说明",
-    "slug": "云概念122"
+    "slug": "云概念122",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0123",
@@ -2580,7 +2739,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念123\n\n云概念说明",
-    "slug": "云概念123"
+    "slug": "云概念123",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0124",
@@ -2601,7 +2761,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念124\n\n云概念说明",
-    "slug": "云概念124"
+    "slug": "云概念124",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0125",
@@ -2622,7 +2783,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念125\n\n云概念说明",
-    "slug": "云概念125"
+    "slug": "云概念125",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0126",
@@ -2643,7 +2805,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念126\n\n云概念说明",
-    "slug": "云概念126"
+    "slug": "云概念126",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0127",
@@ -2664,7 +2827,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念127\n\n云概念说明",
-    "slug": "云概念127"
+    "slug": "云概念127",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0128",
@@ -2685,7 +2849,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念128\n\n云概念说明",
-    "slug": "云概念128"
+    "slug": "云概念128",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0129",
@@ -2706,7 +2871,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念129\n\n云概念说明",
-    "slug": "云概念129"
+    "slug": "云概念129",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0130",
@@ -2727,7 +2893,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念130\n\n云概念说明",
-    "slug": "云概念130"
+    "slug": "云概念130",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0131",
@@ -2748,7 +2915,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念131\n\n云概念说明",
-    "slug": "云概念131"
+    "slug": "云概念131",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0132",
@@ -2769,7 +2937,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念132\n\n云概念说明",
-    "slug": "云概念132"
+    "slug": "云概念132",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0133",
@@ -2790,7 +2959,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念133\n\n云概念说明",
-    "slug": "云概念133"
+    "slug": "云概念133",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0134",
@@ -2811,7 +2981,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念134\n\n云概念说明",
-    "slug": "云概念134"
+    "slug": "云概念134",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0135",
@@ -2832,7 +3003,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念135\n\n云概念说明",
-    "slug": "云概念135"
+    "slug": "云概念135",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0136",
@@ -2853,7 +3025,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念136\n\n云概念说明",
-    "slug": "云概念136"
+    "slug": "云概念136",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0137",
@@ -2874,7 +3047,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念137\n\n云概念说明",
-    "slug": "云概念137"
+    "slug": "云概念137",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0138",
@@ -2895,7 +3069,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念138\n\n云概念说明",
-    "slug": "云概念138"
+    "slug": "云概念138",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0139",
@@ -2916,7 +3091,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念139\n\n云概念说明",
-    "slug": "云概念139"
+    "slug": "云概念139",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0140",
@@ -2937,7 +3113,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念140\n\n云概念说明",
-    "slug": "云概念140"
+    "slug": "云概念140",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0141",
@@ -2958,7 +3135,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念141\n\n云概念说明",
-    "slug": "云概念141"
+    "slug": "云概念141",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0142",
@@ -2979,7 +3157,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念142\n\n云概念说明",
-    "slug": "云概念142"
+    "slug": "云概念142",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0143",
@@ -3000,7 +3179,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念143\n\n云概念说明",
-    "slug": "云概念143"
+    "slug": "云概念143",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0144",
@@ -3021,7 +3201,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念144\n\n云概念说明",
-    "slug": "云概念144"
+    "slug": "云概念144",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0145",
@@ -3042,7 +3223,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念145\n\n云概念说明",
-    "slug": "云概念145"
+    "slug": "云概念145",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0146",
@@ -3063,7 +3245,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念146\n\n云概念说明",
-    "slug": "云概念146"
+    "slug": "云概念146",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0147",
@@ -3084,7 +3267,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念147\n\n云概念说明",
-    "slug": "云概念147"
+    "slug": "云概念147",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0148",
@@ -3105,7 +3289,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念148\n\n云概念说明",
-    "slug": "云概念148"
+    "slug": "云概念148",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0149",
@@ -3126,7 +3311,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念149\n\n云概念说明",
-    "slug": "云概念149"
+    "slug": "云概念149",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0150",
@@ -3147,7 +3333,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念150\n\n云概念说明",
-    "slug": "云概念150"
+    "slug": "云概念150",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0151",
@@ -3168,7 +3355,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念151\n\n云概念说明",
-    "slug": "云概念151"
+    "slug": "云概念151",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0152",
@@ -3189,7 +3377,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念152\n\n云概念说明",
-    "slug": "云概念152"
+    "slug": "云概念152",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0153",
@@ -3210,7 +3399,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念153\n\n云概念说明",
-    "slug": "云概念153"
+    "slug": "云概念153",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0154",
@@ -3231,7 +3421,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念154\n\n云概念说明",
-    "slug": "云概念154"
+    "slug": "云概念154",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0155",
@@ -3252,7 +3443,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念155\n\n云概念说明",
-    "slug": "云概念155"
+    "slug": "云概念155",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0156",
@@ -3273,7 +3465,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念156\n\n云概念说明",
-    "slug": "云概念156"
+    "slug": "云概念156",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0157",
@@ -3294,7 +3487,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念157\n\n云概念说明",
-    "slug": "云概念157"
+    "slug": "云概念157",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0158",
@@ -3315,7 +3509,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念158\n\n云概念说明",
-    "slug": "云概念158"
+    "slug": "云概念158",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0159",
@@ -3336,7 +3531,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念159\n\n云概念说明",
-    "slug": "云概念159"
+    "slug": "云概念159",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0160",
@@ -3357,7 +3553,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念160\n\n云概念说明",
-    "slug": "云概念160"
+    "slug": "云概念160",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0161",
@@ -3378,7 +3575,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念161\n\n云概念说明",
-    "slug": "云概念161"
+    "slug": "云概念161",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0162",
@@ -3399,7 +3597,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念162\n\n云概念说明",
-    "slug": "云概念162"
+    "slug": "云概念162",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0163",
@@ -3420,7 +3619,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念163\n\n云概念说明",
-    "slug": "云概念163"
+    "slug": "云概念163",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0164",
@@ -3441,7 +3641,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念164\n\n云概念说明",
-    "slug": "云概念164"
+    "slug": "云概念164",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0165",
@@ -3462,7 +3663,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念165\n\n云概念说明",
-    "slug": "云概念165"
+    "slug": "云概念165",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0166",
@@ -3483,7 +3685,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念166\n\n云概念说明",
-    "slug": "云概念166"
+    "slug": "云概念166",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0167",
@@ -3504,7 +3707,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念167\n\n云概念说明",
-    "slug": "云概念167"
+    "slug": "云概念167",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0168",
@@ -3525,7 +3729,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念168\n\n云概念说明",
-    "slug": "云概念168"
+    "slug": "云概念168",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0169",
@@ -3546,7 +3751,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念169\n\n云概念说明",
-    "slug": "云概念169"
+    "slug": "云概念169",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0170",
@@ -3567,7 +3773,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念170\n\n云概念说明",
-    "slug": "云概念170"
+    "slug": "云概念170",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0171",
@@ -3588,7 +3795,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念171\n\n云概念说明",
-    "slug": "云概念171"
+    "slug": "云概念171",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0172",
@@ -3609,7 +3817,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念172\n\n云概念说明",
-    "slug": "云概念172"
+    "slug": "云概念172",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0173",
@@ -3630,7 +3839,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念173\n\n云概念说明",
-    "slug": "云概念173"
+    "slug": "云概念173",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0174",
@@ -3651,7 +3861,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念174\n\n云概念说明",
-    "slug": "云概念174"
+    "slug": "云概念174",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0175",
@@ -3672,7 +3883,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念175\n\n云概念说明",
-    "slug": "云概念175"
+    "slug": "云概念175",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0176",
@@ -3693,7 +3905,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念176\n\n云概念说明",
-    "slug": "云概念176"
+    "slug": "云概念176",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0177",
@@ -3714,7 +3927,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念177\n\n云概念说明",
-    "slug": "云概念177"
+    "slug": "云概念177",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0178",
@@ -3735,7 +3949,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念178\n\n云概念说明",
-    "slug": "云概念178"
+    "slug": "云概念178",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0179",
@@ -3756,7 +3971,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念179\n\n云概念说明",
-    "slug": "云概念179"
+    "slug": "云概念179",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0180",
@@ -3777,7 +3993,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念180\n\n云概念说明",
-    "slug": "云概念180"
+    "slug": "云概念180",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0181",
@@ -3798,7 +4015,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念181\n\n云概念说明",
-    "slug": "云概念181"
+    "slug": "云概念181",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0182",
@@ -3819,7 +4037,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念182\n\n云概念说明",
-    "slug": "云概念182"
+    "slug": "云概念182",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0183",
@@ -3840,7 +4059,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念183\n\n云概念说明",
-    "slug": "云概念183"
+    "slug": "云概念183",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0184",
@@ -3861,7 +4081,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念184\n\n云概念说明",
-    "slug": "云概念184"
+    "slug": "云概念184",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0185",
@@ -3882,7 +4103,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念185\n\n云概念说明",
-    "slug": "云概念185"
+    "slug": "云概念185",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0186",
@@ -3903,7 +4125,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念186\n\n云概念说明",
-    "slug": "云概念186"
+    "slug": "云概念186",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0187",
@@ -3924,7 +4147,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念187\n\n云概念说明",
-    "slug": "云概念187"
+    "slug": "云概念187",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0188",
@@ -3945,7 +4169,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念188\n\n云概念说明",
-    "slug": "云概念188"
+    "slug": "云概念188",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0189",
@@ -3966,7 +4191,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念189\n\n云概念说明",
-    "slug": "云概念189"
+    "slug": "云概念189",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0190",
@@ -3987,7 +4213,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念190\n\n云概念说明",
-    "slug": "云概念190"
+    "slug": "云概念190",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0191",
@@ -4008,7 +4235,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念191\n\n云概念说明",
-    "slug": "云概念191"
+    "slug": "云概念191",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0192",
@@ -4029,7 +4257,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念192\n\n云概念说明",
-    "slug": "云概念192"
+    "slug": "云概念192",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0193",
@@ -4050,7 +4279,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念193\n\n云概念说明",
-    "slug": "云概念193"
+    "slug": "云概念193",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0194",
@@ -4071,7 +4301,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念194\n\n云概念说明",
-    "slug": "云概念194"
+    "slug": "云概念194",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0195",
@@ -4092,7 +4323,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念195\n\n云概念说明",
-    "slug": "云概念195"
+    "slug": "云概念195",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0196",
@@ -4113,7 +4345,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念196\n\n云概念说明",
-    "slug": "云概念196"
+    "slug": "云概念196",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0197",
@@ -4134,7 +4367,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念197\n\n云概念说明",
-    "slug": "云概念197"
+    "slug": "云概念197",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0198",
@@ -4155,7 +4389,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念198\n\n云概念说明",
-    "slug": "云概念198"
+    "slug": "云概念198",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0199",
@@ -4176,7 +4411,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念199\n\n云概念说明",
-    "slug": "云概念199"
+    "slug": "云概念199",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0200",
@@ -4197,7 +4433,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念200\n\n云概念说明",
-    "slug": "云概念200"
+    "slug": "云概念200",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0201",
@@ -4218,7 +4455,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念201\n\n云概念说明",
-    "slug": "云概念201"
+    "slug": "云概念201",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0202",
@@ -4239,7 +4477,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念202\n\n云概念说明",
-    "slug": "云概念202"
+    "slug": "云概念202",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0203",
@@ -4260,7 +4499,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念203\n\n云概念说明",
-    "slug": "云概念203"
+    "slug": "云概念203",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0204",
@@ -4281,7 +4521,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念204\n\n云概念说明",
-    "slug": "云概念204"
+    "slug": "云概念204",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0205",
@@ -4302,7 +4543,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念205\n\n云概念说明",
-    "slug": "云概念205"
+    "slug": "云概念205",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0206",
@@ -4323,7 +4565,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念206\n\n云概念说明",
-    "slug": "云概念206"
+    "slug": "云概念206",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0207",
@@ -4344,7 +4587,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念207\n\n云概念说明",
-    "slug": "云概念207"
+    "slug": "云概念207",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0208",
@@ -4365,7 +4609,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念208\n\n云概念说明",
-    "slug": "云概念208"
+    "slug": "云概念208",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0209",
@@ -4386,7 +4631,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念209\n\n云概念说明",
-    "slug": "云概念209"
+    "slug": "云概念209",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0210",
@@ -4407,7 +4653,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念210\n\n云概念说明",
-    "slug": "云概念210"
+    "slug": "云概念210",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0211",
@@ -4428,7 +4675,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念211\n\n云概念说明",
-    "slug": "云概念211"
+    "slug": "云概念211",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0212",
@@ -4449,7 +4697,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念212\n\n云概念说明",
-    "slug": "云概念212"
+    "slug": "云概念212",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0213",
@@ -4470,7 +4719,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念213\n\n云概念说明",
-    "slug": "云概念213"
+    "slug": "云概念213",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0214",
@@ -4491,7 +4741,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念214\n\n云概念说明",
-    "slug": "云概念214"
+    "slug": "云概念214",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0215",
@@ -4512,7 +4763,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念215\n\n云概念说明",
-    "slug": "云概念215"
+    "slug": "云概念215",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0216",
@@ -4533,7 +4785,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念216\n\n云概念说明",
-    "slug": "云概念216"
+    "slug": "云概念216",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0217",
@@ -4554,7 +4807,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念217\n\n云概念说明",
-    "slug": "云概念217"
+    "slug": "云概念217",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0218",
@@ -4575,7 +4829,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念218\n\n云概念说明",
-    "slug": "云概念218"
+    "slug": "云概念218",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0219",
@@ -4596,7 +4851,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念219\n\n云概念说明",
-    "slug": "云概念219"
+    "slug": "云概念219",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0220",
@@ -4617,7 +4873,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念220\n\n云概念说明",
-    "slug": "云概念220"
+    "slug": "云概念220",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0221",
@@ -4638,7 +4895,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念221\n\n云概念说明",
-    "slug": "云概念221"
+    "slug": "云概念221",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0222",
@@ -4659,7 +4917,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念222\n\n云概念说明",
-    "slug": "云概念222"
+    "slug": "云概念222",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0223",
@@ -4680,7 +4939,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念223\n\n云概念说明",
-    "slug": "云概念223"
+    "slug": "云概念223",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0224",
@@ -4701,7 +4961,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念224\n\n云概念说明",
-    "slug": "云概念224"
+    "slug": "云概念224",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0225",
@@ -4722,7 +4983,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念225\n\n云概念说明",
-    "slug": "云概念225"
+    "slug": "云概念225",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0226",
@@ -4743,7 +5005,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念226\n\n云概念说明",
-    "slug": "云概念226"
+    "slug": "云概念226",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0227",
@@ -4764,7 +5027,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念227\n\n云概念说明",
-    "slug": "云概念227"
+    "slug": "云概念227",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0228",
@@ -4785,7 +5049,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念228\n\n云概念说明",
-    "slug": "云概念228"
+    "slug": "云概念228",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0229",
@@ -4806,7 +5071,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念229\n\n云概念说明",
-    "slug": "云概念229"
+    "slug": "云概念229",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0230",
@@ -4827,7 +5093,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念230\n\n云概念说明",
-    "slug": "云概念230"
+    "slug": "云概念230",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0231",
@@ -4848,7 +5115,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念231\n\n云概念说明",
-    "slug": "云概念231"
+    "slug": "云概念231",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0232",
@@ -4869,7 +5137,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念232\n\n云概念说明",
-    "slug": "云概念232"
+    "slug": "云概念232",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0233",
@@ -4890,7 +5159,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念233\n\n云概念说明",
-    "slug": "云概念233"
+    "slug": "云概念233",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0234",
@@ -4911,7 +5181,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念234\n\n云概念说明",
-    "slug": "云概念234"
+    "slug": "云概念234",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0235",
@@ -4932,7 +5203,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念235\n\n云概念说明",
-    "slug": "云概念235"
+    "slug": "云概念235",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0236",
@@ -4953,7 +5225,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念236\n\n云概念说明",
-    "slug": "云概念236"
+    "slug": "云概念236",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0237",
@@ -4974,7 +5247,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念237\n\n云概念说明",
-    "slug": "云概念237"
+    "slug": "云概念237",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0238",
@@ -4995,7 +5269,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念238\n\n云概念说明",
-    "slug": "云概念238"
+    "slug": "云概念238",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0239",
@@ -5016,7 +5291,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念239\n\n云概念说明",
-    "slug": "云概念239"
+    "slug": "云概念239",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0240",
@@ -5037,7 +5313,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念240\n\n云概念说明",
-    "slug": "云概念240"
+    "slug": "云概念240",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0241",
@@ -5058,7 +5335,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念241\n\n云概念说明",
-    "slug": "云概念241"
+    "slug": "云概念241",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0242",
@@ -5079,7 +5357,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念242\n\n云概念说明",
-    "slug": "云概念242"
+    "slug": "云概念242",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0243",
@@ -5100,7 +5379,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念243\n\n云概念说明",
-    "slug": "云概念243"
+    "slug": "云概念243",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0244",
@@ -5121,7 +5401,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念244\n\n云概念说明",
-    "slug": "云概念244"
+    "slug": "云概念244",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0245",
@@ -5142,7 +5423,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念245\n\n云概念说明",
-    "slug": "云概念245"
+    "slug": "云概念245",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0246",
@@ -5163,7 +5445,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念246\n\n云概念说明",
-    "slug": "云概念246"
+    "slug": "云概念246",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0247",
@@ -5184,7 +5467,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念247\n\n云概念说明",
-    "slug": "云概念247"
+    "slug": "云概念247",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0248",
@@ -5205,7 +5489,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念248\n\n云概念说明",
-    "slug": "云概念248"
+    "slug": "云概念248",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0249",
@@ -5226,7 +5511,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念249\n\n云概念说明",
-    "slug": "云概念249"
+    "slug": "云概念249",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0250",
@@ -5247,7 +5533,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念250\n\n云概念说明",
-    "slug": "云概念250"
+    "slug": "云概念250",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0251",
@@ -5268,7 +5555,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念251\n\n云概念说明",
-    "slug": "云概念251"
+    "slug": "云概念251",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0252",
@@ -5289,7 +5577,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念252\n\n云概念说明",
-    "slug": "云概念252"
+    "slug": "云概念252",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0253",
@@ -5310,7 +5599,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念253\n\n云概念说明",
-    "slug": "云概念253"
+    "slug": "云概念253",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0254",
@@ -5331,7 +5621,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念254\n\n云概念说明",
-    "slug": "云概念254"
+    "slug": "云概念254",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0255",
@@ -5352,7 +5643,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念255\n\n云概念说明",
-    "slug": "云概念255"
+    "slug": "云概念255",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0256",
@@ -5373,7 +5665,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念256\n\n云概念说明",
-    "slug": "云概念256"
+    "slug": "云概念256",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0257",
@@ -5394,7 +5687,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念257\n\n云概念说明",
-    "slug": "云概念257"
+    "slug": "云概念257",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0258",
@@ -5415,7 +5709,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念258\n\n云概念说明",
-    "slug": "云概念258"
+    "slug": "云概念258",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0259",
@@ -5436,7 +5731,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念259\n\n云概念说明",
-    "slug": "云概念259"
+    "slug": "云概念259",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0260",
@@ -5457,7 +5753,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念260\n\n云概念说明",
-    "slug": "云概念260"
+    "slug": "云概念260",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0261",
@@ -5478,7 +5775,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念261\n\n云概念说明",
-    "slug": "云概念261"
+    "slug": "云概念261",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0262",
@@ -5499,7 +5797,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念262\n\n云概念说明",
-    "slug": "云概念262"
+    "slug": "云概念262",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0263",
@@ -5520,7 +5819,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念263\n\n云概念说明",
-    "slug": "云概念263"
+    "slug": "云概念263",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0264",
@@ -5541,7 +5841,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念264\n\n云概念说明",
-    "slug": "云概念264"
+    "slug": "云概念264",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0265",
@@ -5562,7 +5863,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念265\n\n云概念说明",
-    "slug": "云概念265"
+    "slug": "云概念265",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0266",
@@ -5583,7 +5885,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念266\n\n云概念说明",
-    "slug": "云概念266"
+    "slug": "云概念266",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0267",
@@ -5604,7 +5907,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念267\n\n云概念说明",
-    "slug": "云概念267"
+    "slug": "云概念267",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0268",
@@ -5625,7 +5929,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念268\n\n云概念说明",
-    "slug": "云概念268"
+    "slug": "云概念268",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0269",
@@ -5646,7 +5951,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念269\n\n云概念说明",
-    "slug": "云概念269"
+    "slug": "云概念269",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0270",
@@ -5667,7 +5973,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念270\n\n云概念说明",
-    "slug": "云概念270"
+    "slug": "云概念270",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0271",
@@ -5688,7 +5995,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念271\n\n云概念说明",
-    "slug": "云概念271"
+    "slug": "云概念271",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0272",
@@ -5709,7 +6017,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念272\n\n云概念说明",
-    "slug": "云概念272"
+    "slug": "云概念272",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0273",
@@ -5730,7 +6039,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念273\n\n云概念说明",
-    "slug": "云概念273"
+    "slug": "云概念273",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0274",
@@ -5751,7 +6061,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念274\n\n云概念说明",
-    "slug": "云概念274"
+    "slug": "云概念274",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0275",
@@ -5772,7 +6083,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念275\n\n云概念说明",
-    "slug": "云概念275"
+    "slug": "云概念275",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0276",
@@ -5793,7 +6105,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念276\n\n云概念说明",
-    "slug": "云概念276"
+    "slug": "云概念276",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0277",
@@ -5814,7 +6127,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念277\n\n云概念说明",
-    "slug": "云概念277"
+    "slug": "云概念277",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0278",
@@ -5835,7 +6149,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念278\n\n云概念说明",
-    "slug": "云概念278"
+    "slug": "云概念278",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0279",
@@ -5856,7 +6171,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念279\n\n云概念说明",
-    "slug": "云概念279"
+    "slug": "云概念279",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0280",
@@ -5877,7 +6193,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念280\n\n云概念说明",
-    "slug": "云概念280"
+    "slug": "云概念280",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0281",
@@ -5898,7 +6215,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念281\n\n云概念说明",
-    "slug": "云概念281"
+    "slug": "云概念281",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0282",
@@ -5919,7 +6237,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念282\n\n云概念说明",
-    "slug": "云概念282"
+    "slug": "云概念282",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0283",
@@ -5940,7 +6259,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念283\n\n云概念说明",
-    "slug": "云概念283"
+    "slug": "云概念283",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0284",
@@ -5961,7 +6281,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念284\n\n云概念说明",
-    "slug": "云概念284"
+    "slug": "云概念284",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0285",
@@ -5982,7 +6303,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念285\n\n云概念说明",
-    "slug": "云概念285"
+    "slug": "云概念285",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0286",
@@ -6003,7 +6325,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念286\n\n云概念说明",
-    "slug": "云概念286"
+    "slug": "云概念286",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0287",
@@ -6024,7 +6347,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念287\n\n云概念说明",
-    "slug": "云概念287"
+    "slug": "云概念287",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0288",
@@ -6045,7 +6369,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念288\n\n云概念说明",
-    "slug": "云概念288"
+    "slug": "云概念288",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0289",
@@ -6066,7 +6391,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念289\n\n云概念说明",
-    "slug": "云概念289"
+    "slug": "云概念289",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0290",
@@ -6087,7 +6413,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念290\n\n云概念说明",
-    "slug": "云概念290"
+    "slug": "云概念290",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0291",
@@ -6108,7 +6435,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念291\n\n云概念说明",
-    "slug": "云概念291"
+    "slug": "云概念291",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0292",
@@ -6129,7 +6457,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念292\n\n云概念说明",
-    "slug": "云概念292"
+    "slug": "云概念292",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0293",
@@ -6150,7 +6479,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念293\n\n云概念说明",
-    "slug": "云概念293"
+    "slug": "云概念293",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0294",
@@ -6171,7 +6501,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念294\n\n云概念说明",
-    "slug": "云概念294"
+    "slug": "云概念294",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0295",
@@ -6192,7 +6523,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念295\n\n云概念说明",
-    "slug": "云概念295"
+    "slug": "云概念295",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0296",
@@ -6213,7 +6545,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念296\n\n云概念说明",
-    "slug": "云概念296"
+    "slug": "云概念296",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0297",
@@ -6234,7 +6567,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念297\n\n云概念说明",
-    "slug": "云概念297"
+    "slug": "云概念297",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0298",
@@ -6255,7 +6589,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念298\n\n云概念说明",
-    "slug": "云概念298"
+    "slug": "云概念298",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0299",
@@ -6276,7 +6611,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念299\n\n云概念说明",
-    "slug": "云概念299"
+    "slug": "云概念299",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0300",
@@ -6297,7 +6633,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念300\n\n云概念说明",
-    "slug": "云概念300"
+    "slug": "云概念300",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0301",
@@ -6318,7 +6655,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念301\n\n云概念说明",
-    "slug": "云概念301"
+    "slug": "云概念301",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0302",
@@ -6339,7 +6677,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念302\n\n云概念说明",
-    "slug": "云概念302"
+    "slug": "云概念302",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0303",
@@ -6360,7 +6699,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念303\n\n云概念说明",
-    "slug": "云概念303"
+    "slug": "云概念303",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0304",
@@ -6381,7 +6721,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念304\n\n云概念说明",
-    "slug": "云概念304"
+    "slug": "云概念304",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0305",
@@ -6402,7 +6743,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念305\n\n云概念说明",
-    "slug": "云概念305"
+    "slug": "云概念305",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0306",
@@ -6423,7 +6765,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念306\n\n云概念说明",
-    "slug": "云概念306"
+    "slug": "云概念306",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0307",
@@ -6444,7 +6787,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念307\n\n云概念说明",
-    "slug": "云概念307"
+    "slug": "云概念307",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0308",
@@ -6465,7 +6809,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念308\n\n云概念说明",
-    "slug": "云概念308"
+    "slug": "云概念308",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0309",
@@ -6486,7 +6831,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念309\n\n云概念说明",
-    "slug": "云概念309"
+    "slug": "云概念309",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0310",
@@ -6507,7 +6853,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念310\n\n云概念说明",
-    "slug": "云概念310"
+    "slug": "云概念310",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0311",
@@ -6528,7 +6875,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念311\n\n云概念说明",
-    "slug": "云概念311"
+    "slug": "云概念311",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0312",
@@ -6549,7 +6897,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念312\n\n云概念说明",
-    "slug": "云概念312"
+    "slug": "云概念312",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0313",
@@ -6570,7 +6919,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念313\n\n云概念说明",
-    "slug": "云概念313"
+    "slug": "云概念313",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0314",
@@ -6591,7 +6941,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念314\n\n云概念说明",
-    "slug": "云概念314"
+    "slug": "云概念314",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0315",
@@ -6612,7 +6963,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念315\n\n云概念说明",
-    "slug": "云概念315"
+    "slug": "云概念315",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0316",
@@ -6633,7 +6985,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念316\n\n云概念说明",
-    "slug": "云概念316"
+    "slug": "云概念316",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0317",
@@ -6654,7 +7007,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念317\n\n云概念说明",
-    "slug": "云概念317"
+    "slug": "云概念317",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0318",
@@ -6675,7 +7029,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念318\n\n云概念说明",
-    "slug": "云概念318"
+    "slug": "云概念318",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0319",
@@ -6696,7 +7051,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念319\n\n云概念说明",
-    "slug": "云概念319"
+    "slug": "云概念319",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0320",
@@ -6717,7 +7073,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念320\n\n云概念说明",
-    "slug": "云概念320"
+    "slug": "云概念320",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0321",
@@ -6738,7 +7095,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念321\n\n云概念说明",
-    "slug": "云概念321"
+    "slug": "云概念321",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0322",
@@ -6759,7 +7117,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念322\n\n云概念说明",
-    "slug": "云概念322"
+    "slug": "云概念322",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0323",
@@ -6780,7 +7139,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念323\n\n云概念说明",
-    "slug": "云概念323"
+    "slug": "云概念323",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0324",
@@ -6801,7 +7161,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念324\n\n云概念说明",
-    "slug": "云概念324"
+    "slug": "云概念324",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0325",
@@ -6822,7 +7183,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念325\n\n云概念说明",
-    "slug": "云概念325"
+    "slug": "云概念325",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0326",
@@ -6843,7 +7205,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念326\n\n云概念说明",
-    "slug": "云概念326"
+    "slug": "云概念326",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0327",
@@ -6864,7 +7227,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念327\n\n云概念说明",
-    "slug": "云概念327"
+    "slug": "云概念327",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0328",
@@ -6885,7 +7249,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念328\n\n云概念说明",
-    "slug": "云概念328"
+    "slug": "云概念328",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0329",
@@ -6906,7 +7271,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念329\n\n云概念说明",
-    "slug": "云概念329"
+    "slug": "云概念329",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0330",
@@ -6927,7 +7293,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念330\n\n云概念说明",
-    "slug": "云概念330"
+    "slug": "云概念330",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0331",
@@ -6948,7 +7315,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念331\n\n云概念说明",
-    "slug": "云概念331"
+    "slug": "云概念331",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0332",
@@ -6969,7 +7337,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念332\n\n云概念说明",
-    "slug": "云概念332"
+    "slug": "云概念332",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0333",
@@ -6990,7 +7359,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念333\n\n云概念说明",
-    "slug": "云概念333"
+    "slug": "云概念333",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0334",
@@ -7011,7 +7381,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念334\n\n云概念说明",
-    "slug": "云概念334"
+    "slug": "云概念334",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0335",
@@ -7032,7 +7403,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念335\n\n云概念说明",
-    "slug": "云概念335"
+    "slug": "云概念335",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0336",
@@ -7053,7 +7425,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念336\n\n云概念说明",
-    "slug": "云概念336"
+    "slug": "云概念336",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0337",
@@ -7074,7 +7447,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念337\n\n云概念说明",
-    "slug": "云概念337"
+    "slug": "云概念337",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0338",
@@ -7095,7 +7469,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念338\n\n云概念说明",
-    "slug": "云概念338"
+    "slug": "云概念338",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0339",
@@ -7116,7 +7491,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念339\n\n云概念说明",
-    "slug": "云概念339"
+    "slug": "云概念339",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0340",
@@ -7137,7 +7513,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念340\n\n云概念说明",
-    "slug": "云概念340"
+    "slug": "云概念340",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0341",
@@ -7158,7 +7535,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念341\n\n云概念说明",
-    "slug": "云概念341"
+    "slug": "云概念341",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0342",
@@ -7179,7 +7557,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念342\n\n云概念说明",
-    "slug": "云概念342"
+    "slug": "云概念342",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0343",
@@ -7200,7 +7579,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念343\n\n云概念说明",
-    "slug": "云概念343"
+    "slug": "云概念343",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0344",
@@ -7221,7 +7601,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念344\n\n云概念说明",
-    "slug": "云概念344"
+    "slug": "云概念344",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0345",
@@ -7242,7 +7623,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念345\n\n云概念说明",
-    "slug": "云概念345"
+    "slug": "云概念345",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0346",
@@ -7263,7 +7645,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念346\n\n云概念说明",
-    "slug": "云概念346"
+    "slug": "云概念346",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0347",
@@ -7284,7 +7667,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念347\n\n云概念说明",
-    "slug": "云概念347"
+    "slug": "云概念347",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0348",
@@ -7305,7 +7689,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念348\n\n云概念说明",
-    "slug": "云概念348"
+    "slug": "云概念348",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0349",
@@ -7326,7 +7711,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念349\n\n云概念说明",
-    "slug": "云概念349"
+    "slug": "云概念349",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0350",
@@ -7347,7 +7733,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念350\n\n云概念说明",
-    "slug": "云概念350"
+    "slug": "云概念350",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0351",
@@ -7368,7 +7755,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念351\n\n云概念说明",
-    "slug": "云概念351"
+    "slug": "云概念351",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0352",
@@ -7389,7 +7777,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念352\n\n云概念说明",
-    "slug": "云概念352"
+    "slug": "云概念352",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0353",
@@ -7410,7 +7799,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念353\n\n云概念说明",
-    "slug": "云概念353"
+    "slug": "云概念353",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0354",
@@ -7431,7 +7821,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念354\n\n云概念说明",
-    "slug": "云概念354"
+    "slug": "云概念354",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0355",
@@ -7452,7 +7843,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念355\n\n云概念说明",
-    "slug": "云概念355"
+    "slug": "云概念355",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0356",
@@ -7473,7 +7865,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念356\n\n云概念说明",
-    "slug": "云概念356"
+    "slug": "云概念356",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0357",
@@ -7494,7 +7887,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念357\n\n云概念说明",
-    "slug": "云概念357"
+    "slug": "云概念357",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0358",
@@ -7515,7 +7909,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念358\n\n云概念说明",
-    "slug": "云概念358"
+    "slug": "云概念358",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0359",
@@ -7536,7 +7931,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念359\n\n云概念说明",
-    "slug": "云概念359"
+    "slug": "云概念359",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0360",
@@ -7557,7 +7953,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念360\n\n云概念说明",
-    "slug": "云概念360"
+    "slug": "云概念360",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0361",
@@ -7578,7 +7975,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念361\n\n云概念说明",
-    "slug": "云概念361"
+    "slug": "云概念361",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0362",
@@ -7599,7 +7997,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念362\n\n云概念说明",
-    "slug": "云概念362"
+    "slug": "云概念362",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0363",
@@ -7620,7 +8019,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念363\n\n云概念说明",
-    "slug": "云概念363"
+    "slug": "云概念363",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0364",
@@ -7641,7 +8041,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念364\n\n云概念说明",
-    "slug": "云概念364"
+    "slug": "云概念364",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0365",
@@ -7662,7 +8063,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念365\n\n云概念说明",
-    "slug": "云概念365"
+    "slug": "云概念365",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0366",
@@ -7683,7 +8085,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念366\n\n云概念说明",
-    "slug": "云概念366"
+    "slug": "云概念366",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0367",
@@ -7704,7 +8107,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念367\n\n云概念说明",
-    "slug": "云概念367"
+    "slug": "云概念367",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0368",
@@ -7725,7 +8129,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念368\n\n云概念说明",
-    "slug": "云概念368"
+    "slug": "云概念368",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0369",
@@ -7746,7 +8151,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念369\n\n云概念说明",
-    "slug": "云概念369"
+    "slug": "云概念369",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0370",
@@ -7767,7 +8173,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念370\n\n云概念说明",
-    "slug": "云概念370"
+    "slug": "云概念370",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0371",
@@ -7788,7 +8195,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念371\n\n云概念说明",
-    "slug": "云概念371"
+    "slug": "云概念371",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0372",
@@ -7809,7 +8217,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念372\n\n云概念说明",
-    "slug": "云概念372"
+    "slug": "云概念372",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0373",
@@ -7830,7 +8239,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念373\n\n云概念说明",
-    "slug": "云概念373"
+    "slug": "云概念373",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0374",
@@ -7851,7 +8261,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念374\n\n云概念说明",
-    "slug": "云概念374"
+    "slug": "云概念374",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0375",
@@ -7872,7 +8283,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念375\n\n云概念说明",
-    "slug": "云概念375"
+    "slug": "云概念375",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0376",
@@ -7893,7 +8305,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念376\n\n云概念说明",
-    "slug": "云概念376"
+    "slug": "云概念376",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0377",
@@ -7914,7 +8327,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念377\n\n云概念说明",
-    "slug": "云概念377"
+    "slug": "云概念377",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0378",
@@ -7935,7 +8349,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念378\n\n云概念说明",
-    "slug": "云概念378"
+    "slug": "云概念378",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0379",
@@ -7956,7 +8371,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念379\n\n云概念说明",
-    "slug": "云概念379"
+    "slug": "云概念379",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0380",
@@ -7977,7 +8393,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念380\n\n云概念说明",
-    "slug": "云概念380"
+    "slug": "云概念380",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0381",
@@ -7998,7 +8415,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念381\n\n云概念说明",
-    "slug": "云概念381"
+    "slug": "云概念381",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0382",
@@ -8019,7 +8437,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念382\n\n云概念说明",
-    "slug": "云概念382"
+    "slug": "云概念382",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0383",
@@ -8040,7 +8459,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念383\n\n云概念说明",
-    "slug": "云概念383"
+    "slug": "云概念383",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0384",
@@ -8061,7 +8481,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念384\n\n云概念说明",
-    "slug": "云概念384"
+    "slug": "云概念384",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0385",
@@ -8082,7 +8503,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念385\n\n云概念说明",
-    "slug": "云概念385"
+    "slug": "云概念385",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0386",
@@ -8103,7 +8525,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念386\n\n云概念说明",
-    "slug": "云概念386"
+    "slug": "云概念386",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0387",
@@ -8124,7 +8547,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念387\n\n云概念说明",
-    "slug": "云概念387"
+    "slug": "云概念387",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0388",
@@ -8145,7 +8569,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念388\n\n云概念说明",
-    "slug": "云概念388"
+    "slug": "云概念388",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0389",
@@ -8166,7 +8591,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念389\n\n云概念说明",
-    "slug": "云概念389"
+    "slug": "云概念389",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0390",
@@ -8187,7 +8613,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念390\n\n云概念说明",
-    "slug": "云概念390"
+    "slug": "云概念390",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0391",
@@ -8208,7 +8635,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念391\n\n云概念说明",
-    "slug": "云概念391"
+    "slug": "云概念391",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0392",
@@ -8229,7 +8657,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念392\n\n云概念说明",
-    "slug": "云概念392"
+    "slug": "云概念392",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0393",
@@ -8250,7 +8679,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念393\n\n云概念说明",
-    "slug": "云概念393"
+    "slug": "云概念393",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0394",
@@ -8271,7 +8701,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念394\n\n云概念说明",
-    "slug": "云概念394"
+    "slug": "云概念394",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0395",
@@ -8292,7 +8723,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念395\n\n云概念说明",
-    "slug": "云概念395"
+    "slug": "云概念395",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0396",
@@ -8313,7 +8745,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念396\n\n云概念说明",
-    "slug": "云概念396"
+    "slug": "云概念396",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0397",
@@ -8334,7 +8767,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念397\n\n云概念说明",
-    "slug": "云概念397"
+    "slug": "云概念397",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0398",
@@ -8355,7 +8789,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念398\n\n云概念说明",
-    "slug": "云概念398"
+    "slug": "云概念398",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0399",
@@ -8376,7 +8811,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念399\n\n云概念说明",
-    "slug": "云概念399"
+    "slug": "云概念399",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0400",
@@ -8397,7 +8833,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念400\n\n云概念说明",
-    "slug": "云概念400"
+    "slug": "云概念400",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0401",
@@ -8418,7 +8855,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念401\n\n云概念说明",
-    "slug": "云概念401"
+    "slug": "云概念401",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0402",
@@ -8439,7 +8877,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念402\n\n云概念说明",
-    "slug": "云概念402"
+    "slug": "云概念402",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0403",
@@ -8460,7 +8899,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念403\n\n云概念说明",
-    "slug": "云概念403"
+    "slug": "云概念403",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0404",
@@ -8481,7 +8921,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念404\n\n云概念说明",
-    "slug": "云概念404"
+    "slug": "云概念404",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0405",
@@ -8502,7 +8943,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念405\n\n云概念说明",
-    "slug": "云概念405"
+    "slug": "云概念405",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0406",
@@ -8523,7 +8965,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念406\n\n云概念说明",
-    "slug": "云概念406"
+    "slug": "云概念406",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0407",
@@ -8544,7 +8987,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念407\n\n云概念说明",
-    "slug": "云概念407"
+    "slug": "云概念407",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0408",
@@ -8565,7 +9009,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念408\n\n云概念说明",
-    "slug": "云概念408"
+    "slug": "云概念408",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0409",
@@ -8586,7 +9031,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念409\n\n云概念说明",
-    "slug": "云概念409"
+    "slug": "云概念409",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0410",
@@ -8607,7 +9053,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念410\n\n云概念说明",
-    "slug": "云概念410"
+    "slug": "云概念410",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0411",
@@ -8628,7 +9075,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念411\n\n云概念说明",
-    "slug": "云概念411"
+    "slug": "云概念411",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0412",
@@ -8649,7 +9097,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念412\n\n云概念说明",
-    "slug": "云概念412"
+    "slug": "云概念412",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0413",
@@ -8670,7 +9119,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念413\n\n云概念说明",
-    "slug": "云概念413"
+    "slug": "云概念413",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0414",
@@ -8691,7 +9141,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念414\n\n云概念说明",
-    "slug": "云概念414"
+    "slug": "云概念414",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0415",
@@ -8712,7 +9163,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念415\n\n云概念说明",
-    "slug": "云概念415"
+    "slug": "云概念415",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0416",
@@ -8733,7 +9185,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念416\n\n云概念说明",
-    "slug": "云概念416"
+    "slug": "云概念416",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0417",
@@ -8754,7 +9207,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念417\n\n云概念说明",
-    "slug": "云概念417"
+    "slug": "云概念417",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0418",
@@ -8775,7 +9229,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念418\n\n云概念说明",
-    "slug": "云概念418"
+    "slug": "云概念418",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0419",
@@ -8796,7 +9251,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念419\n\n云概念说明",
-    "slug": "云概念419"
+    "slug": "云概念419",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0420",
@@ -8817,7 +9273,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念420\n\n云概念说明",
-    "slug": "云概念420"
+    "slug": "云概念420",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0421",
@@ -8838,7 +9295,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念421\n\n云概念说明",
-    "slug": "云概念421"
+    "slug": "云概念421",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0422",
@@ -8859,7 +9317,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念422\n\n云概念说明",
-    "slug": "云概念422"
+    "slug": "云概念422",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0423",
@@ -8880,7 +9339,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念423\n\n云概念说明",
-    "slug": "云概念423"
+    "slug": "云概念423",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0424",
@@ -8901,7 +9361,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念424\n\n云概念说明",
-    "slug": "云概念424"
+    "slug": "云概念424",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0425",
@@ -8922,7 +9383,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念425\n\n云概念说明",
-    "slug": "云概念425"
+    "slug": "云概念425",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0426",
@@ -8943,7 +9405,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念426\n\n云概念说明",
-    "slug": "云概念426"
+    "slug": "云概念426",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0427",
@@ -8964,7 +9427,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念427\n\n云概念说明",
-    "slug": "云概念427"
+    "slug": "云概念427",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0428",
@@ -8985,7 +9449,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念428\n\n云概念说明",
-    "slug": "云概念428"
+    "slug": "云概念428",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0429",
@@ -9006,7 +9471,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念429\n\n云概念说明",
-    "slug": "云概念429"
+    "slug": "云概念429",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0430",
@@ -9027,7 +9493,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念430\n\n云概念说明",
-    "slug": "云概念430"
+    "slug": "云概念430",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0431",
@@ -9048,7 +9515,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念431\n\n云概念说明",
-    "slug": "云概念431"
+    "slug": "云概念431",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0432",
@@ -9069,7 +9537,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念432\n\n云概念说明",
-    "slug": "云概念432"
+    "slug": "云概念432",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0433",
@@ -9090,7 +9559,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念433\n\n云概念说明",
-    "slug": "云概念433"
+    "slug": "云概念433",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0434",
@@ -9111,7 +9581,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念434\n\n云概念说明",
-    "slug": "云概念434"
+    "slug": "云概念434",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0435",
@@ -9132,7 +9603,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念435\n\n云概念说明",
-    "slug": "云概念435"
+    "slug": "云概念435",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0436",
@@ -9153,7 +9625,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念436\n\n云概念说明",
-    "slug": "云概念436"
+    "slug": "云概念436",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0437",
@@ -9174,7 +9647,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念437\n\n云概念说明",
-    "slug": "云概念437"
+    "slug": "云概念437",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0438",
@@ -9195,7 +9669,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念438\n\n云概念说明",
-    "slug": "云概念438"
+    "slug": "云概念438",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0439",
@@ -9216,7 +9691,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念439\n\n云概念说明",
-    "slug": "云概念439"
+    "slug": "云概念439",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0440",
@@ -9237,7 +9713,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念440\n\n云概念说明",
-    "slug": "云概念440"
+    "slug": "云概念440",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0441",
@@ -9258,7 +9735,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念441\n\n云概念说明",
-    "slug": "云概念441"
+    "slug": "云概念441",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0442",
@@ -9279,7 +9757,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念442\n\n云概念说明",
-    "slug": "云概念442"
+    "slug": "云概念442",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0443",
@@ -9300,7 +9779,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念443\n\n云概念说明",
-    "slug": "云概念443"
+    "slug": "云概念443",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0444",
@@ -9321,7 +9801,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念444\n\n云概念说明",
-    "slug": "云概念444"
+    "slug": "云概念444",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0445",
@@ -9342,7 +9823,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念445\n\n云概念说明",
-    "slug": "云概念445"
+    "slug": "云概念445",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0446",
@@ -9363,7 +9845,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念446\n\n云概念说明",
-    "slug": "云概念446"
+    "slug": "云概念446",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0447",
@@ -9384,7 +9867,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念447\n\n云概念说明",
-    "slug": "云概念447"
+    "slug": "云概念447",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0448",
@@ -9405,7 +9889,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念448\n\n云概念说明",
-    "slug": "云概念448"
+    "slug": "云概念448",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0449",
@@ -9426,7 +9911,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念449\n\n云概念说明",
-    "slug": "云概念449"
+    "slug": "云概念449",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0450",
@@ -9447,7 +9933,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念450\n\n云概念说明",
-    "slug": "云概念450"
+    "slug": "云概念450",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0451",
@@ -9468,7 +9955,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念451\n\n云概念说明",
-    "slug": "云概念451"
+    "slug": "云概念451",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0452",
@@ -9489,7 +9977,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念452\n\n云概念说明",
-    "slug": "云概念452"
+    "slug": "云概念452",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0453",
@@ -9510,7 +9999,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念453\n\n云概念说明",
-    "slug": "云概念453"
+    "slug": "云概念453",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0454",
@@ -9531,7 +10021,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念454\n\n云概念说明",
-    "slug": "云概念454"
+    "slug": "云概念454",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0455",
@@ -9552,7 +10043,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念455\n\n云概念说明",
-    "slug": "云概念455"
+    "slug": "云概念455",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0456",
@@ -9573,7 +10065,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念456\n\n云概念说明",
-    "slug": "云概念456"
+    "slug": "云概念456",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0457",
@@ -9594,7 +10087,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念457\n\n云概念说明",
-    "slug": "云概念457"
+    "slug": "云概念457",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0458",
@@ -9615,7 +10109,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念458\n\n云概念说明",
-    "slug": "云概念458"
+    "slug": "云概念458",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0459",
@@ -9636,7 +10131,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念459\n\n云概念说明",
-    "slug": "云概念459"
+    "slug": "云概念459",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0460",
@@ -9657,7 +10153,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念460\n\n云概念说明",
-    "slug": "云概念460"
+    "slug": "云概念460",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0461",
@@ -9678,7 +10175,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念461\n\n云概念说明",
-    "slug": "云概念461"
+    "slug": "云概念461",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0462",
@@ -9699,7 +10197,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念462\n\n云概念说明",
-    "slug": "云概念462"
+    "slug": "云概念462",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0463",
@@ -9720,7 +10219,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念463\n\n云概念说明",
-    "slug": "云概念463"
+    "slug": "云概念463",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0464",
@@ -9741,7 +10241,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念464\n\n云概念说明",
-    "slug": "云概念464"
+    "slug": "云概念464",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0465",
@@ -9762,7 +10263,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念465\n\n云概念说明",
-    "slug": "云概念465"
+    "slug": "云概念465",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0466",
@@ -9783,7 +10285,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念466\n\n云概念说明",
-    "slug": "云概念466"
+    "slug": "云概念466",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0467",
@@ -9804,7 +10307,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念467\n\n云概念说明",
-    "slug": "云概念467"
+    "slug": "云概念467",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0468",
@@ -9825,7 +10329,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念468\n\n云概念说明",
-    "slug": "云概念468"
+    "slug": "云概念468",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0469",
@@ -9846,7 +10351,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念469\n\n云概念说明",
-    "slug": "云概念469"
+    "slug": "云概念469",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0470",
@@ -9867,7 +10373,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念470\n\n云概念说明",
-    "slug": "云概念470"
+    "slug": "云概念470",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0471",
@@ -9888,7 +10395,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念471\n\n云概念说明",
-    "slug": "云概念471"
+    "slug": "云概念471",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0472",
@@ -9909,7 +10417,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念472\n\n云概念说明",
-    "slug": "云概念472"
+    "slug": "云概念472",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0473",
@@ -9930,7 +10439,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念473\n\n云概念说明",
-    "slug": "云概念473"
+    "slug": "云概念473",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0474",
@@ -9951,7 +10461,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念474\n\n云概念说明",
-    "slug": "云概念474"
+    "slug": "云概念474",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0475",
@@ -9972,7 +10483,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念475\n\n云概念说明",
-    "slug": "云概念475"
+    "slug": "云概念475",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0476",
@@ -9993,7 +10505,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念476\n\n云概念说明",
-    "slug": "云概念476"
+    "slug": "云概念476",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0477",
@@ -10014,7 +10527,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念477\n\n云概念说明",
-    "slug": "云概念477"
+    "slug": "云概念477",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0478",
@@ -10035,7 +10549,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念478\n\n云概念说明",
-    "slug": "云概念478"
+    "slug": "云概念478",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0479",
@@ -10056,7 +10571,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念479\n\n云概念说明",
-    "slug": "云概念479"
+    "slug": "云概念479",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0480",
@@ -10077,7 +10593,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念480\n\n云概念说明",
-    "slug": "云概念480"
+    "slug": "云概念480",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0481",
@@ -10098,7 +10615,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念481\n\n云概念说明",
-    "slug": "云概念481"
+    "slug": "云概念481",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0482",
@@ -10119,7 +10637,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念482\n\n云概念说明",
-    "slug": "云概念482"
+    "slug": "云概念482",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0483",
@@ -10140,7 +10659,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念483\n\n云概念说明",
-    "slug": "云概念483"
+    "slug": "云概念483",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0484",
@@ -10161,7 +10681,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念484\n\n云概念说明",
-    "slug": "云概念484"
+    "slug": "云概念484",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0485",
@@ -10182,7 +10703,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念485\n\n云概念说明",
-    "slug": "云概念485"
+    "slug": "云概念485",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0486",
@@ -10203,7 +10725,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念486\n\n云概念说明",
-    "slug": "云概念486"
+    "slug": "云概念486",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0487",
@@ -10224,7 +10747,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念487\n\n云概念说明",
-    "slug": "云概念487"
+    "slug": "云概念487",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0488",
@@ -10245,7 +10769,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念488\n\n云概念说明",
-    "slug": "云概念488"
+    "slug": "云概念488",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0489",
@@ -10266,7 +10791,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念489\n\n云概念说明",
-    "slug": "云概念489"
+    "slug": "云概念489",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0490",
@@ -10287,7 +10813,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念490\n\n云概念说明",
-    "slug": "云概念490"
+    "slug": "云概念490",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0491",
@@ -10308,7 +10835,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念491\n\n云概念说明",
-    "slug": "云概念491"
+    "slug": "云概念491",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0492",
@@ -10329,7 +10857,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念492\n\n云概念说明",
-    "slug": "云概念492"
+    "slug": "云概念492",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0493",
@@ -10350,7 +10879,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念493\n\n云概念说明",
-    "slug": "云概念493"
+    "slug": "云概念493",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0494",
@@ -10371,7 +10901,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念494\n\n云概念说明",
-    "slug": "云概念494"
+    "slug": "云概念494",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0495",
@@ -10392,7 +10923,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念495\n\n云概念说明",
-    "slug": "云概念495"
+    "slug": "云概念495",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0496",
@@ -10413,7 +10945,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念496\n\n云概念说明",
-    "slug": "云概念496"
+    "slug": "云概念496",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0497",
@@ -10434,7 +10967,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念497\n\n云概念说明",
-    "slug": "云概念497"
+    "slug": "云概念497",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0498",
@@ -10455,7 +10989,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念498\n\n云概念说明",
-    "slug": "云概念498"
+    "slug": "云概念498",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0499",
@@ -10476,7 +11011,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念499\n\n云概念说明",
-    "slug": "云概念499"
+    "slug": "云概念499",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0500",
@@ -10497,7 +11033,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念500\n\n云概念说明",
-    "slug": "云概念500"
+    "slug": "云概念500",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0501",
@@ -10518,7 +11055,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念501\n\n云概念说明",
-    "slug": "云概念501"
+    "slug": "云概念501",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0502",
@@ -10539,7 +11077,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念502\n\n云概念说明",
-    "slug": "云概念502"
+    "slug": "云概念502",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0503",
@@ -10560,7 +11099,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念503\n\n云概念说明",
-    "slug": "云概念503"
+    "slug": "云概念503",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0504",
@@ -10581,7 +11121,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念504\n\n云概念说明",
-    "slug": "云概念504"
+    "slug": "云概念504",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0505",
@@ -10602,7 +11143,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念505\n\n云概念说明",
-    "slug": "云概念505"
+    "slug": "云概念505",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0506",
@@ -10623,7 +11165,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念506\n\n云概念说明",
-    "slug": "云概念506"
+    "slug": "云概念506",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0507",
@@ -10644,7 +11187,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念507\n\n云概念说明",
-    "slug": "云概念507"
+    "slug": "云概念507",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0508",
@@ -10665,7 +11209,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念508\n\n云概念说明",
-    "slug": "云概念508"
+    "slug": "云概念508",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0509",
@@ -10686,7 +11231,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念509\n\n云概念说明",
-    "slug": "云概念509"
+    "slug": "云概念509",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0510",
@@ -10707,7 +11253,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念510\n\n云概念说明",
-    "slug": "云概念510"
+    "slug": "云概念510",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0511",
@@ -10728,7 +11275,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念511\n\n云概念说明",
-    "slug": "云概念511"
+    "slug": "云概念511",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0512",
@@ -10749,7 +11297,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念512\n\n云概念说明",
-    "slug": "云概念512"
+    "slug": "云概念512",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0513",
@@ -10770,7 +11319,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念513\n\n云概念说明",
-    "slug": "云概念513"
+    "slug": "云概念513",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0514",
@@ -10791,7 +11341,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念514\n\n云概念说明",
-    "slug": "云概念514"
+    "slug": "云概念514",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0515",
@@ -10812,7 +11363,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念515\n\n云概念说明",
-    "slug": "云概念515"
+    "slug": "云概念515",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0516",
@@ -10833,7 +11385,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念516\n\n云概念说明",
-    "slug": "云概念516"
+    "slug": "云概念516",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0517",
@@ -10854,7 +11407,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念517\n\n云概念说明",
-    "slug": "云概念517"
+    "slug": "云概念517",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0518",
@@ -10875,7 +11429,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念518\n\n云概念说明",
-    "slug": "云概念518"
+    "slug": "云概念518",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0519",
@@ -10896,7 +11451,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念519\n\n云概念说明",
-    "slug": "云概念519"
+    "slug": "云概念519",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0520",
@@ -10917,7 +11473,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念520\n\n云概念说明",
-    "slug": "云概念520"
+    "slug": "云概念520",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0521",
@@ -10938,7 +11495,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念521\n\n云概念说明",
-    "slug": "云概念521"
+    "slug": "云概念521",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0522",
@@ -10959,7 +11517,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念522\n\n云概念说明",
-    "slug": "云概念522"
+    "slug": "云概念522",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0523",
@@ -10980,7 +11539,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念523\n\n云概念说明",
-    "slug": "云概念523"
+    "slug": "云概念523",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0524",
@@ -11001,7 +11561,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念524\n\n云概念说明",
-    "slug": "云概念524"
+    "slug": "云概念524",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0525",
@@ -11022,7 +11583,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念525\n\n云概念说明",
-    "slug": "云概念525"
+    "slug": "云概念525",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0526",
@@ -11043,7 +11605,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念526\n\n云概念说明",
-    "slug": "云概念526"
+    "slug": "云概念526",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0527",
@@ -11064,7 +11627,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念527\n\n云概念说明",
-    "slug": "云概念527"
+    "slug": "云概念527",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0528",
@@ -11085,7 +11649,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念528\n\n云概念说明",
-    "slug": "云概念528"
+    "slug": "云概念528",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0529",
@@ -11106,7 +11671,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念529\n\n云概念说明",
-    "slug": "云概念529"
+    "slug": "云概念529",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0530",
@@ -11127,7 +11693,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念530\n\n云概念说明",
-    "slug": "云概念530"
+    "slug": "云概念530",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0531",
@@ -11148,7 +11715,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念531\n\n云概念说明",
-    "slug": "云概念531"
+    "slug": "云概念531",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0532",
@@ -11169,7 +11737,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念532\n\n云概念说明",
-    "slug": "云概念532"
+    "slug": "云概念532",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0533",
@@ -11190,7 +11759,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念533\n\n云概念说明",
-    "slug": "云概念533"
+    "slug": "云概念533",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0534",
@@ -11211,7 +11781,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念534\n\n云概念说明",
-    "slug": "云概念534"
+    "slug": "云概念534",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0535",
@@ -11232,7 +11803,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念535\n\n云概念说明",
-    "slug": "云概念535"
+    "slug": "云概念535",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0536",
@@ -11253,7 +11825,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念536\n\n云概念说明",
-    "slug": "云概念536"
+    "slug": "云概念536",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0537",
@@ -11274,7 +11847,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念537\n\n云概念说明",
-    "slug": "云概念537"
+    "slug": "云概念537",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0538",
@@ -11295,7 +11869,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念538\n\n云概念说明",
-    "slug": "云概念538"
+    "slug": "云概念538",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0539",
@@ -11316,7 +11891,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念539\n\n云概念说明",
-    "slug": "云概念539"
+    "slug": "云概念539",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0540",
@@ -11337,7 +11913,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念540\n\n云概念说明",
-    "slug": "云概念540"
+    "slug": "云概念540",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0541",
@@ -11358,7 +11935,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念541\n\n云概念说明",
-    "slug": "云概念541"
+    "slug": "云概念541",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0542",
@@ -11379,7 +11957,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念542\n\n云概念说明",
-    "slug": "云概念542"
+    "slug": "云概念542",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0543",
@@ -11400,7 +11979,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念543\n\n云概念说明",
-    "slug": "云概念543"
+    "slug": "云概念543",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0544",
@@ -11421,7 +12001,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念544\n\n云概念说明",
-    "slug": "云概念544"
+    "slug": "云概念544",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0545",
@@ -11442,7 +12023,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念545\n\n云概念说明",
-    "slug": "云概念545"
+    "slug": "云概念545",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0546",
@@ -11463,7 +12045,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念546\n\n云概念说明",
-    "slug": "云概念546"
+    "slug": "云概念546",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0547",
@@ -11484,7 +12067,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念547\n\n云概念说明",
-    "slug": "云概念547"
+    "slug": "云概念547",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0548",
@@ -11505,7 +12089,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念548\n\n云概念说明",
-    "slug": "云概念548"
+    "slug": "云概念548",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0549",
@@ -11526,7 +12111,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念549\n\n云概念说明",
-    "slug": "云概念549"
+    "slug": "云概念549",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0550",
@@ -11547,7 +12133,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念550\n\n云概念说明",
-    "slug": "云概念550"
+    "slug": "云概念550",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0551",
@@ -11568,7 +12155,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念551\n\n云概念说明",
-    "slug": "云概念551"
+    "slug": "云概念551",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0552",
@@ -11589,7 +12177,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念552\n\n云概念说明",
-    "slug": "云概念552"
+    "slug": "云概念552",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0553",
@@ -11610,7 +12199,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念553\n\n云概念说明",
-    "slug": "云概念553"
+    "slug": "云概念553",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0554",
@@ -11631,7 +12221,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念554\n\n云概念说明",
-    "slug": "云概念554"
+    "slug": "云概念554",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0555",
@@ -11652,7 +12243,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念555\n\n云概念说明",
-    "slug": "云概念555"
+    "slug": "云概念555",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0556",
@@ -11673,7 +12265,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念556\n\n云概念说明",
-    "slug": "云概念556"
+    "slug": "云概念556",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0557",
@@ -11694,7 +12287,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念557\n\n云概念说明",
-    "slug": "云概念557"
+    "slug": "云概念557",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0558",
@@ -11715,7 +12309,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念558\n\n云概念说明",
-    "slug": "云概念558"
+    "slug": "云概念558",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0559",
@@ -11736,7 +12331,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念559\n\n云概念说明",
-    "slug": "云概念559"
+    "slug": "云概念559",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0560",
@@ -11757,7 +12353,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念560\n\n云概念说明",
-    "slug": "云概念560"
+    "slug": "云概念560",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0561",
@@ -11778,7 +12375,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念561\n\n云概念说明",
-    "slug": "云概念561"
+    "slug": "云概念561",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0562",
@@ -11799,7 +12397,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念562\n\n云概念说明",
-    "slug": "云概念562"
+    "slug": "云概念562",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0563",
@@ -11820,7 +12419,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念563\n\n云概念说明",
-    "slug": "云概念563"
+    "slug": "云概念563",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0564",
@@ -11841,7 +12441,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念564\n\n云概念说明",
-    "slug": "云概念564"
+    "slug": "云概念564",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0565",
@@ -11862,7 +12463,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念565\n\n云概念说明",
-    "slug": "云概念565"
+    "slug": "云概念565",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0566",
@@ -11883,7 +12485,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念566\n\n云概念说明",
-    "slug": "云概念566"
+    "slug": "云概念566",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0567",
@@ -11904,7 +12507,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念567\n\n云概念说明",
-    "slug": "云概念567"
+    "slug": "云概念567",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0568",
@@ -11925,7 +12529,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念568\n\n云概念说明",
-    "slug": "云概念568"
+    "slug": "云概念568",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0569",
@@ -11946,7 +12551,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念569\n\n云概念说明",
-    "slug": "云概念569"
+    "slug": "云概念569",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0570",
@@ -11967,7 +12573,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念570\n\n云概念说明",
-    "slug": "云概念570"
+    "slug": "云概念570",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0571",
@@ -11988,7 +12595,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念571\n\n云概念说明",
-    "slug": "云概念571"
+    "slug": "云概念571",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0572",
@@ -12009,7 +12617,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念572\n\n云概念说明",
-    "slug": "云概念572"
+    "slug": "云概念572",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0573",
@@ -12030,7 +12639,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念573\n\n云概念说明",
-    "slug": "云概念573"
+    "slug": "云概念573",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0574",
@@ -12051,7 +12661,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念574\n\n云概念说明",
-    "slug": "云概念574"
+    "slug": "云概念574",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0575",
@@ -12072,7 +12683,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念575\n\n云概念说明",
-    "slug": "云概念575"
+    "slug": "云概念575",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0576",
@@ -12093,7 +12705,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念576\n\n云概念说明",
-    "slug": "云概念576"
+    "slug": "云概念576",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0577",
@@ -12114,7 +12727,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念577\n\n云概念说明",
-    "slug": "云概念577"
+    "slug": "云概念577",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0578",
@@ -12135,7 +12749,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念578\n\n云概念说明",
-    "slug": "云概念578"
+    "slug": "云概念578",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0579",
@@ -12156,7 +12771,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念579\n\n云概念说明",
-    "slug": "云概念579"
+    "slug": "云概念579",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0580",
@@ -12177,7 +12793,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念580\n\n云概念说明",
-    "slug": "云概念580"
+    "slug": "云概念580",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0581",
@@ -12198,7 +12815,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念581\n\n云概念说明",
-    "slug": "云概念581"
+    "slug": "云概念581",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0582",
@@ -12219,7 +12837,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念582\n\n云概念说明",
-    "slug": "云概念582"
+    "slug": "云概念582",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0583",
@@ -12240,7 +12859,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念583\n\n云概念说明",
-    "slug": "云概念583"
+    "slug": "云概念583",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0584",
@@ -12261,7 +12881,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念584\n\n云概念说明",
-    "slug": "云概念584"
+    "slug": "云概念584",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0585",
@@ -12282,7 +12903,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念585\n\n云概念说明",
-    "slug": "云概念585"
+    "slug": "云概念585",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0586",
@@ -12303,7 +12925,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念586\n\n云概念说明",
-    "slug": "云概念586"
+    "slug": "云概念586",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0587",
@@ -12324,7 +12947,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念587\n\n云概念说明",
-    "slug": "云概念587"
+    "slug": "云概念587",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0588",
@@ -12345,7 +12969,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念588\n\n云概念说明",
-    "slug": "云概念588"
+    "slug": "云概念588",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0589",
@@ -12366,7 +12991,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念589\n\n云概念说明",
-    "slug": "云概念589"
+    "slug": "云概念589",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0590",
@@ -12387,7 +13013,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念590\n\n云概念说明",
-    "slug": "云概念590"
+    "slug": "云概念590",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0591",
@@ -12408,7 +13035,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念591\n\n云概念说明",
-    "slug": "云概念591"
+    "slug": "云概念591",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0592",
@@ -12429,7 +13057,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念592\n\n云概念说明",
-    "slug": "云概念592"
+    "slug": "云概念592",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0593",
@@ -12450,7 +13079,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念593\n\n云概念说明",
-    "slug": "云概念593"
+    "slug": "云概念593",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0594",
@@ -12471,7 +13101,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念594\n\n云概念说明",
-    "slug": "云概念594"
+    "slug": "云概念594",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0595",
@@ -12492,7 +13123,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念595\n\n云概念说明",
-    "slug": "云概念595"
+    "slug": "云概念595",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0596",
@@ -12513,7 +13145,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念596\n\n云概念说明",
-    "slug": "云概念596"
+    "slug": "云概念596",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0597",
@@ -12534,7 +13167,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念597\n\n云概念说明",
-    "slug": "云概念597"
+    "slug": "云概念597",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0598",
@@ -12555,7 +13189,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念598\n\n云概念说明",
-    "slug": "云概念598"
+    "slug": "云概念598",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0599",
@@ -12576,7 +13211,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念599\n\n云概念说明",
-    "slug": "云概念599"
+    "slug": "云概念599",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0600",
@@ -12597,7 +13233,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念600\n\n云概念说明",
-    "slug": "云概念600"
+    "slug": "云概念600",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0601",
@@ -12618,7 +13255,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念601\n\n云概念说明",
-    "slug": "云概念601"
+    "slug": "云概念601",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0602",
@@ -12639,7 +13277,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念602\n\n云概念说明",
-    "slug": "云概念602"
+    "slug": "云概念602",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0603",
@@ -12660,7 +13299,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念603\n\n云概念说明",
-    "slug": "云概念603"
+    "slug": "云概念603",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0604",
@@ -12681,7 +13321,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念604\n\n云概念说明",
-    "slug": "云概念604"
+    "slug": "云概念604",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0605",
@@ -12702,7 +13343,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念605\n\n云概念说明",
-    "slug": "云概念605"
+    "slug": "云概念605",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0606",
@@ -12723,7 +13365,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念606\n\n云概念说明",
-    "slug": "云概念606"
+    "slug": "云概念606",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0607",
@@ -12744,7 +13387,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念607\n\n云概念说明",
-    "slug": "云概念607"
+    "slug": "云概念607",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0608",
@@ -12765,7 +13409,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念608\n\n云概念说明",
-    "slug": "云概念608"
+    "slug": "云概念608",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0609",
@@ -12786,7 +13431,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念609\n\n云概念说明",
-    "slug": "云概念609"
+    "slug": "云概念609",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0610",
@@ -12807,7 +13453,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念610\n\n云概念说明",
-    "slug": "云概念610"
+    "slug": "云概念610",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0611",
@@ -12828,7 +13475,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念611\n\n云概念说明",
-    "slug": "云概念611"
+    "slug": "云概念611",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0612",
@@ -12849,7 +13497,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念612\n\n云概念说明",
-    "slug": "云概念612"
+    "slug": "云概念612",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0613",
@@ -12870,7 +13519,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念613\n\n云概念说明",
-    "slug": "云概念613"
+    "slug": "云概念613",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0614",
@@ -12891,7 +13541,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念614\n\n云概念说明",
-    "slug": "云概念614"
+    "slug": "云概念614",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0615",
@@ -12912,7 +13563,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念615\n\n云概念说明",
-    "slug": "云概念615"
+    "slug": "云概念615",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0616",
@@ -12933,7 +13585,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念616\n\n云概念说明",
-    "slug": "云概念616"
+    "slug": "云概念616",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0617",
@@ -12954,7 +13607,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念617\n\n云概念说明",
-    "slug": "云概念617"
+    "slug": "云概念617",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0618",
@@ -12975,7 +13629,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念618\n\n云概念说明",
-    "slug": "云概念618"
+    "slug": "云概念618",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0619",
@@ -12996,7 +13651,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念619\n\n云概念说明",
-    "slug": "云概念619"
+    "slug": "云概念619",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0620",
@@ -13017,7 +13673,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念620\n\n云概念说明",
-    "slug": "云概念620"
+    "slug": "云概念620",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0621",
@@ -13038,7 +13695,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念621\n\n云概念说明",
-    "slug": "云概念621"
+    "slug": "云概念621",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0622",
@@ -13059,7 +13717,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念622\n\n云概念说明",
-    "slug": "云概念622"
+    "slug": "云概念622",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0623",
@@ -13080,7 +13739,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念623\n\n云概念说明",
-    "slug": "云概念623"
+    "slug": "云概念623",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0624",
@@ -13101,7 +13761,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念624\n\n云概念说明",
-    "slug": "云概念624"
+    "slug": "云概念624",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0625",
@@ -13122,7 +13783,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念625\n\n云概念说明",
-    "slug": "云概念625"
+    "slug": "云概念625",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0626",
@@ -13143,7 +13805,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念626\n\n云概念说明",
-    "slug": "云概念626"
+    "slug": "云概念626",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0627",
@@ -13164,7 +13827,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念627\n\n云概念说明",
-    "slug": "云概念627"
+    "slug": "云概念627",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0628",
@@ -13185,7 +13849,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念628\n\n云概念说明",
-    "slug": "云概念628"
+    "slug": "云概念628",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0629",
@@ -13206,7 +13871,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念629\n\n云概念说明",
-    "slug": "云概念629"
+    "slug": "云概念629",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0630",
@@ -13227,7 +13893,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念630\n\n云概念说明",
-    "slug": "云概念630"
+    "slug": "云概念630",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0631",
@@ -13248,7 +13915,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念631\n\n云概念说明",
-    "slug": "云概念631"
+    "slug": "云概念631",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0632",
@@ -13269,7 +13937,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念632\n\n云概念说明",
-    "slug": "云概念632"
+    "slug": "云概念632",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0633",
@@ -13290,7 +13959,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念633\n\n云概念说明",
-    "slug": "云概念633"
+    "slug": "云概念633",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0634",
@@ -13311,7 +13981,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念634\n\n云概念说明",
-    "slug": "云概念634"
+    "slug": "云概念634",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0635",
@@ -13332,7 +14003,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念635\n\n云概念说明",
-    "slug": "云概念635"
+    "slug": "云概念635",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0636",
@@ -13353,7 +14025,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念636\n\n云概念说明",
-    "slug": "云概念636"
+    "slug": "云概念636",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0637",
@@ -13374,7 +14047,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念637\n\n云概念说明",
-    "slug": "云概念637"
+    "slug": "云概念637",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0638",
@@ -13395,7 +14069,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念638\n\n云概念说明",
-    "slug": "云概念638"
+    "slug": "云概念638",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0639",
@@ -13416,7 +14091,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念639\n\n云概念说明",
-    "slug": "云概念639"
+    "slug": "云概念639",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0640",
@@ -13437,7 +14113,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念640\n\n云概念说明",
-    "slug": "云概念640"
+    "slug": "云概念640",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0641",
@@ -13458,7 +14135,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念641\n\n云概念说明",
-    "slug": "云概念641"
+    "slug": "云概念641",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0642",
@@ -13479,7 +14157,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念642\n\n云概念说明",
-    "slug": "云概念642"
+    "slug": "云概念642",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0643",
@@ -13500,7 +14179,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念643\n\n云概念说明",
-    "slug": "云概念643"
+    "slug": "云概念643",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0644",
@@ -13521,7 +14201,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念644\n\n云概念说明",
-    "slug": "云概念644"
+    "slug": "云概念644",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0645",
@@ -13542,7 +14223,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念645\n\n云概念说明",
-    "slug": "云概念645"
+    "slug": "云概念645",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0646",
@@ -13563,7 +14245,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念646\n\n云概念说明",
-    "slug": "云概念646"
+    "slug": "云概念646",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0647",
@@ -13584,7 +14267,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念647\n\n云概念说明",
-    "slug": "云概念647"
+    "slug": "云概念647",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0648",
@@ -13605,7 +14289,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念648\n\n云概念说明",
-    "slug": "云概念648"
+    "slug": "云概念648",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0649",
@@ -13626,7 +14311,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念649\n\n云概念说明",
-    "slug": "云概念649"
+    "slug": "云概念649",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0650",
@@ -13647,7 +14333,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念650\n\n云概念说明",
-    "slug": "云概念650"
+    "slug": "云概念650",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0651",
@@ -13668,7 +14355,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念651\n\n云概念说明",
-    "slug": "云概念651"
+    "slug": "云概念651",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0652",
@@ -13689,7 +14377,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念652\n\n云概念说明",
-    "slug": "云概念652"
+    "slug": "云概念652",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0653",
@@ -13710,7 +14399,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念653\n\n云概念说明",
-    "slug": "云概念653"
+    "slug": "云概念653",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0654",
@@ -13731,7 +14421,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念654\n\n云概念说明",
-    "slug": "云概念654"
+    "slug": "云概念654",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0655",
@@ -13752,7 +14443,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念655\n\n云概念说明",
-    "slug": "云概念655"
+    "slug": "云概念655",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0656",
@@ -13773,7 +14465,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念656\n\n云概念说明",
-    "slug": "云概念656"
+    "slug": "云概念656",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0657",
@@ -13794,7 +14487,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念657\n\n云概念说明",
-    "slug": "云概念657"
+    "slug": "云概念657",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0658",
@@ -13815,7 +14509,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念658\n\n云概念说明",
-    "slug": "云概念658"
+    "slug": "云概念658",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0659",
@@ -13836,7 +14531,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念659\n\n云概念说明",
-    "slug": "云概念659"
+    "slug": "云概念659",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0660",
@@ -13857,7 +14553,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念660\n\n云概念说明",
-    "slug": "云概念660"
+    "slug": "云概念660",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0661",
@@ -13878,7 +14575,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念661\n\n云概念说明",
-    "slug": "云概念661"
+    "slug": "云概念661",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0662",
@@ -13899,7 +14597,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念662\n\n云概念说明",
-    "slug": "云概念662"
+    "slug": "云概念662",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0663",
@@ -13920,7 +14619,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念663\n\n云概念说明",
-    "slug": "云概念663"
+    "slug": "云概念663",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0664",
@@ -13941,7 +14641,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念664\n\n云概念说明",
-    "slug": "云概念664"
+    "slug": "云概念664",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0665",
@@ -13962,7 +14663,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念665\n\n云概念说明",
-    "slug": "云概念665"
+    "slug": "云概念665",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0666",
@@ -13983,7 +14685,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念666\n\n云概念说明",
-    "slug": "云概念666"
+    "slug": "云概念666",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0667",
@@ -14004,7 +14707,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念667\n\n云概念说明",
-    "slug": "云概念667"
+    "slug": "云概念667",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0668",
@@ -14025,7 +14729,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念668\n\n云概念说明",
-    "slug": "云概念668"
+    "slug": "云概念668",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0669",
@@ -14046,7 +14751,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念669\n\n云概念说明",
-    "slug": "云概念669"
+    "slug": "云概念669",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0670",
@@ -14067,7 +14773,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念670\n\n云概念说明",
-    "slug": "云概念670"
+    "slug": "云概念670",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0671",
@@ -14088,7 +14795,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念671\n\n云概念说明",
-    "slug": "云概念671"
+    "slug": "云概念671",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0672",
@@ -14109,7 +14817,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念672\n\n云概念说明",
-    "slug": "云概念672"
+    "slug": "云概念672",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0673",
@@ -14130,7 +14839,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念673\n\n云概念说明",
-    "slug": "云概念673"
+    "slug": "云概念673",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0674",
@@ -14151,7 +14861,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念674\n\n云概念说明",
-    "slug": "云概念674"
+    "slug": "云概念674",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0675",
@@ -14172,7 +14883,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念675\n\n云概念说明",
-    "slug": "云概念675"
+    "slug": "云概念675",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0676",
@@ -14193,7 +14905,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念676\n\n云概念说明",
-    "slug": "云概念676"
+    "slug": "云概念676",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0677",
@@ -14214,7 +14927,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念677\n\n云概念说明",
-    "slug": "云概念677"
+    "slug": "云概念677",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0678",
@@ -14235,7 +14949,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念678\n\n云概念说明",
-    "slug": "云概念678"
+    "slug": "云概念678",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0679",
@@ -14256,7 +14971,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念679\n\n云概念说明",
-    "slug": "云概念679"
+    "slug": "云概念679",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0680",
@@ -14277,7 +14993,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念680\n\n云概念说明",
-    "slug": "云概念680"
+    "slug": "云概念680",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0681",
@@ -14298,7 +15015,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念681\n\n云概念说明",
-    "slug": "云概念681"
+    "slug": "云概念681",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0682",
@@ -14319,7 +15037,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念682\n\n云概念说明",
-    "slug": "云概念682"
+    "slug": "云概念682",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0683",
@@ -14340,7 +15059,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念683\n\n云概念说明",
-    "slug": "云概念683"
+    "slug": "云概念683",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0684",
@@ -14361,7 +15081,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念684\n\n云概念说明",
-    "slug": "云概念684"
+    "slug": "云概念684",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0685",
@@ -14382,7 +15103,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念685\n\n云概念说明",
-    "slug": "云概念685"
+    "slug": "云概念685",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0686",
@@ -14403,7 +15125,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念686\n\n云概念说明",
-    "slug": "云概念686"
+    "slug": "云概念686",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0687",
@@ -14424,7 +15147,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念687\n\n云概念说明",
-    "slug": "云概念687"
+    "slug": "云概念687",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0688",
@@ -14445,7 +15169,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念688\n\n云概念说明",
-    "slug": "云概念688"
+    "slug": "云概念688",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0689",
@@ -14466,7 +15191,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念689\n\n云概念说明",
-    "slug": "云概念689"
+    "slug": "云概念689",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0690",
@@ -14487,7 +15213,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念690\n\n云概念说明",
-    "slug": "云概念690"
+    "slug": "云概念690",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0691",
@@ -14508,7 +15235,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念691\n\n云概念说明",
-    "slug": "云概念691"
+    "slug": "云概念691",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0692",
@@ -14529,7 +15257,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念692\n\n云概念说明",
-    "slug": "云概念692"
+    "slug": "云概念692",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0693",
@@ -14550,7 +15279,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念693\n\n云概念说明",
-    "slug": "云概念693"
+    "slug": "云概念693",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0694",
@@ -14571,7 +15301,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念694\n\n云概念说明",
-    "slug": "云概念694"
+    "slug": "云概念694",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0695",
@@ -14592,7 +15323,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念695\n\n云概念说明",
-    "slug": "云概念695"
+    "slug": "云概念695",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0696",
@@ -14613,7 +15345,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念696\n\n云概念说明",
-    "slug": "云概念696"
+    "slug": "云概念696",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0697",
@@ -14634,7 +15367,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念697\n\n云概念说明",
-    "slug": "云概念697"
+    "slug": "云概念697",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0698",
@@ -14655,7 +15389,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念698\n\n云概念说明",
-    "slug": "云概念698"
+    "slug": "云概念698",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0699",
@@ -14676,7 +15411,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念699\n\n云概念说明",
-    "slug": "云概念699"
+    "slug": "云概念699",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0700",
@@ -14697,7 +15433,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念700\n\n云概念说明",
-    "slug": "云概念700"
+    "slug": "云概念700",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0701",
@@ -14718,7 +15455,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念701\n\n云概念说明",
-    "slug": "云概念701"
+    "slug": "云概念701",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0702",
@@ -14739,7 +15477,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念702\n\n云概念说明",
-    "slug": "云概念702"
+    "slug": "云概念702",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0703",
@@ -14760,7 +15499,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念703\n\n云概念说明",
-    "slug": "云概念703"
+    "slug": "云概念703",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0704",
@@ -14781,7 +15521,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念704\n\n云概念说明",
-    "slug": "云概念704"
+    "slug": "云概念704",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0705",
@@ -14802,7 +15543,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念705\n\n云概念说明",
-    "slug": "云概念705"
+    "slug": "云概念705",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0706",
@@ -14823,7 +15565,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念706\n\n云概念说明",
-    "slug": "云概念706"
+    "slug": "云概念706",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0707",
@@ -14844,7 +15587,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念707\n\n云概念说明",
-    "slug": "云概念707"
+    "slug": "云概念707",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0708",
@@ -14865,7 +15609,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念708\n\n云概念说明",
-    "slug": "云概念708"
+    "slug": "云概念708",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0709",
@@ -14886,7 +15631,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念709\n\n云概念说明",
-    "slug": "云概念709"
+    "slug": "云概念709",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0710",
@@ -14907,7 +15653,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念710\n\n云概念说明",
-    "slug": "云概念710"
+    "slug": "云概念710",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0711",
@@ -14928,7 +15675,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念711\n\n云概念说明",
-    "slug": "云概念711"
+    "slug": "云概念711",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0712",
@@ -14949,7 +15697,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念712\n\n云概念说明",
-    "slug": "云概念712"
+    "slug": "云概念712",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0713",
@@ -14970,7 +15719,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念713\n\n云概念说明",
-    "slug": "云概念713"
+    "slug": "云概念713",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0714",
@@ -14991,7 +15741,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念714\n\n云概念说明",
-    "slug": "云概念714"
+    "slug": "云概念714",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0715",
@@ -15012,7 +15763,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念715\n\n云概念说明",
-    "slug": "云概念715"
+    "slug": "云概念715",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0716",
@@ -15033,7 +15785,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念716\n\n云概念说明",
-    "slug": "云概念716"
+    "slug": "云概念716",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0717",
@@ -15054,7 +15807,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念717\n\n云概念说明",
-    "slug": "云概念717"
+    "slug": "云概念717",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0718",
@@ -15075,7 +15829,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念718\n\n云概念说明",
-    "slug": "云概念718"
+    "slug": "云概念718",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0719",
@@ -15096,7 +15851,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念719\n\n云概念说明",
-    "slug": "云概念719"
+    "slug": "云概念719",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0720",
@@ -15117,7 +15873,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念720\n\n云概念说明",
-    "slug": "云概念720"
+    "slug": "云概念720",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0721",
@@ -15138,7 +15895,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念721\n\n云概念说明",
-    "slug": "云概念721"
+    "slug": "云概念721",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0722",
@@ -15159,7 +15917,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念722\n\n云概念说明",
-    "slug": "云概念722"
+    "slug": "云概念722",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0723",
@@ -15180,7 +15939,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念723\n\n云概念说明",
-    "slug": "云概念723"
+    "slug": "云概念723",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0724",
@@ -15201,7 +15961,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念724\n\n云概念说明",
-    "slug": "云概念724"
+    "slug": "云概念724",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0725",
@@ -15222,7 +15983,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念725\n\n云概念说明",
-    "slug": "云概念725"
+    "slug": "云概念725",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0726",
@@ -15243,7 +16005,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念726\n\n云概念说明",
-    "slug": "云概念726"
+    "slug": "云概念726",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0727",
@@ -15264,7 +16027,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念727\n\n云概念说明",
-    "slug": "云概念727"
+    "slug": "云概念727",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0728",
@@ -15285,7 +16049,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念728\n\n云概念说明",
-    "slug": "云概念728"
+    "slug": "云概念728",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0729",
@@ -15306,7 +16071,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念729\n\n云概念说明",
-    "slug": "云概念729"
+    "slug": "云概念729",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0730",
@@ -15327,7 +16093,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念730\n\n云概念说明",
-    "slug": "云概念730"
+    "slug": "云概念730",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0731",
@@ -15348,7 +16115,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念731\n\n云概念说明",
-    "slug": "云概念731"
+    "slug": "云概念731",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0732",
@@ -15369,7 +16137,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念732\n\n云概念说明",
-    "slug": "云概念732"
+    "slug": "云概念732",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0733",
@@ -15390,7 +16159,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念733\n\n云概念说明",
-    "slug": "云概念733"
+    "slug": "云概念733",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0734",
@@ -15411,7 +16181,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念734\n\n云概念说明",
-    "slug": "云概念734"
+    "slug": "云概念734",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0735",
@@ -15432,7 +16203,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云概念735\n\n云概念说明",
-    "slug": "云概念735"
+    "slug": "云概念735",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0736",
@@ -15453,7 +16225,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入736\n\n云深入说明",
-    "slug": "云深入736"
+    "slug": "云深入736",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0737",
@@ -15474,7 +16247,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入737\n\n云深入说明",
-    "slug": "云深入737"
+    "slug": "云深入737",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0738",
@@ -15495,7 +16269,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入738\n\n云深入说明",
-    "slug": "云深入738"
+    "slug": "云深入738",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0739",
@@ -15516,7 +16291,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入739\n\n云深入说明",
-    "slug": "云深入739"
+    "slug": "云深入739",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0740",
@@ -15537,7 +16313,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入740\n\n云深入说明",
-    "slug": "云深入740"
+    "slug": "云深入740",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0741",
@@ -15558,7 +16335,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入741\n\n云深入说明",
-    "slug": "云深入741"
+    "slug": "云深入741",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0742",
@@ -15579,7 +16357,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入742\n\n云深入说明",
-    "slug": "云深入742"
+    "slug": "云深入742",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0743",
@@ -15600,7 +16379,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入743\n\n云深入说明",
-    "slug": "云深入743"
+    "slug": "云深入743",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0744",
@@ -15621,7 +16401,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入744\n\n云深入说明",
-    "slug": "云深入744"
+    "slug": "云深入744",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0745",
@@ -15642,7 +16423,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入745\n\n云深入说明",
-    "slug": "云深入745"
+    "slug": "云深入745",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0746",
@@ -15663,7 +16445,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入746\n\n云深入说明",
-    "slug": "云深入746"
+    "slug": "云深入746",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0747",
@@ -15684,7 +16467,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入747\n\n云深入说明",
-    "slug": "云深入747"
+    "slug": "云深入747",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0748",
@@ -15705,7 +16489,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入748\n\n云深入说明",
-    "slug": "云深入748"
+    "slug": "云深入748",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0749",
@@ -15726,7 +16511,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入749\n\n云深入说明",
-    "slug": "云深入749"
+    "slug": "云深入749",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0750",
@@ -15747,7 +16533,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入750\n\n云深入说明",
-    "slug": "云深入750"
+    "slug": "云深入750",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0751",
@@ -15768,7 +16555,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入751\n\n云深入说明",
-    "slug": "云深入751"
+    "slug": "云深入751",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0752",
@@ -15789,7 +16577,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入752\n\n云深入说明",
-    "slug": "云深入752"
+    "slug": "云深入752",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0753",
@@ -15810,7 +16599,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入753\n\n云深入说明",
-    "slug": "云深入753"
+    "slug": "云深入753",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0754",
@@ -15831,7 +16621,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入754\n\n云深入说明",
-    "slug": "云深入754"
+    "slug": "云深入754",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0755",
@@ -15852,7 +16643,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入755\n\n云深入说明",
-    "slug": "云深入755"
+    "slug": "云深入755",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0756",
@@ -15873,7 +16665,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入756\n\n云深入说明",
-    "slug": "云深入756"
+    "slug": "云深入756",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0757",
@@ -15894,7 +16687,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入757\n\n云深入说明",
-    "slug": "云深入757"
+    "slug": "云深入757",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0758",
@@ -15915,7 +16709,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入758\n\n云深入说明",
-    "slug": "云深入758"
+    "slug": "云深入758",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0759",
@@ -15936,7 +16731,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入759\n\n云深入说明",
-    "slug": "云深入759"
+    "slug": "云深入759",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0760",
@@ -15957,7 +16753,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入760\n\n云深入说明",
-    "slug": "云深入760"
+    "slug": "云深入760",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0761",
@@ -15978,7 +16775,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入761\n\n云深入说明",
-    "slug": "云深入761"
+    "slug": "云深入761",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0762",
@@ -15999,7 +16797,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入762\n\n云深入说明",
-    "slug": "云深入762"
+    "slug": "云深入762",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0763",
@@ -16020,7 +16819,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入763\n\n云深入说明",
-    "slug": "云深入763"
+    "slug": "云深入763",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0764",
@@ -16041,7 +16841,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入764\n\n云深入说明",
-    "slug": "云深入764"
+    "slug": "云深入764",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0765",
@@ -16062,7 +16863,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入765\n\n云深入说明",
-    "slug": "云深入765"
+    "slug": "云深入765",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0766",
@@ -16083,7 +16885,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入766\n\n云深入说明",
-    "slug": "云深入766"
+    "slug": "云深入766",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0767",
@@ -16104,7 +16907,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入767\n\n云深入说明",
-    "slug": "云深入767"
+    "slug": "云深入767",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0768",
@@ -16125,7 +16929,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入768\n\n云深入说明",
-    "slug": "云深入768"
+    "slug": "云深入768",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0769",
@@ -16146,7 +16951,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入769\n\n云深入说明",
-    "slug": "云深入769"
+    "slug": "云深入769",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0770",
@@ -16167,7 +16973,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入770\n\n云深入说明",
-    "slug": "云深入770"
+    "slug": "云深入770",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0771",
@@ -16188,7 +16995,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入771\n\n云深入说明",
-    "slug": "云深入771"
+    "slug": "云深入771",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0772",
@@ -16209,7 +17017,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入772\n\n云深入说明",
-    "slug": "云深入772"
+    "slug": "云深入772",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0773",
@@ -16230,7 +17039,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入773\n\n云深入说明",
-    "slug": "云深入773"
+    "slug": "云深入773",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0774",
@@ -16251,7 +17061,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入774\n\n云深入说明",
-    "slug": "云深入774"
+    "slug": "云深入774",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0775",
@@ -16272,7 +17083,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入775\n\n云深入说明",
-    "slug": "云深入775"
+    "slug": "云深入775",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0776",
@@ -16293,7 +17105,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入776\n\n云深入说明",
-    "slug": "云深入776"
+    "slug": "云深入776",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0777",
@@ -16314,7 +17127,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入777\n\n云深入说明",
-    "slug": "云深入777"
+    "slug": "云深入777",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0778",
@@ -16335,7 +17149,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入778\n\n云深入说明",
-    "slug": "云深入778"
+    "slug": "云深入778",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0779",
@@ -16356,7 +17171,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入779\n\n云深入说明",
-    "slug": "云深入779"
+    "slug": "云深入779",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0780",
@@ -16377,7 +17193,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入780\n\n云深入说明",
-    "slug": "云深入780"
+    "slug": "云深入780",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0781",
@@ -16398,7 +17215,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入781\n\n云深入说明",
-    "slug": "云深入781"
+    "slug": "云深入781",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0782",
@@ -16419,7 +17237,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入782\n\n云深入说明",
-    "slug": "云深入782"
+    "slug": "云深入782",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0783",
@@ -16440,7 +17259,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入783\n\n云深入说明",
-    "slug": "云深入783"
+    "slug": "云深入783",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0784",
@@ -16461,7 +17281,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入784\n\n云深入说明",
-    "slug": "云深入784"
+    "slug": "云深入784",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0785",
@@ -16482,7 +17303,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入785\n\n云深入说明",
-    "slug": "云深入785"
+    "slug": "云深入785",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0786",
@@ -16503,7 +17325,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入786\n\n云深入说明",
-    "slug": "云深入786"
+    "slug": "云深入786",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0787",
@@ -16524,7 +17347,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入787\n\n云深入说明",
-    "slug": "云深入787"
+    "slug": "云深入787",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0788",
@@ -16545,7 +17369,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入788\n\n云深入说明",
-    "slug": "云深入788"
+    "slug": "云深入788",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0789",
@@ -16566,7 +17391,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入789\n\n云深入说明",
-    "slug": "云深入789"
+    "slug": "云深入789",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0790",
@@ -16587,7 +17413,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入790\n\n云深入说明",
-    "slug": "云深入790"
+    "slug": "云深入790",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0791",
@@ -16608,7 +17435,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入791\n\n云深入说明",
-    "slug": "云深入791"
+    "slug": "云深入791",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0792",
@@ -16629,7 +17457,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入792\n\n云深入说明",
-    "slug": "云深入792"
+    "slug": "云深入792",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0793",
@@ -16650,7 +17479,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入793\n\n云深入说明",
-    "slug": "云深入793"
+    "slug": "云深入793",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0794",
@@ -16671,7 +17501,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入794\n\n云深入说明",
-    "slug": "云深入794"
+    "slug": "云深入794",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0795",
@@ -16692,7 +17523,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入795\n\n云深入说明",
-    "slug": "云深入795"
+    "slug": "云深入795",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0796",
@@ -16713,7 +17545,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入796\n\n云深入说明",
-    "slug": "云深入796"
+    "slug": "云深入796",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0797",
@@ -16734,7 +17567,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入797\n\n云深入说明",
-    "slug": "云深入797"
+    "slug": "云深入797",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0798",
@@ -16755,7 +17589,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入798\n\n云深入说明",
-    "slug": "云深入798"
+    "slug": "云深入798",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0799",
@@ -16776,7 +17611,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入799\n\n云深入说明",
-    "slug": "云深入799"
+    "slug": "云深入799",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0800",
@@ -16797,7 +17633,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入800\n\n云深入说明",
-    "slug": "云深入800"
+    "slug": "云深入800",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0801",
@@ -16818,7 +17655,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入801\n\n云深入说明",
-    "slug": "云深入801"
+    "slug": "云深入801",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0802",
@@ -16839,7 +17677,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入802\n\n云深入说明",
-    "slug": "云深入802"
+    "slug": "云深入802",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0803",
@@ -16860,7 +17699,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入803\n\n云深入说明",
-    "slug": "云深入803"
+    "slug": "云深入803",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0804",
@@ -16881,7 +17721,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入804\n\n云深入说明",
-    "slug": "云深入804"
+    "slug": "云深入804",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0805",
@@ -16902,7 +17743,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入805\n\n云深入说明",
-    "slug": "云深入805"
+    "slug": "云深入805",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0806",
@@ -16923,7 +17765,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入806\n\n云深入说明",
-    "slug": "云深入806"
+    "slug": "云深入806",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0807",
@@ -16944,7 +17787,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入807\n\n云深入说明",
-    "slug": "云深入807"
+    "slug": "云深入807",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0808",
@@ -16965,7 +17809,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入808\n\n云深入说明",
-    "slug": "云深入808"
+    "slug": "云深入808",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0809",
@@ -16986,7 +17831,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入809\n\n云深入说明",
-    "slug": "云深入809"
+    "slug": "云深入809",
+    "editorialStatus": "draft"
   },
   {
     "id": "cc-kp-0810",
@@ -17007,6 +17853,7 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 云深入810\n\n云深入说明",
-    "slug": "云深入810"
+    "slug": "云深入810",
+    "editorialStatus": "draft"
   }
 ]

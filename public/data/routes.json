@@ -7,43 +7,43 @@
     "steps": [
       {
         "order": 1,
-        "title": "云计算与云服务基础 环境依赖搭建与运行机制",
-        "description": "学习课时: 了解平台运行依赖、环境参数配置以及本地运行引导流程。",
+        "title": "比较云服务的责任范围",
+        "description": "研习主题包括云服务模式、云服务器。",
         "courseId": "mod-cloud-computing-basic-c-1",
         "lessonId": "mod-cloud-computing-basic-l-1"
       },
       {
         "order": 2,
-        "title": "云计算与云服务基础 配置文件覆盖与属性解析",
-        "description": "学习课时: 学习多环境配置管理，利用环境变量覆盖规则进行定制开发。",
+        "title": "设计网络隔离与访问规则",
+        "description": "研习主题包括VPC、云网络、安全组。",
         "courseId": "mod-cloud-computing-basic-c-1",
         "lessonId": "mod-cloud-computing-basic-l-2"
       },
       {
         "order": 3,
-        "title": "云计算与云服务基础 API 接口规范与数据通信",
-        "description": "学习课时: 掌握高性能交互接口设计，实现模块间高效、轻量的数据传输。",
+        "title": "存储选型与备份",
+        "description": "研习主题包括对象存储、云存储、备份。",
         "courseId": "mod-cloud-computing-basic-c-2",
         "lessonId": "mod-cloud-computing-basic-l-3"
       },
       {
         "order": 4,
-        "title": "云计算与云服务基础 核心控制器与数据校验机制",
-        "description": "学习课时: 掌握核心控制器的异常处理、拦截器配置与入参格式合法性检查。",
+        "title": "解释 CDN 缓存的行为",
+        "description": "研习主题包括CDN、缓存。",
         "courseId": "mod-cloud-computing-basic-c-2",
         "lessonId": "mod-cloud-computing-basic-l-4"
       },
       {
         "order": 5,
-        "title": "云计算与云服务基础 缓存优化与垃圾回收调优",
-        "description": "学习课时: 定位运行时的内存与缓存瓶颈，学习垃圾回收算法调优实践。",
+        "title": "可用区与弹性伸缩",
+        "description": "研习主题包括云架构、高可用、弹性伸缩、负载均衡。",
         "courseId": "mod-cloud-computing-basic-c-3",
         "lessonId": "mod-cloud-computing-basic-l-5"
       },
       {
         "order": 6,
-        "title": "云计算与云服务基础 可观测性日志与分布式链路监控",
-        "description": "学习课时: 配置全局日志收集管道，分析高负载服务下的运行指标波动。",
+        "title": "保护云凭据与存储访问",
+        "description": "研习主题包括云安全、AccessKey、对象存储。",
         "courseId": "mod-cloud-computing-basic-c-3",
         "lessonId": "mod-cloud-computing-basic-l-6"
       }
@@ -57,22 +57,22 @@
     "steps": [
       {
         "order": 1,
-        "title": "云计算与云服务基础 环境依赖搭建与运行机制",
-        "description": "学习课时: 了解平台运行依赖、环境参数配置以及本地运行引导流程。",
+        "title": "比较云服务的责任范围",
+        "description": "研习主题包括云服务模式、云服务器。",
         "courseId": "mod-cloud-computing-basic-c-1",
         "lessonId": "mod-cloud-computing-basic-l-1"
       },
       {
         "order": 3,
-        "title": "云计算与云服务基础 API 接口规范与数据通信",
-        "description": "学习课时: 掌握高性能交互接口设计，实现模块间高效、轻量的数据传输。",
+        "title": "存储选型与备份",
+        "description": "研习主题包括对象存储、云存储、备份。",
         "courseId": "mod-cloud-computing-basic-c-2",
         "lessonId": "mod-cloud-computing-basic-l-3"
       },
       {
         "order": 5,
-        "title": "云计算与云服务基础 缓存优化与垃圾回收调优",
-        "description": "学习课时: 定位运行时的内存与缓存瓶颈，学习垃圾回收算法调优实践。",
+        "title": "可用区与弹性伸缩",
+        "description": "研习主题包括云架构、高可用、弹性伸缩、负载均衡。",
         "courseId": "mod-cloud-computing-basic-c-3",
         "lessonId": "mod-cloud-computing-basic-l-5"
       }
